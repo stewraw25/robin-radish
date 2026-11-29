@@ -21,7 +21,10 @@ export function AffiliateDisclosure() {
         Shop links use <code className="rounded bg-secondary px-1">rel=&quot;sponsored nofollow noopener&quot;</code> and open in a new tab. A short notice appears on pages that contain those links.
       </p>
       <p>
-        The site does not publish product reviews, star ratings, prices, awards or testimonials. A link is not a claim that one bag or one seed packet is better than another. Amazon links on this site are searches on {AMAZON_DOMAIN}, not a chosen product, unless a page says otherwise.
+        Links to the printed sowing calendar and wall chart go to our own Etsy listings. They are not affiliate links and do not use sponsored tracking.
+      </p>
+      <p>
+        The site does not publish product reviews, star ratings, awards or testimonials. Prices are shown for Robin & Radish print products sold on Etsy. Other shop links do not carry prices. A link is not a claim that one bag or one seed packet is better than another. Amazon links on this site are searches on {AMAZON_DOMAIN}, not a chosen product, unless a page says otherwise.
       </p>
       <h2 className="pt-4 font-heading text-2xl">Amazon</h2>
       <p>

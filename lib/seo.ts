@@ -9,6 +9,11 @@ type PageMetaInput = {
   type?: "website" | "article";
   /** Skip the layout title template. Use on the homepage. */
   absoluteTitle?: boolean;
+  /** Public file used for Open Graph and Twitter, such as shop/og-calendar.jpg. */
+  imageFile?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
 };
 
 const TITLE_SUFFIX = " | Robin & Radish";
@@ -39,11 +44,16 @@ export function pageMeta({
   path,
   type = "website",
   absoluteTitle = false,
+  imageFile,
+  imageAlt,
+  imageWidth = 1200,
+  imageHeight = 630,
 }: PageMetaInput): Metadata {
   const url = absoluteUrl(path);
   const visibleTitle = absoluteTitle ? title : fitTitle(title);
   const visibleDescription = fitDescription(description);
-  const image = absolutePublicUrl("opengraph-image.png");
+  const image = absolutePublicUrl(imageFile || "opengraph-image.png");
+  const imageAltText = imageAlt || visibleTitle;
 
   return {
     title: absoluteTitle ? { absolute: visibleTitle } : visibleTitle,
@@ -59,7 +69,7 @@ export function pageMeta({
       siteName: SITE_NAME,
       type,
       locale: isIrelandPath(path) ? "en_IE" : "en_GB",
-      images: [{ url: image, width: 1200, height: 630, alt: visibleTitle }],
+      images: [{ url: image, width: imageWidth, height: imageHeight, alt: imageAltText }],
     },
     twitter: {
       card: "summary_large_image",

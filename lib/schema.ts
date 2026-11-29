@@ -91,3 +91,62 @@ export function websiteJsonLd() {
     inLanguage: "en-GB",
   };
 }
+
+export function productJsonLd({
+  name,
+  description,
+  path,
+  imageFiles,
+  priceGbp,
+  sku,
+  offerUrl,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  imageFiles: string[];
+  priceGbp: string;
+  sku: string;
+  offerUrl?: string;
+}) {
+  const site = getSiteUrl();
+  const pageUrl = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    sku,
+    image: imageFiles.map((file) => `${site}/${file.replace(/^\/+/, "")}`),
+    brand: {
+      "@type": "Brand",
+      name: SITE_NAME,
+    },
+    offers: {
+      "@type": "Offer",
+      url: offerUrl || pageUrl,
+      priceCurrency: "GBP",
+      price: priceGbp,
+      availability: "https://schema.org/InStock",
+      itemCondition: "https://schema.org/NewCondition",
+      shippingDetails: {
+        "@type": "OfferShippingDetails",
+        shippingRate: {
+          "@type": "MonetaryAmount",
+          value: "0",
+          currency: "GBP",
+        },
+        shippingDestination: {
+          "@type": "DefinedRegion",
+          addressCountry: "GB",
+        },
+      },
+      seller: {
+        "@type": "Organization",
+        name: SITE_NAME,
+        url: site,
+      },
+    },
+  };
+}
+

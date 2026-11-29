@@ -5,28 +5,33 @@ import Link from "next/link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { OtherPrintLink, PrintProductDetails } from "@/components/print-product-details";
 import { PrintGuideButton } from "@/components/print-guide-button";
 import { ShopList } from "@/components/shop-list";
 import { buttonVariants } from "@/components/ui/button";
+import { getPrintProduct } from "@/lib/prints";
 import { pageMeta } from "@/lib/seo";
 import { publicAsset } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
+const product = getPrintProduct("calendar");
+const chart = getPrintProduct("chart");
+
 const downloads = [
   {
     file: "robin-radish-sowing-calendar-2027-A3.pdf",
-    title: "Full A3 calendar",
-    detail: "14 pages",
+    title: "Full A3 calendar PDF",
+    detail: "13 pages (cover and January to December). The same artwork as the printed calendar, as a free digital file for a screen or a home printer.",
   },
   {
-    file: "robin-radish-plotting-chart-2027-A3.pdf",
-    title: "A3 plotting wallchart",
-    detail: "1 page",
+    file: "robin-radish-sowing-chart-A3.pdf",
+    title: "A3 sowing wall chart PDF",
+    detail: "1 page, evergreen, 41 crops. The same artwork as the printed wall chart, as a free digital file.",
   },
   {
     file: "robin-radish-sowing-calendar-2027-march-A4-sample.pdf",
     title: "A4 March sample",
-    detail: "1 page",
+    detail: "The March 2027 page, scaled to A4 for a home printer.",
   },
 ] as const;
 
@@ -37,11 +42,32 @@ function fileSize(file: string): string {
 }
 
 export const metadata = pageMeta({
-  title: "UK sowing calendar 2027",
+  title: "2027 UK vegetable sowing calendar",
   description:
-    "Free A3 sowing calendar (14 pages), A3 plotting chart and A4 March sample for 2027. Crop months match the planner.",
+    "A3 wire-bound 2027 UK vegetable sowing calendar for allotments, with moon phases and botanical prints. £24.99, free UK postage, made to order.",
   path: "/sowing-calendar-2027",
+  imageFile: product.ogImage,
+  imageAlt: product.cardImage.alt,
 });
+
+const faqs = [
+  {
+    q: "What size is the printed calendar?",
+    a: "A3 portrait, 297 × 420 mm. It is wire-bound along the top with a hanging hook, printed on 250gsm silk paper, with a cover and one page for each month (13 pages) plus a blank back page. It is unframed.",
+  },
+  {
+    q: "Do you post outside the United Kingdom?",
+    a: "At launch the printed calendar is sold for UK delivery, with free UK postage.",
+  },
+  {
+    q: "Are the listing pictures photographs of a printed copy?",
+    a: "No. They are mockups, and each one is labelled as such. The plates on the calendar are drawings, not photographs of one garden.",
+  },
+  {
+    q: "Are the free PDFs on this page the same as the printed calendar?",
+    a: "They use the same artwork and the same sowing information. The free files are a digital A3 download for a screen or a home printer. The Etsy edition is a physical A3 wire-bound calendar on 250gsm silk, made to order, with free UK postage.",
+  },
+];
 
 export default function SowingCalendarPage() {
   return (
@@ -49,19 +75,20 @@ export default function SowingCalendarPage() {
       <Breadcrumbs
         items={[
           { name: "Home", path: "/" },
-          { name: "Sowing calendar 2027", path: "/sowing-calendar-2027" },
+          { name: "Shop", path: "/shop" },
+          { name: "2027 sowing calendar", path: "/sowing-calendar-2027" },
         ]}
       />
       <header>
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <p className="text-sm font-semibold text-robin">Free downloads</p>
-            <h1 className="mt-2 font-heading text-4xl sm:text-5xl">UK sowing calendar 2027</h1>
+            <p className="text-sm font-semibold text-robin">A3 wall calendar</p>
+            <h1 className="mt-2 font-heading text-4xl sm:text-5xl">{product.name}</h1>
           </div>
           <PrintGuideButton className="mt-0.5 shrink-0" />
         </div>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-          Three free PDFs. The full calendar is A3 and 14 pages. The plotting wallchart is one A3 sheet. March is also an A4 page for a home printer. Crop months are the same list as the{" "}
+          A 2027 sowing calendar for UK vegetable gardens and allotments. Each month has its own botanical drawing, and the date squares carry sowing dates, moon phases and garden jobs. Crop months follow the same south and north lists as the{" "}
           <Link href="/planner" className="underline decoration-soil/60 underline-offset-2">
             sowing planner
           </Link>
@@ -72,45 +99,52 @@ export default function SowingCalendarPage() {
           before treating these months as local.
         </p>
       </header>
-      <ul className="mt-6 grid gap-3">
-        {downloads.map((item) => {
-          const size = fileSize(item.file);
-          return (
-            <li key={item.file}>
-              <a
-                href={publicAsset(item.file)}
-                className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-auto min-h-11 w-full justify-start px-5 py-3 text-left text-base whitespace-normal")}
-                download
-              >
-                <span>
-                  {item.title}
-                  <span className="mt-0.5 block text-sm font-normal text-muted-foreground">
-                    {item.detail}. Free. {size}.
+      <PrintProductDetails product={product} faqs={faqs} />
+      <OtherPrintLink product={chart} />
+
+      <section className="mt-12 space-y-4">
+        <h2 className="font-heading text-2xl">Free digital downloads</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          These PDFs use the same artwork as the printed calendar and wall chart: the 2027 13-page calendar, and the evergreen 41-crop chart. They are free digital files, trimmed to A3 (the March sample is A4), for a screen or a home printer. The physical editions above are made to order and sold on Etsy.
+        </p>
+        <ul className="grid gap-3">
+          {downloads.map((item) => {
+            const size = fileSize(item.file);
+            return (
+              <li key={item.file}>
+                <a
+                  href={publicAsset(item.file)}
+                  className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-auto min-h-11 w-full justify-start px-5 py-3 text-left text-base whitespace-normal")}
+                  download
+                >
+                  <span>
+                    {item.title}
+                    <span className="mt-0.5 block text-sm font-normal text-muted-foreground">
+                      {item.detail} Free. {size}.
+                    </span>
                   </span>
-                </span>
-              </a>
-            </li>
-          );
-        })}
-      </ul>
-      <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-        Jobs are written for the whole month. The list does not pin a sowing to one day, or to early, mid or late. The plates are drawings made for this calendar. They are not photographs.
-      </p>
-      <p className="mt-4 text-sm leading-relaxed">
-        <Link href="/what-to-sow" className="underline decoration-soil/60 underline-offset-2">
-          What to sow by month
-        </Link>
-        <span className="text-muted-foreground">, </span>
-        <Link href="/guides/hardening-off" className="underline decoration-soil/60 underline-offset-2">
-          hardening off
-        </Link>
-        <span className="text-muted-foreground"> and </span>
-        <Link href="/guides/successional-sowing" className="underline decoration-soil/60 underline-offset-2">
-          sowing little and often
-        </Link>
-        <span className="text-muted-foreground"> use the same months.</span>
-      </p>
-      <div className="mt-8 space-y-8">
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          Jobs on the printed calendar and on these sheets are written for the whole month. The list does not pin a sowing to one day, or to early, mid or late, except where the printed calendar writes a window of days in a date square. The plates are drawings made for this calendar. They are not photographs.
+        </p>
+        <p className="text-sm leading-relaxed">
+          <Link href="/what-to-sow" className="underline decoration-soil/60 underline-offset-2">
+            What to sow by month
+          </Link>
+          <span className="text-muted-foreground">, </span>
+          <Link href="/guides/hardening-off" className="underline decoration-soil/60 underline-offset-2">
+            hardening off
+          </Link>
+          <span className="text-muted-foreground"> and </span>
+          <Link href="/guides/successional-sowing" className="underline decoration-soil/60 underline-offset-2">
+            sowing little and often
+          </Link>
+          <span className="text-muted-foreground"> use the same months.</span>
+        </p>
         <figure className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
             src={publicAsset("calendar/cover.webp")}
@@ -120,26 +154,10 @@ export default function SowingCalendarPage() {
             unoptimized
             className="h-auto w-full"
           />
-          <figcaption className="px-4 py-3 text-sm text-muted-foreground">Cover of the full A3 calendar.</figcaption>
+          <figcaption className="px-4 py-3 text-sm text-muted-foreground">Cover from the free digital calendar PDF.</figcaption>
         </figure>
-        <figure className="overflow-hidden rounded-xl border border-border bg-card">
-          <Image
-            src={publicAsset("calendar/march.webp")}
-            alt="March 2027 page, with a carrot and robin plate above the date grid."
-            width={1131}
-            height={1600}
-            unoptimized
-            className="h-auto w-full"
-          />
-          <figcaption className="px-4 py-3 text-sm text-muted-foreground">
-            March, also the free A4 sample. Open a crop from{" "}
-            <Link href="/grow" className="underline decoration-soil/60 underline-offset-2">
-              the crop list
-            </Link>{" "}
-            for spacing and problems.
-          </figcaption>
-        </figure>
-      </div>
+      </section>
+
       <section className="mt-10 space-y-4 print:hidden">
         <h2 className="font-heading text-2xl">Seed and sowing kit</h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
@@ -149,25 +167,7 @@ export default function SowingCalendarPage() {
         <AmazonSearchList ids={["vegetable-seeds", "seed-trays", "seed-compost"]} />
         <ShopList ids={["thompson-morgan", "crocus"]} />
       </section>
-      <section className="mt-10 rounded-xl border border-border bg-secondary/60 p-5">
-        <h2 className="font-heading text-2xl">Glossy printed A3 poster coming soon</h2>
-        <p className="mt-3 leading-relaxed text-muted-foreground">
-          A glossy printed poster of the plotting chart is in preparation. There is no price and nothing to buy. The PDF of the chart is one of the free downloads above.
-        </p>
-        <figure className="mt-5 overflow-hidden rounded-lg border border-border bg-card">
-          <Image
-            src={publicAsset("calendar/plotting-chart.webp")}
-            alt="2027 sowing plotting chart. Filled bars are the south list. An outline is a month on the north list only."
-            width={1600}
-            height={1131}
-            unoptimized
-            className="h-auto w-full"
-          />
-          <figcaption className="px-4 py-3 text-sm text-muted-foreground">
-            Each bar fills the whole month. It is not split into thirds.
-          </figcaption>
-        </figure>
-      </section>
+
       <section className="mt-10 rounded-xl border border-border bg-card p-5" aria-labelledby="calendar-signup-heading">
         <h2 id="calendar-signup-heading" className="font-heading text-2xl">
           Email sign-up coming soon

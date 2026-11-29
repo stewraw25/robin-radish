@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE } from "@/lib/site";
@@ -24,7 +25,7 @@ export default function AboutPage() {
           Pages are published under the byline {BYLINE}. There is no separate author profile on this site.
         </p>
         <p>
-          This is not a shop. Some links go to Amazon, seed merchants and bird-food shops. As an Amazon Associate we earn from qualifying purchases. Read the affiliate disclosure before you follow the links. The site does not publish scores, star ratings or prices.
+          Robin & Radish is a garden guide first. Printed sowing calendars and wall charts are sold on Etsy; the prices and product details are on the <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">shop</Link> page. Some other links go to Amazon, seed merchants and bird-food shops. As an Amazon Associate we earn from qualifying purchases. Read the affiliate disclosure before you follow the links. The site does not publish scores, star ratings or reviews.
         </p>
       </div>
     </div>
