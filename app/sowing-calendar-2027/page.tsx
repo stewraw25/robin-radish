@@ -21,17 +21,17 @@ const downloads = [
   {
     file: "robin-radish-sowing-calendar-2027-A3.pdf",
     title: "Full A3 calendar PDF",
-    detail: "14 pages. A free digital file, not the printed calendar.",
+    detail: "13 pages (cover and January to December). The same artwork as the printed calendar, as a free digital file for a screen or a home printer.",
   },
   {
-    file: "robin-radish-plotting-chart-2027-A3.pdf",
-    title: "A3 plotting wallchart PDF",
-    detail: "1 page. A free digital file, and not the same design as the printed wall chart.",
+    file: "robin-radish-sowing-chart-A3.pdf",
+    title: "A3 sowing wall chart PDF",
+    detail: "1 page, evergreen, 41 crops. The same artwork as the printed wall chart, as a free digital file.",
   },
   {
     file: "robin-radish-sowing-calendar-2027-march-A4-sample.pdf",
     title: "A4 March sample",
-    detail: "1 page, for a home printer.",
+    detail: "The March 2027 page, scaled to A4 for a home printer.",
   },
 ] as const;
 
@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     q: "Are the free PDFs on this page the same as the printed calendar?",
-    a: "No. The free PDFs are a separate digital download already on this site. They are not the print file used for the wire-bound calendar, and the plotting-chart PDF is not the same design as the printed wall chart.",
+    a: "They use the same artwork and the same sowing information. The free files are a digital A3 download for a screen or a home printer. The Etsy edition is a physical A3 wire-bound calendar on 250gsm silk, made to order, with free UK postage.",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function SowingCalendarPage() {
       <section className="mt-12 space-y-4">
         <h2 className="font-heading text-2xl">Free digital downloads</h2>
         <p className="leading-relaxed text-muted-foreground">
-          These PDFs are a separate digital download. They are not the file used to print the wire-bound calendar, and the plotting-chart PDF is not the same design as the printed wall chart.
+          These PDFs use the same artwork as the printed calendar and wall chart: the 2027 13-page calendar, and the evergreen 41-crop chart. They are free digital files, trimmed to A3 (the March sample is A4), for a screen or a home printer. The physical editions above are made to order and sold on Etsy.
         </p>
         <ul className="grid gap-3">
           {downloads.map((item) => {

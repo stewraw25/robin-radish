@@ -54,7 +54,15 @@ export default function ShopPage() {
           <Link href="/what-to-sow" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             what to sow by month
           </Link>
-          . Buying is through Etsy. Those links are to our own listings, not affiliate links.
+          . Buying is through Etsy. Those links are to our own listings, not affiliate links. Free digital A3 PDFs of the same artwork are on the{" "}
+          <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            calendar
+          </Link>{" "}
+          and{" "}
+          <Link href="/sowing-chart" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            wall chart
+          </Link>{" "}
+          pages, for a screen or a home printer.
         </p>
       </header>
       <div className="mt-10">
