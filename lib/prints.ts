@@ -1,14 +1,12 @@
 /**
  * First-party print products sold on the RobinRadishPrints Etsy shop.
- *
- * Before publish, replace ETSY_CALENDAR_URL and ETSY_CHART_URL with the live
- * Etsy listing URLs (https://www.etsy.com/uk/listing/...). Leave the
- * placeholders in place until those URLs are confirmed, so no broken buy link
- * is exported.
+ * Buy links use the live listing URLs below.
  */
 
-export const ETSY_CALENDAR_URL = "ETSY_CALENDAR_URL";
-export const ETSY_CHART_URL = "ETSY_CHART_URL";
+export const ETSY_CALENDAR_URL =
+  "https://www.etsy.com/uk/listing/4627843571/2027-uk-vegetable-sowing-calendar-a3";
+export const ETSY_CHART_URL =
+  "https://www.etsy.com/uk/listing/4628101657/uk-vegetable-sowing-chart-a3-allotment";
 
 export type PrintId = "calendar" | "chart";
 
