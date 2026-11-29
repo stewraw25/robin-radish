@@ -101,6 +101,14 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           <Link href="/sowing-calendar-2027" className="font-medium underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>
+          <span className="text-muted-foreground"> and the </span>
+          <Link href="/sowing-chart" className="font-medium underline decoration-soil/60 underline-offset-2">
+            sowing wall chart
+          </Link>
+          <span className="text-muted-foreground">. Both prints are in the </span>
+          <Link href="/shop" className="font-medium underline decoration-soil/60 underline-offset-2">
+            shop
+          </Link>
           <span className="text-muted-foreground">. The month pages below list the other crops in those weeks.</span>
         </p>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{REGION_NOTE}</p>
@@ -227,6 +235,16 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
             <li>
               <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
                 UK sowing calendar 2027
+              </Link>
+            </li>
+            <li>
+              <Link href="/sowing-chart" className="underline decoration-soil/60 underline-offset-2">
+                UK sowing wall chart
+              </Link>
+            </li>
+            <li>
+              <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">
+                Shop: print calendar and wall chart
               </Link>
             </li>
           </ul>

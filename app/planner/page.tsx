@@ -36,6 +36,10 @@ export default function PlannerPage() {
           <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>
+          . A printed calendar and wall chart are in the{" "}
+          <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            shop
+          </Link>
           .
         </p>
       </header>

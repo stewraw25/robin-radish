@@ -4,6 +4,7 @@ import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { JsonLd } from "@/components/json-ld";
 import { FeederMark, RadishMark, RobinMark, TrayMark } from "@/components/marks";
 import { AmazonSearchList } from "@/components/amazon-search-list";
+import { PrintProductGrid } from "@/components/print-product-card";
 import { ShopList } from "@/components/shop-list";
 import { WeekPanel } from "@/components/week-panel";
 import { buttonVariants } from "@/components/ui/button";
@@ -14,6 +15,7 @@ import { CATEGORY_LABELS, getGuides } from "@/lib/guides";
 import { monthNotes } from "@/lib/month-notes";
 import { faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
+import { printProducts } from "@/lib/prints";
 import { cn } from "@/lib/utils";
 import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
 
@@ -28,7 +30,7 @@ export const metadata = pageMeta({
 const homeFaqs = [
   {
     q: "Is Robin & Radish a shop?",
-    a: "No. It is a UK garden guide. Some links go to seed and bird-food shops. If an affiliate ID is set, the site may earn a commission when you buy. You do not pay extra.",
+    a: "It is a UK garden guide. Printed sowing calendars and wall charts are sold on Etsy from the shop page. Some other links go to seed and bird-food shops. If an affiliate ID is set, the site may earn a commission when you buy from those shops. You do not pay extra. The Etsy listings are our own products, not affiliate links.",
   },
   {
     q: "Will the sowing months suit my garden?",
@@ -72,12 +74,15 @@ export default function HomePage() {
             <Link href="/sowing-calendar-2027" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
               2027 sowing calendar
             </Link>
+            <Link href="/shop" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
+              Shop prints
+            </Link>
           </div>
           <p className="mt-4 text-sm">
             <Link href="/start-here" className="font-medium underline decoration-soil/60 underline-offset-2">
               Start here
             </Link>
-            <span className="text-muted-foreground"> if you want the short path through the planner, the quiz and the first guides. The calendar is the same months, laid out to print.</span>
+            <span className="text-muted-foreground"> if you want the short path through the planner, the quiz and the first guides. The calendar and wall chart use the same months, and printed copies are in the shop.</span>
           </p>
           <aside className="mt-6 max-w-xl rounded-xl border border-border bg-card px-4 py-3 text-sm">
             <p className="font-medium text-foreground">Gardening outside the UK?</p>
@@ -146,6 +151,21 @@ export default function HomePage() {
               Take the quiz
             </Link>
           </article>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-5xl px-4 pb-8 sm:px-6">
+        <div className="flex items-end justify-between gap-4">
+          <h2 className="font-heading text-3xl">Print calendar and wall chart</h2>
+          <Link href="/shop" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
+            Shop
+          </Link>
+        </div>
+        <p className="mt-3 max-w-3xl text-muted-foreground">
+          A 2027 A3 wire-bound vegetable sowing calendar at £24.99, and an evergreen A3 sowing and growing wall chart at £18.99. Both have free UK postage and are made to order. Pictures are mockups, not photographs.
+        </p>
+        <div className="mt-6">
+          <PrintProductGrid products={printProducts} />
         </div>
       </section>
 

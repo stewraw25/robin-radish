@@ -78,7 +78,15 @@ export default function IrelandSowingPage() {
           <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>{" "}
-          uses the same crop months. The bank holidays printed on the sheets are England and Wales. They are not Irish public holidays. Use the sheets for the crop ranges, not for a day off.
+          uses the same crop months. The bank holidays printed on the sheets are England and Wales. They are not Irish public holidays. Use the sheets for the crop ranges, not for a day off. Printed copies of the calendar and a{" "}
+          <Link href="/sowing-chart" className="underline decoration-soil/60 underline-offset-2">
+            sowing wall chart
+          </Link>{" "}
+          are in the{" "}
+          <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">
+            shop
+          </Link>
+          , sold for UK delivery at launch.
         </p>
         <p>
           <Link href="/what-to-sow" className="underline decoration-soil/60 underline-offset-2">

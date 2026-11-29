@@ -49,6 +49,14 @@ export default function WhatToSowIndex() {
           2027 sowing calendar
         </Link>
         <span className="text-muted-foreground"> · </span>
+        <Link href="/sowing-chart" className="font-medium underline decoration-soil/60 underline-offset-2">
+          Sowing wall chart
+        </Link>
+        <span className="text-muted-foreground"> · </span>
+        <Link href="/shop" className="font-medium underline decoration-soil/60 underline-offset-2">
+          Shop
+        </Link>
+        <span className="text-muted-foreground"> · </span>
         <Link href="/grow" className="font-medium underline decoration-soil/60 underline-offset-2">
           Browse crops
         </Link>

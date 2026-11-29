@@ -1,19 +1,21 @@
 #!/usr/bin/env node
 /**
- * Fail if Product, Offer, Review or AggregateRating structured data
- * appears in the Next.js build output.
+ * Fail if Review or AggregateRating structured data appears in the
+ * Next.js build output. Product and Offer markup is allowed only for
+ * first-party print products.
  *
  *   npm run build && npm run check:structured-data
  *
- * This site is an affiliate guide. Allowed JSON-LD types are Article,
- * BreadcrumbList, FAQPage, WebSite and Organization.
+ * Allowed JSON-LD types include Article, BreadcrumbList, FAQPage, WebSite,
+ * Organization, Product, Offer and related offer typings. Reviews and
+ * aggregate ratings stay forbidden.
  */
 
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 
-const FORBIDDEN = ["Product", "Offer", "Review", "AggregateRating"];
-const ALLOWED = ["Article", "BreadcrumbList", "FAQPage", "WebSite", "Organization"];
+const FORBIDDEN = ["Review", "AggregateRating"];
+const ALLOWED = ["Article", "BreadcrumbList", "FAQPage", "WebSite", "Organization", "Product", "Offer"];
 const root = path.resolve(process.argv[2] || path.join(".next", "server"));
 
 function patternsFor(name) {
@@ -58,12 +60,12 @@ function selfTest() {
   assert("article is allowed", '{"@type":"Article","headline":"Garlic"}', false);
   assert("organization is allowed", '{"@type":"Organization","name":"Robin & Radish"}', false);
   assert("plain English is allowed", "We do not publish product reviews or star ratings.", false);
-  assert("product type fails", '{"@type":"Product","name":"Seed"}', true);
-  assert("offer type fails", '{"@type": "Offer", "price": "0"}', true);
+  assert("product type is allowed", '{"@type":"Product","name":"Calendar"}', false);
+  assert("offer type is allowed", '{"@type": "Offer", "price": "24.99"}', false);
   assert("review type fails", '{"@type":"Review","reviewBody":"Nice"}', true);
   assert("aggregate rating fails", '{"@type":"AggregateRating","ratingValue":"5"}', true);
-  assert("schema.org product url fails", '<div itemtype="https://schema.org/Product"></div>', true);
-  assert("escaped product fails", '{\\"@type\\":\\"Product\\"}', true);
+  assert("schema.org review url fails", '<div itemtype="https://schema.org/Review"></div>', true);
+  assert("escaped review fails", '{\\"@type\\":\\"Review\\"}', true);
   assert("review action is not a review type", "https://schema.org/ReviewAction", false);
 }
 
@@ -117,7 +119,7 @@ async function main() {
   console.log(`Allowed types seen: ${[...allowed].sort().join(", ") || "(none)"}`);
 
   if (allowed.size === 0) {
-    problems.push("No Article, BreadcrumbList, FAQPage, WebSite or Organization JSON-LD was found in the build.");
+    problems.push("No allowed JSON-LD types were found in the build.");
   }
 
   if (problems.length > 0) {
@@ -126,7 +128,7 @@ async function main() {
     process.exit(1);
   }
 
-  console.log("Structured data check passed. No Product, Offer, Review or AggregateRating markup.");
+  console.log("Structured data check passed. No Review or AggregateRating markup.");
   await checkMeta();
 }
 
@@ -161,6 +163,8 @@ async function checkMeta() {
     const description = decode((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "").trim();
     const rel = path.relative(process.cwd(), file);
     if (rel === "out/404.html" || rel.startsWith(`out${path.sep}_not-found${path.sep}`)) continue;
+    // Google Search Console verification files must keep their exact body.
+    if (/(^|[\/])google[a-z0-9]+\.html$/i.test(rel)) continue;
     const unlisted = rel.includes(`${path.sep}brand${path.sep}`) || rel.endsWith(`${path.sep}brand.html`);
     if (!title) problems.push(`${rel}: missing title`);
     else if (title.length > 60) problems.push(`${rel}: title is ${title.length} characters (${title})`);

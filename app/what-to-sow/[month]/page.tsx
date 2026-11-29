@@ -101,7 +101,11 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
           <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>
-          . A drawing, not a photograph.
+          . A drawing, not a photograph. A printed calendar and wall chart are in the{" "}
+          <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">
+            shop
+          </Link>
+          .
         </figcaption>
       </figure>
 

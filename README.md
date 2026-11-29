@@ -21,7 +21,7 @@ npm run build
 npm run check:structured-data
 ```
 
-`check:structured-data` reads the production build and fails if Product, Offer, Review or AggregateRating markup appears. This is an affiliate guide, so the only JSON-LD types used are Article, BreadcrumbList, FAQPage, WebSite and Organization.
+`check:structured-data` reads the production build and fails if Review or AggregateRating markup appears. Article, BreadcrumbList, FAQPage, WebSite and Organization JSON-LD are used across the guide. Product and Offer JSON-LD are used only for first-party print products in the shop, with prices in GBP. Do not add reviews or ratings.
 
 ## Add the weekly update
 
