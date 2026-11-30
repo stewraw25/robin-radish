@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: { absolute: "Robin & Radish logo" },
   description: "Unlisted Robin & Radish logo, for checking the mark.",
   robots: { index: false, follow: false },
+  alternates: { canonical: "/brand/" },
 };
 
 /** Unlisted lockup, for checking the mark. Not linked in the nav. */
