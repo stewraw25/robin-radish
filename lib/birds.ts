@@ -1108,11 +1108,11 @@ export const birds: Bird[] = [
     summary: "A large, all-black crow, usually seen alone or in a pair, that will visit gardens for food once it has decided the place is safe.",
     recognise:
       "A big, heavy, all-black crow with a large, blunt black bill and glossy plumage. Males, females and juveniles look similar. The RSPB's usual contrast with a rook is the feathered face, with no pale bare patch at the base of the bill, and the habit of being alone or in a pair rather than in a large feeding flock. Jackdaws are smaller, with a pale eye and a grey nape. In Ireland, the Isle of Man, and northern and western Scotland, the hooded crow is the usual crow: a grey body with a black head and wings.",
-    food: "The RSPB describes a broad, opportunistic diet: scraps, seeds and fruit, carrion, and eggs and young birds. They will visit garden feeders, often nervously at first, then repeatedly once they have learned it is safe. They may take food from a table or the ground more readily than from a small hanging tube. Follow the same seasonal rule as for other seed-eaters if you offer seed: from 1 November to 30 April.",
+    food: "The RSPB describes a broad, opportunistic diet: scraps, seeds and fruit, carrion, and eggs and young birds. They will visit garden feeders, often nervously at first, then repeatedly once they have learned it is safe. They pick up food under a feeder more readily than they cling to a small hanging tube. The RSPB's current advice is not to use bird tables or put scraps on the ground. Follow the same seasonal rule as for other seed-eaters if you offer seed: from 1 November to 30 April.",
     nesting:
       "They build a stick nest in a variety of places, including trees, buildings, cliffs and pylons, and they tend to be more secretive about the nest than rooks or magpies, according to the RSPB. They do not use a small tit box. A crow on the lawn in winter is feeding, not nesting.",
     feeder: true,
-    attract: "If they already use the area, leftover food or a garden feeder can bring them in, though they are often cautious at first. They are not a reason to stop feeding smaller birds; a hanging feeder still suits tits and finches. In much of Scotland and in Ireland you are more likely to see a hooded crow.",
+    attract: "If they already use the area, a garden feeder can bring them in, though they are often cautious at first. Do not put leftovers out for them; the RSPB advises against scattering food other than small amounts of mealworms on the ground. They are not a reason to stop feeding smaller birds; a hanging feeder still suits tits and finches. In much of Scotland and in Ireland you are more likely to see a hooded crow.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/carrion-crow" },
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/carrion-crow" },
@@ -1121,7 +1121,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "Will a carrion crow use a bird feeder?",
-        a: "Yes, according to the RSPB. They may be cautious at first, then return once they have learned it is safe. They often take food from a table or the ground. A hanging tube still suits smaller birds.",
+        a: "Yes, according to the RSPB. They may be cautious at first, then return once they have learned it is safe. They usually pick up what falls rather than use the feeder itself. A hanging tube still suits smaller birds, and the RSPB now advises against bird tables.",
       },
       {
         q: "Is the grey-and-black crow in Scotland or Ireland a carrion crow?",
