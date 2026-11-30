@@ -41,7 +41,7 @@
 - [Compost for a small plot](https://robinandradish.co.uk/guides/compost-small-plot/): How to make compost in a small UK garden, what to leave out of the heap, and how to use it on a vegetable bed.
 - [Composting in a UK winter](https://robinandradish.co.uk/guides/composting-in-winter/): How to keep a compost heap going in a UK winter, when to spread finished compost, and why wet soil should be left undug. The heap slows down, which is normal.
 - [Crop rotation for a small plot](https://robinandradish.co.uk/guides/crop-rotation/): A practical crop rotation for a UK bed that is too small for a textbook four-year plan, using the plant families on this site.
-- [December jobs in a UK garden](https://robinandradish.co.uk/guides/december-gardening-jobs/): What to do in a UK garden in December: harvest winter crops, plant garlic if the soil allows, plan 2027, and feed the birds. Outdoor sowing can wait.
+- [December jobs in a UK garden](https://robinandradish.co.uk/guides/december-gardening-jobs/): December jobs in a UK garden: harvest winter crops, plant garlic if the soil allows, protect brassicas, plan 2027, and feed the birds. Outdoor sowing can wait.
 - [Feeding birds in spring and summer](https://robinandradish.co.uk/guides/feeding-birds-spring-summer/): The RSPB's current advice is to pause seeds and peanuts from 1 May to 31 October. Small amounts of mealworms, fat balls or suet can still go out, in hanging feeders that you clean weekly.
 - [Feeding garden birds in the UK](https://robinandradish.co.uk/guides/feeding-garden-birds/): When to put out seed, what hanging feeders to use, and how to keep them clean, following current RSPB advice. No scores or product claims.
 - [First frost dates in a UK garden](https://robinandradish.co.uk/guides/first-frost-dates/): How to judge first and last frost in a UK garden, and how to protect plants, without treating a published date as a promise.
@@ -52,7 +52,7 @@
 - [Herbs for a small space](https://robinandradish.co.uk/guides/herbs-small-space/): A short list of herbs that earn a UK windowsill or a metre of bed, and which ones need a pot of their own.
 - [How to attract robins to a UK garden](https://robinandradish.co.uk/guides/attracting-robins/): Attract robins to a UK garden with mealworms in a hanging feeder, some cover, and an open-fronted nest box hidden low in a shrub.
 - [How to chit seed potatoes](https://robinandradish.co.uk/guides/chitting-potatoes/): When to buy seed potatoes in the UK, how to chit them in a frost-free place, and when to plant early and maincrop types.
-- [January jobs in a UK garden](https://robinandradish.co.uk/guides/january-gardening-jobs/): What to do in a UK garden in January: harvest winter crops, plant garlic if the soil allows, start leeks and onions on a bright windowsill, and plan 2027.
+- [January jobs in a UK garden](https://robinandradish.co.uk/guides/january-gardening-jobs/): January jobs in a UK garden: harvest winter crops, plant garlic if the soil allows, start leeks and onions under cover, and get ready for Big Garden Birdwatch.
 - [National Nest Box Week](https://robinandradish.co.uk/guides/national-nest-box-week/): National Nest Box Week runs from 14 to 21 February each year. Hole sizes, siting and cleaning, from BTO and RSPB advice, before birds start to nest.
 - [Nest boxes for garden birds](https://robinandradish.co.uk/guides/nest-boxes/): Which UK garden birds use a hole box, which need an open front, and where to put a box so it has a chance of being used.
 - [Netting fruit without trapping birds](https://robinandradish.co.uk/guides/netting-soft-fruit/): How to net fruit and brassicas in a UK garden so pigeons and bullfinches stay off the crop and birds are not caught in the mesh.
@@ -152,12 +152,17 @@
 - [Ring-necked parakeet: what it eats and how to feed it](https://robinandradish.co.uk/birds/ring-necked-parakeet/)
 - [Sparrowhawk: what it eats and how to feed it](https://robinandradish.co.uk/birds/sparrowhawk/)
 - [House martin: what it eats and how to feed it](https://robinandradish.co.uk/birds/house-martin/)
+- [Chiffchaff: what it eats and how to feed it](https://robinandradish.co.uk/birds/chiffchaff/)
+- [Willow warbler: what it eats and how to feed it](https://robinandradish.co.uk/birds/willow-warbler/)
+- [Rook: what it eats and how to feed it](https://robinandradish.co.uk/birds/rook/)
+- [Carrion crow: what it eats and how to feed it](https://robinandradish.co.uk/birds/carrion-crow/)
 
 ## Similar species
 - [Dunnock or house sparrow](https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/): How to tell a dunnock from a house sparrow in a UK garden: bill shape, grey head, and how they feed on the ground.
 - [House sparrow or tree sparrow](https://robinandradish.co.uk/birds/compare/house-sparrow-or-tree-sparrow/): How to tell a house sparrow from a tree sparrow: grey cap or chestnut cap, and the black cheek spot.
 - [Song thrush or mistle thrush](https://robinandradish.co.uk/birds/compare/song-thrush-or-mistle-thrush/): How to tell a song thrush from a mistle thrush: size, the shape of the spots, and whether the bird sits high in a tree.
 - [Coal tit or great tit](https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/): How to tell a coal tit from a great tit, and from a blue tit: the white nape patch, the yellow belly, and size.
+- [Chiffchaff or willow warbler](https://robinandradish.co.uk/birds/compare/chiffchaff-or-willow-warbler/): How to tell a chiffchaff from a willow warbler: the song, the legs, and the eye stripe.
 - [Jackdaw, rook or crow](https://robinandradish.co.uk/birds/compare/jackdaw-rook-or-crow/): How to tell a jackdaw from a rook or a carrion crow: size, the pale eye and grey nape, and whether the face is bare.
 - [Green or great spotted woodpecker](https://robinandradish.co.uk/birds/compare/green-or-great-spotted-woodpecker/): How to tell a green woodpecker from a great spotted woodpecker: a green bird on the lawn, or a black-and-white bird on a trunk or feeder.
 - [Goldcrest or wren](https://robinandradish.co.uk/birds/compare/goldcrest-or-wren/): How to tell a goldcrest from a wren: Britain's smallest bird, with a yellow crown stripe, versus a dumpy brown bird with a cocked tail.

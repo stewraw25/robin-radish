@@ -754,6 +754,34 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/birds/chiffchaff/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/chiffchaff/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/chiffchaff/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/willow-warbler/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/willow-warbler/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/willow-warbler/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/rook/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/rook/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/rook/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/carrion-crow/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/carrion-crow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/carrion-crow/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/" />
@@ -778,6 +806,13 @@
 <loc>https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/chiffchaff-or-willow-warbler/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/chiffchaff-or-willow-warbler/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/chiffchaff-or-willow-warbler/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
