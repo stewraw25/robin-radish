@@ -44,7 +44,7 @@ export const birds: Bird[] = [
   {
     slug: "robin",
     name: "Robin",
-    summary: "A small, upright bird with an orange-red breast that feeds on the ground.",
+    summary: "A small, upright bird with an orange-red breast that feeds on the ground. In a UK garden, mealworms in a hanging feeder are the food robins take most readily.",
     recognise:
       "Smaller than a blackbird, with an orange-red face and breast, brown upper parts and a pale belly. The beak is thin. It hops, stops, and often flicks its wings. Males and females look alike. A robin defends a patch of garden and will chase another robin off.",
     food: "Mealworms are the food robins take most readily. Soak dried mealworms first. The RSPB's current advice is to choose hanging feeders over flat feeders such as bird tables, because disease spreads more easily on a flat surface, so a hanging mealworm or suet feeder is the better offer. Sunflower hearts and suet can be added from 1 November to 30 April. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. Robins also turn leaf litter for beetles and worms.",
@@ -53,6 +53,14 @@ export const birds: Bird[] = [
     feeder: true,
     related: ["blackbird", "dunnock", "wren"],
     faqs: [
+      {
+        q: "What do robins eat in the UK?",
+        a: "Insects and worms, found on the ground and in leaf litter. At a feeder they take mealworms most readily. Soak dried mealworms first, and offer them in a hanging feeder rather than on a flat bird table. Sunflower hearts and suet can be added from 1 November to 30 April. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet.",
+      },
+      {
+        q: "Are robins ground feeders, and do they use bird feeders?",
+        a: "Both. Robins hop on the ground and turn leaves for food, and they will use a hanging mealworm or suet feeder. They are less likely to cling to a tube of seed the way a tit does. The RSPB prefers hanging feeders to a bird table because disease spreads more easily on a flat surface.",
+      },
       {
         q: "Why has the robin in my garden disappeared?",
         a: "Robins hide while they moult, and they move around a territory. A second robin may have driven the first one off. Check that the feeder is clean, that the food is fresh, and that a cat is not sitting under it.",
@@ -418,7 +426,7 @@ export const birds: Bird[] = [
   {
     slug: "bullfinch",
     name: "Bullfinch",
-    summary: "A plump finch with a black cap and a short, heavy bill. The male has a rose-pink breast.",
+    summary: "A plump finch with a black cap and a short, heavy bill. The male has a rose-pink breast. In a garden they take sunflower hearts, and in spring they also eat fruit-tree buds.",
     recognise:
       "Both sexes have a black cap, black wings with a pale bar, a white rump and a short thick bill. The male’s breast is pink. The female is grey-brown underneath. They are quiet for finches, with a soft piping call, and they often stay in a pair. A chaffinch has a longer bill and no black cap.",
     food: "Buds, seeds and fruit stones. In gardens they take sunflower hearts. They are not nyjer specialists in the way a goldfinch or a siskin is. In spring they eat flower buds on fruit trees. That is normal feeding, not a reason to trap them. Netting a small tree is the practical answer if you need the fruit. Peg the net so birds cannot get under it, and check it.",
@@ -595,4 +603,35 @@ export function relatedBirds(bird: Bird): Bird[] {
   return bird.related
     .map((slug) => getBird(slug))
     .filter((item): item is Bird => Boolean(item));
+}
+
+/** Search title, kept short so it still fits the layout suffix. */
+export function birdSearchTitle(bird: Bird): string {
+  switch (bird.slug) {
+    case "robin":
+      return "What do robins eat in the UK";
+    case "bullfinch":
+      return "What do bullfinches eat in the UK";
+    case "wren":
+      return "What do wrens eat in the UK";
+    case "house-sparrow":
+      return "What do house sparrows eat";
+    default:
+      return `What to feed a ${bird.name.toLowerCase()}`;
+  }
+}
+
+export function birdSearchDescription(bird: Bird): string {
+  switch (bird.slug) {
+    case "robin":
+      return "Robins in a UK garden take mealworms most readily, offered in a hanging feeder. How to recognise one, whether they use feeders, and where they nest.";
+    case "bullfinch":
+      return "Bullfinches in a UK garden take sunflower hearts, seeds, buds and fruit stones. How to recognise one, what to feed, and what to do if they eat fruit buds.";
+    case "wren":
+      return "Wrens in a UK garden live on insects and spiders in hedges and leaf litter. They rarely use a seed feeder. How to recognise one and how to help it.";
+    case "house-sparrow":
+      return "House sparrows in a UK garden take sunflower hearts and mixed seed, on hanging feeders and on the ground. How to recognise one and where it nests.";
+    default:
+      return `What to feed a ${bird.name.toLowerCase()} in a UK garden, plus how to recognise one and where it nests.`;
+  }
 }

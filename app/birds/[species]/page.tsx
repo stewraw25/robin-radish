@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/json-ld";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { ShopList } from "@/components/shop-list";
 import { amazonSearchesForFoodText } from "@/lib/affiliates";
-import { birds, getBird, relatedBirds } from "@/lib/birds";
+import { birdSearchDescription, birdSearchTitle, birds, getBird, relatedBirds } from "@/lib/birds";
 import { monthLabel, monthSlug } from "@/lib/crops";
 import { monthsFeaturingBird } from "@/lib/month-notes";
 import { articleJsonLd } from "@/lib/schema";
@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const bird = getBird(species);
   if (!bird) return {};
   return pageMeta({
-    title: `What to feed a ${bird.name.toLowerCase()}`,
-    description: `What to feed a ${bird.name.toLowerCase()} in a UK garden, plus how to recognise one and where it nests.`,
+    title: birdSearchTitle(bird),
+    description: birdSearchDescription(bird),
     path: `/birds/${bird.slug}`,
     type: "article",
   });
@@ -84,6 +84,10 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
           <span className="text-muted-foreground"> if you want a short list of foods for the birds you actually see. </span>
           <Link href="/guides/bird-food-for-winter" className="font-medium underline decoration-soil/60 underline-offset-2">
             Winter food
+          </Link>
+          <span className="text-muted-foreground">, </span>
+          <Link href="/guides/garden-birds-in-winter" className="font-medium underline decoration-soil/60 underline-offset-2">
+            garden birds in winter
           </Link>
           <span className="text-muted-foreground">, </span>
           <Link href="/guides/feeding-birds-spring-summer" className="font-medium underline decoration-soil/60 underline-offset-2">

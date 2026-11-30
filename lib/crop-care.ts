@@ -494,6 +494,19 @@ export function cropSearchTitle(crop: Crop): string {
   return `When to ${sows > 0 ? "sow" : "plant"} ${crop.name.toLowerCase()}`;
 }
 
+export function cropSearchDescription(crop: Crop): string {
+  switch (crop.slug) {
+    case "onion-sets":
+      return "Plant spring onion sets in March or April in the UK. In milder southern gardens, overwintering sets go in during September and October.";
+    case "garlic":
+      return "Autumn is the usual time to plant garlic in the UK. Cloves can still go in through winter where the soil is workable.";
+    case "early-potatoes":
+      return "Plant early potatoes in March or April in the UK, later in the north, after chitting the tubers in a light, frost-free place.";
+    default:
+      return `When to sow, plant and harvest ${crop.name.toLowerCase()} in the UK, plus spacing, position and common problems. General guidance for home gardens.`;
+  }
+}
+
 const CONTAINER_CROPS = new Set([
   "lettuce",
   "radishes",
@@ -544,6 +557,13 @@ export function guidesForCrop(crop: Crop): string[] {
   }
   if (["broad-beans", "chillies", "runner-beans", "french-beans"].includes(crop.slug)) slugs.unshift("aphids-without-sprays");
   if (["garlic", "shallots", "broad-beans"].includes(crop.slug)) slugs.unshift("garlic-and-broad-beans-over-winter");
+  if (["garlic", "shallots", "broad-beans", "onion-sets", "peas"].includes(crop.slug)) {
+    slugs.unshift("winter-sowing");
+  }
+  if (crop.sowIndoors.south.length > 0 || crop.sowIndoors.north.length > 0) {
+    slugs.push("seed-starting-calendar");
+  }
+  if (crop.kind === "vegetable") slugs.push("planning-a-veg-plot-2027");
   if (CONTAINER_CROPS.has(crop.slug)) slugs.push("growing-in-containers");
   if (SEED_CROPS.has(crop.slug)) slugs.push("saving-seed");
   const winter = [crop.sowOutdoors, crop.plant, crop.harvest].some((window) =>
@@ -610,6 +630,18 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
     faqs.unshift({
       q: "How often should I water lettuce in the UK?",
       a: "There is no single interval. Feel the soil a finger's depth down. If it is damp, leave it. If it is dry, water the root zone thoroughly. A pot or grow-bag in a hot, dry spell often needs checking every day. A mulched bed after rain may need no extra water for several days. Keep the moisture steady: swings from bone dry to sodden are a common cause of tip burn.",
+    });
+  }
+  if (crop.slug === "onion-sets") {
+    faqs.unshift({
+      q: "When should I plant onion sets in autumn in the UK?",
+      a: "In milder gardens in the south, overwintering sets go in during September and October. That autumn planting is left out of the northern months in this list. If the autumn window has passed, wait and plant spring sets from March. Use sets sold for planting, with the tip just showing, and net the bed until they have rooted, or birds tug them out.",
+    });
+  }
+  if (crop.slug === "garlic") {
+    faqs.unshift({
+      q: "When is the best time to plant garlic in the UK?",
+      a: "Autumn is the usual start: October and November in both regions. In the south, planting can continue through December, January and February if the soil is workable. In the north, January is not in this list; February and March still work if autumn passed you by. Use cloves sold for planting, point up, and do not plant into frozen or waterlogged ground.",
     });
   }
   return faqs;

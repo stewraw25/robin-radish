@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Start here",
-  description: "A short path through Robin & Radish: the sowing planner, bird food quiz, this month, and the first guides.",
+  description: "A short path through Robin & Radish: the sowing planner, a 2027 plot plan, winter garden jobs, the bird food quiz, and the first guides.",
   path: "/start-here",
 });
 
@@ -29,6 +29,11 @@ const groups = [
       { href: "/guides/herbs-small-space", label: "Herbs for a small space" },
       { href: "/guides/crop-rotation", label: "Crop rotation for a small plot" },
       { href: "/guides/planning-a-veg-plot-2027", label: "Planning a vegetable plot for 2027" },
+      { href: "/guides/seed-starting-calendar", label: "A UK seed-starting calendar" },
+      { href: "/guides/december-gardening-jobs", label: "December jobs in a UK garden" },
+      { href: "/guides/january-gardening-jobs", label: "January jobs in a UK garden" },
+      { href: "/guides/winter-sowing", label: "Winter sowing in a UK garden" },
+      { href: "/guides/composting-in-winter", label: "Composting in a UK winter" },
       { href: "/guides/garlic-and-broad-beans-over-winter", label: "Garlic and broad beans over winter" },
       { href: "/guides/first-frost-dates", label: "First frost dates in a UK garden" },
       { href: "/guides/chitting-potatoes", label: "How to chit seed potatoes" },
@@ -45,6 +50,8 @@ const groups = [
       { href: "/birds/blackbird", label: "Blackbird" },
       { href: "/birds/song-thrush", label: "Song thrush" },
       { href: "/guides/netting-soft-fruit", label: "Netting fruit without trapping birds" },
+      { href: "/guides/garden-birds-in-winter", label: "Garden birds in a UK winter" },
+      { href: "/guides/attracting-robins", label: "How to attract robins" },
       { href: "/guides/bird-food-for-winter", label: "Bird food for winter" },
       { href: "/guides/feeding-birds-spring-summer", label: "Feeding birds in spring and summer" },
       { href: "/guides/feeder-hygiene", label: "Cleaning bird feeders" },

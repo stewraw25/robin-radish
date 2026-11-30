@@ -217,6 +217,20 @@ function MonthReading({ month }: { month: number }) {
   if ([1, 2, 3].includes(month)) {
     links.push({ href: "/guides/chitting-potatoes", label: "How to chit seed potatoes" });
   }
+  if (month === 12) {
+    links.push({ href: "/guides/december-gardening-jobs", label: "December jobs in a UK garden" });
+  }
+  if (month === 1) {
+    links.push({ href: "/guides/january-gardening-jobs", label: "January jobs in a UK garden" });
+  }
+  if ([11, 12, 1, 2].includes(month)) {
+    links.push({ href: "/guides/winter-sowing", label: "Winter sowing in a UK garden" });
+    links.push({ href: "/guides/composting-in-winter", label: "Composting in winter" });
+    links.push({ href: "/guides/garden-birds-in-winter", label: "Garden birds in winter" });
+  }
+  if ([11, 12, 1, 2, 3].includes(month)) {
+    links.push({ href: "/guides/seed-starting-calendar", label: "Seed-starting calendar" });
+  }
   if ([11, 12, 1].includes(month)) {
     links.push({ href: "/guides/planning-a-veg-plot-2027", label: "Planning a vegetable plot for 2027" });
   }

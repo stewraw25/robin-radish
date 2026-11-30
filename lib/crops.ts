@@ -262,7 +262,7 @@ export const crops: Crop[] = [
     sowOutdoors: none,
     plant: win([3, 4, 9, 10], [3, 4]),
     harvest: win([6, 7, 8], [7, 8]),
-    note: "Spring sets are the straightforward option. Overwintering sets, planted in autumn, suit milder gardens and are left out of the northern months here.",
+    note: "Plant spring onion sets in March or April. In milder gardens in the south, overwintering sets go in during September and October. Northern planting in this list is spring only.",
   },
   {
     slug: "garlic",
@@ -272,7 +272,7 @@ export const crops: Crop[] = [
     sowOutdoors: none,
     plant: win([10, 11, 12, 1, 2], [10, 11, 2, 3]),
     harvest: same(6, 7, 8),
-    note: "Plant individual cloves, point up, in workable soil. Use cloves sold for planting. Autumn planting is the usual start.",
+    note: "Autumn is the usual time to plant garlic in the UK. Set cloves sold for planting, point up, in workable soil. Planting can continue through winter where the ground is not frozen or waterlogged.",
   },
   {
     slug: "shallots",

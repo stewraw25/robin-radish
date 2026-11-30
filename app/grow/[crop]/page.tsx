@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/json-ld";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { ShopList } from "@/components/shop-list";
 import { amazonSearchesForCrop } from "@/lib/affiliates";
-import { cropFaqs, cropSearchTitle, getCropCare, guidesForCrop, relatedCrops, whenToSowLead } from "@/lib/crop-care";
+import { cropFaqs, cropSearchDescription, cropSearchTitle, getCropCare, guidesForCrop, relatedCrops, whenToSowLead } from "@/lib/crop-care";
 import {
   activeMonths,
   crops,
@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const title = `${question} | Robin & Radish`.length <= 60 ? question : shorter;
   return pageMeta({
     title,
-    description: `When to sow, plant and harvest ${crop.name.toLowerCase()} in the UK, plus spacing, position and common problems. General guidance for home gardens.`,
+    description: cropSearchDescription(crop),
     path: `/grow/${crop.slug}`,
     type: "article",
   });
