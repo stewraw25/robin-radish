@@ -66,11 +66,11 @@ export const birds: Bird[] = [
     summary: "A small, upright bird with an orange-red breast that feeds on the ground. In a UK garden, mealworms in a hanging feeder are the food robins take most readily.",
     recognise:
       "Smaller than a blackbird, with an orange-red face and breast, brown upper parts and a pale belly. The beak is thin. It hops, stops, and often flicks its wings. Males and females look alike. A robin defends a patch of garden and will chase another robin off.",
-    food: "Mealworms are the food robins take most readily. Soak dried mealworms first. The RSPB's current advice is to choose hanging feeders over flat feeders such as bird tables, because disease spreads more easily on a flat surface, so a hanging mealworm or suet feeder is the better offer. Sunflower hearts and suet can be added from 1 November to 30 April. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. Robins also turn leaf litter for beetles and worms.",
+    food: "Mealworms are the food robins take most readily. Soak dried mealworms first. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface, so a hanging mealworm or suet feeder is the offer. A small amount of mealworms scattered on the ground, cleared away by dusk, is the one ground food that guidance allows. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. Robins also turn leaf litter for beetles and worms.",
     nesting:
       "Robins nest low, in a hollow, thick ivy, a shed, or an open-fronted nest box hidden in a shrub. The nest is a cup of leaves and moss. They can raise more than one brood from spring into summer. Put a box up in autumn or winter, face it out of the wettest wind, and then leave it alone.",
     feeder: true,
-    attract: "Offer soaked mealworms in a hanging feeder rather than on a flat table. Sunflower hearts and suet can be added from 1 November to 30 April; from 1 May to 31 October keep to small amounts of mealworms or suet. An open-fronted nest box, low and hidden in a shrub, can go up in autumn or winter.",
+    attract: "Offer soaked mealworms in a hanging feeder, or a small amount on the ground cleared away by dusk, not on a bird table. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts; from 1 May to 31 October keep to small amounts of mealworms or suet. An open-fronted nest box, low and hidden in a shrub, can go up in autumn or winter.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/robin" },
     ],
@@ -78,11 +78,11 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "What do robins eat in the UK?",
-        a: "Insects and worms, found on the ground and in leaf litter. At a feeder they take mealworms most readily. Soak dried mealworms first, and offer them in a hanging feeder rather than on a flat bird table. Sunflower hearts and suet can be added from 1 November to 30 April. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet.",
+        a: "Insects and worms, found on the ground and in leaf litter. At a feeder they take mealworms most readily. Soak dried mealworms first, and offer them in a hanging feeder rather than on a flat bird table. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet.",
       },
       {
         q: "Are robins ground feeders, and do they use bird feeders?",
-        a: "Both. Robins hop on the ground and turn leaves for food, and they will use a hanging mealworm or suet feeder. They are less likely to cling to a tube of seed the way a tit does. The RSPB prefers hanging feeders to a bird table because disease spreads more easily on a flat surface.",
+        a: "Both. Robins hop on the ground and turn leaves for food, and they will use a hanging mealworm or suet feeder. They are less likely to cling to a tube of seed the way a tit does. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface.",
       },
       {
         q: "Why has the robin in my garden disappeared?",
@@ -126,7 +126,7 @@ export const birds: Bird[] = [
     summary: "The largest common tit, with a black head, white cheeks and a stripe down the belly.",
     recognise:
       "Bigger and longer-tailed than a blue tit, still smaller than a blackbird. Glossy black head, large white cheeks, yellow belly with a black stripe down the middle. The stripe is often wider on males. The song is a repeated two-note phrase, sometimes written as teacher-teacher.",
-    food: "Sunflower hearts and suet on a hanging feeder or a table. They also take peanuts from a mesh feeder. In the breeding season they hunt caterpillars in trees. They are assertive at a feeder and will displace blue tits.",
+    food: "Sunflower hearts and suet in a hanging feeder. They also take peanuts from a mesh feeder. In the breeding season they hunt caterpillars in trees. They are assertive at a feeder and will displace blue tits.",
     nesting:
       "A hole or a nest box. A hole around 28 mm lets great tits in. Blue tits can still use a box that size, so if you want to favour blue tits, use the smaller hole on a second box. The nest is moss and hair. They usually raise one brood, sometimes two.",
     feeder: true,
@@ -204,11 +204,11 @@ export const birds: Bird[] = [
     summary: "A familiar thrush. Males are black with a yellow beak. Females are brown.",
     recognise:
       "About the size of a small dove, with a long tail. The male is black with a yellow-orange beak and a yellow ring around the eye. The female is brown, with a darker beak and a mottled breast. They hop and run on lawns, and the song is a leisurely fluty phrase from a roof or a tree. Young birds are brown and speckled.",
-    food: "Worms, insects and fruit. On a feeder they take mealworms and fruit from a tray or the ground, not from a hanging tube. Windfall apples are useful in autumn and winter. Sunflower hearts and suet crumbs on a low tray are taken as well. Soak dried mealworms.",
+    food: "Worms, insects and fruit. They take soaked mealworms from a hanging mealworm feeder, or a small amount scattered on the ground and cleared away by dusk, which is the one ground food the RSPB's current guidance allows. Windfall apples left where they fall under a fruit tree are a natural autumn and winter food. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface.",
     nesting:
       "A cup of grass and mud in a hedge, a climber, a shed or a dense shrub, often not very high. They can raise several broods from early spring into summer. Leave hedges uncut while birds are nesting. The male may sing from the same perch each morning.",
     feeder: true,
-    attract: "Mealworms and windfall apples, offered on a tray or the ground rather than in a hanging tube, are the usual garden foods. An undisturbed lawn for worms, a hedge or a dense shrub for the cup nest, and fruit left on the tree or the grass will do more than mixed seed.",
+    attract: "Soaked mealworms in a hanging mealworm feeder, or a small handful on the ground cleared by dusk, and windfalls left under a fruit tree are the usual garden foods. An undisturbed lawn for worms, a hedge or a dense shrub for the cup nest, and fruit left on the tree or the grass will do more than mixed seed.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackbird" },
     ],
@@ -220,7 +220,7 @@ export const birds: Bird[] = [
       },
       {
         q: "Will blackbirds eat apples?",
-        a: "Yes. Halve a windfall or a soft apple and leave it on the ground. That is a winter food, separate from the seed feeder. Do not put out cooked or salted food.",
+        a: "Yes. Windfalls left where they fall under a tree are a natural winter food, separate from the seed feeder. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground, so leave windfalls rather than adding a pile of fruit, and clear any that rot. Do not put out cooked or salted food.",
       },
     ],
   },
@@ -230,11 +230,11 @@ export const birds: Bird[] = [
     summary: "A stocky, sociable brown bird with a thick beak, often in a noisy group.",
     recognise:
       "The male has a grey crown, chestnut sides to the head, a black bib and pale cheeks. The female is plainer brown, with a pale stripe behind the eye. The beak is thick. They chirp, they hop, and they usually arrive as a group. A dunnock is slimmer, with a fine bill, and it shuffles alone under the feeder.",
-    food: "Sunflower hearts, and a mixed seed that contains sunflower and millet rather than mostly wheat. They feed on the ground, on a table and on hanging feeders. They also take insects while they are raising young, and buds and seed from the garden.",
+    food: "Sunflower hearts, and a mixed seed that contains sunflower and millet rather than mostly wheat. They feed on hanging feeders and pick up spilled seed on the ground. They also take insects while they are raising young, and buds and seed from the garden.",
     nesting:
       "A hole in a building, a nest box, or a dense climber such as ivy. They nest in loose colonies, so a row of boxes or a terrace of sparrow boxes is sometimes used where a single box is ignored. The nest is an untidy mass of grass and feathers. Leave ivy on a wall if sparrows are using it.",
     feeder: true,
-    attract: "Offer sunflower hearts, or a mixed seed that contains sunflower and millet, on a hanging feeder and on the ground. A hole-fronted nest box, or a row of boxes, and a dense climber such as ivy, give them somewhere to nest in loose colonies.",
+    attract: "Offer sunflower hearts, or a mixed seed that contains sunflower and millet, in a hanging feeder. A hole-fronted nest box, or a row of boxes, and a dense climber such as ivy, give them somewhere to nest in loose colonies.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/house-sparrow" },
     ],
@@ -282,11 +282,11 @@ export const birds: Bird[] = [
     summary: "A stocky olive-green finch with a heavy beak and yellow in the wing.",
     recognise:
       "Sparrow-sized or a little larger, with a forked tail and a pale, conical beak. Males are olive green with yellow on the wing and the side of the tail. Females are duller and more streaked. In dull light they can look plain grey-green. The call is a wheezy note.",
-    food: "Sunflower hearts are the straightforward food. They also take sunflower seed in the shell and will use a table or a hanging feeder. They are less interested in nyjer than goldfinches are. Keep the feeder clean. Finches are the birds that suffer first when dirty feeders are left up.",
+    food: "Sunflower hearts are the straightforward food. They also take sunflower seed in the shell from a hanging feeder. They are less interested in nyjer than goldfinches are. Keep the feeder clean. Finches are the birds that suffer first when dirty feeders are left up.",
     nesting:
       "A cup of twigs, grass and moss in a dense shrub or a conifer. They often nest in loose groups. Leave evergreen cover untrimmed through spring and summer. The cleaning guide explains when to take feeders down if birds look fluffed and listless.",
     feeder: true,
-    attract: "Sunflower hearts on a hanging feeder or a table are the straightforward offer. Leave a dense shrub or a conifer uncut through spring for the nest.",
+    attract: "Sunflower hearts in a hanging feeder are the straightforward offer. Leave a dense shrub or a conifer uncut through spring for the nest.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/greenfinch" },
     ],
@@ -308,11 +308,11 @@ export const birds: Bird[] = [
     summary: "A sparrow-sized finch. Males are pink and blue-grey, with white wing bars.",
     recognise:
       "Both sexes have two clear white bars on the wing and white outer tail feathers, easiest to see when they fly. The male has a blue-grey cap, a chestnut back and a pink breast. The female is brown and olive, with the same wing pattern. They often feed on the ground under a feeder rather than on it.",
-    food: "Sunflower hearts and a mixed seed scattered on a tray or the ground. They will also use a hanging feeder, but a lot of their feeding is under it, on what other birds drop. In the wider countryside they eat weed seeds and insects.",
+    food: "Sunflower hearts and mixed seed. They will use a hanging feeder, but a lot of their feeding is under it, on what other birds drop. The RSPB's current advice is not to scatter seed on the ground or use a tray, so the hanging feeder is the offer and the spill under it is enough. In the wider countryside they eat weed seeds and insects.",
     nesting:
       "A neat cup of moss and lichen in a fork of a tree or a shrub. They are territorial in the breeding season, so you may see one pair rather than a flock. Winter flocks, sometimes with other finches, use fields and larger gardens.",
     feeder: true,
-    attract: "Sunflower hearts and mixed seed on a tray or the ground suit them, including seed other birds drop under a hanging feeder. A fork in a tree or a shrub is the usual nest site; they do not need a hole-fronted box.",
+    attract: "A hanging seed feeder suits them, and they pick up the seed other birds drop under it. A fork in a tree or a shrub is the usual nest site; they do not need a hole-fronted box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/chaffinch" },
     ],
@@ -320,7 +320,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "Why do chaffinches stay on the ground?",
-        a: "That is how they usually feed. A tray or a little seed on bare ground, where they can see around them, suits them better than a tube they have to cling to. Sweep the ground if hulls build up.",
+        a: "That is how they usually feed, picking up what falls from a hanging feeder. The RSPB's current advice is not to use trays or scatter seed on the ground, so keep the feeder, clean and move it weekly, and clear the debris underneath.",
       },
       {
         q: "The brown birds have the same wing bars as the colourful one. Are they the same species?",
@@ -360,7 +360,7 @@ export const birds: Bird[] = [
     summary: "A tiny brown bird with a cocked tail and a very loud song.",
     recognise:
       "One of the smallest birds in a UK garden. Warm brown, finely barred, with a thin beak and a short tail held upright. It creeps through hedges and woodpiles like a mouse. The song is a long, loud trill, surprising for the size of the bird. It is not a treecreeper, which is longer-billed and works up a trunk.",
-    food: "Insects and spiders. Wrens rarely eat seed, and they are not a reason to buy a particular mix. A messy corner of leaf litter, a log pile and a dense hedge feed them. If they visit a tray at all, it is usually for a few mealworms or crumbs of suet in hard weather. Do not expect them to become feeder birds.",
+    food: "Insects and spiders. Wrens rarely eat seed, and they are not a reason to buy a particular mix. A messy corner of leaf litter, a log pile and a dense hedge feed them. If they take anything put out, it is usually a few soaked mealworms on the ground in hard weather, cleared away by dusk. Do not expect them to become feeder birds.",
     nesting:
       "A domed nest of moss and leaves tucked into a hollow, a nest box used on its side, ivy, or a shed. The male may build several nests. The female lines the one she uses. Leave piles of brush and thick climbers through the spring.",
     feeder: false,
@@ -372,7 +372,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "What food brings wrens to a feeder?",
-        a: "Usually none. They hunt insects in cover. A garden with leaf litter and a hedge is more useful than a seed mix. In a hard freeze they may take a few soaked mealworms from a tray.",
+        a: "Usually none. They hunt insects in cover. A garden with leaf litter and a hedge is more useful than a seed mix. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk.",
       },
       {
         q: "Something tiny is singing very loudly in the hedge. Is it a wren?",
@@ -386,7 +386,7 @@ export const birds: Bird[] = [
     summary: "A quiet, sparrow-like bird with a fine bill that shuffles under the feeder.",
     recognise:
       "About sparrow-sized but slimmer, with a thin bill rather than a thick seed beak. Grey head and breast, brown streaked back and flanks. It creeps and shuffles, and it flicks its wings. It is often alone or in a pair, under a bush, not chirping from the roof in a flock. People sometimes call it a hedge sparrow. It is not a sparrow.",
-    food: "Insects, and small seeds on the ground. Under a feeder it takes what tits drop, including broken sunflower hearts. A ground tray with a little heart and a few mealworms suits it better than a hanging tube it will not cling to. It does not dominate a feeder.",
+    food: "Insects, and small seeds on the ground. Under a feeder it takes what tits drop, including broken sunflower hearts. A few soaked mealworms on the ground, cleared by dusk, suit it better than a hanging tube it will not cling to; the RSPB's current advice is not to use a ground tray. It does not dominate a feeder.",
     nesting:
       "A neat cup low in a hedge or a dense shrub. Dunnocks have a complicated breeding life, with more than one male or female sometimes involved at one nest. For the gardener the practical point is the same as for robins: do not cut the hedge in spring, and keep a bit of cover near the ground.",
     feeder: true,
@@ -402,7 +402,7 @@ export const birds: Bird[] = [
       },
       {
         q: "Where should I put food for dunnocks?",
-        a: "On the ground or a low tray, near cover but not so hidden that a cat can sit in it. They pick up small seeds and the broken bits under a hanging feeder.",
+        a: "On the ground near cover, but not so hidden that a cat can sit in it. They pick up small seeds and the broken bits under a hanging feeder.",
       },
     ],
   },
@@ -412,7 +412,7 @@ export const birds: Bird[] = [
     summary: "A large grey pigeon with a white neck patch and a white bar on the wing.",
     recognise:
       "Much larger than a blackbird. Plump and grey, with a small head, a white patch on each side of the neck, and a white bar across the wing that shows in flight. The tail has a dark band at the end. They clap their wings as they take off. A collared dove is smaller, paler, and has a thin black half-collar rather than a white neck patch.",
-    food: "Seed, buds, leaves and spilled grain. They eat brassicas in a vegetable plot and will clear a tray of mixed seed. They are not a bird most people are trying to attract. If pigeons empty the feeder, nyjer is less useful to them because their beaks do not suit the small holes, and a caged feeder lets small birds in while keeping pigeons out. Net the cabbage and the kale.",
+    food: "Seed, buds, leaves and spilled grain. They eat brassicas in a vegetable plot and clear spilled mixed seed. They are not a bird most people are trying to attract. If pigeons empty the feeder, nyjer is less useful to them because their beaks do not suit the small holes, and a caged feeder lets small birds in while keeping pigeons out. Net the cabbage and the kale.",
     nesting:
       "A thin platform of sticks in a tree or a tall shrub, used from spring well into autumn. You may find the nest surprisingly flimsy. The eggs are white. In a garden the practical response to damaged brassicas is to net the crop.",
     feeder: false,
@@ -464,7 +464,7 @@ export const birds: Bird[] = [
     summary: "A spotted thrush, smaller than a blackbird, that hunts on the lawn and smashes snail shells.",
     recognise:
       "Warm brown above, and a cream breast densely marked with arrow-shaped spots. It stands more upright than a blackbird and is smaller. The song is loud and repeats short phrases. A mistle thrush is larger, greyer, and has rounder spots. Young blackbirds are mottled, but they have a dark bill and a less neatly spotted breast.",
-    food: "Worms, insects and snails from the lawn and the beds. They also take fallen fruit and berries. On a table or the ground they will take mealworms and soft fruit. They are not seed-feeder birds, and a tube of sunflower will not bring them in. A song thrush using a stone as an anvil, with broken snail shells around it, is feeding, not vandalising the path.",
+    food: "Worms, insects and snails from the lawn and the beds. They also take fallen fruit and berries. They take soaked mealworms scattered in small amounts on the ground, cleared by dusk, and windfalls left under a fruit tree. They are not seed-feeder birds, and a tube of sunflower will not bring them in. A song thrush using a stone as an anvil, with broken snail shells around it, is feeding, not vandalising the path.",
     nesting:
       "A cup nest in a hedge, shrub or climber, lined with a smooth mud cup. They often raise more than one brood. Leave dense cover, and do not tidy the ivy off a wall in the nesting season. A standard hole-fronted nest box is not what they use.",
     feeder: true,
@@ -476,7 +476,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "What should I feed a song thrush?",
-        a: "Live or dried mealworms, and soft fruit such as apple, on the ground or a low table. They hunt snails and worms themselves if the lawn is not treated and the soil is not paved over. Seed mixes are for the finches and tits, not for thrushes.",
+        a: "Soaked mealworms, a small amount on the ground and cleared by dusk, and windfalls left where they fall. The RSPB's current advice is not to use a bird table. They hunt snails and worms themselves if the lawn is not treated and the soil is not paved over. Seed mixes are for the finches and tits, not for thrushes.",
       },
       {
         q: "Something is smashing snail shells on the path. What is it?",
@@ -502,7 +502,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "What should I feed a nuthatch?",
-        a: "Sunflower hearts, and peanuts in a mesh feeder they can cling to. They also take suet when it is firm. They do not need a ground tray. A feeder hung where they can fly straight to a nearby trunk is the usual setup.",
+        a: "Sunflower hearts, and peanuts in a mesh feeder they can cling to. They also take suet when it is firm. They do not need a tray. A feeder hung where they can fly straight to a nearby trunk is the usual setup.",
       },
       {
         q: "Will a nuthatch use a nest box?",
@@ -528,7 +528,7 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "What should I feed a bullfinch?",
-        a: "Sunflower hearts on a feeder or a tray. They also take seed from the ground under the feeder. Nyjer is optional. They will still come for the buds on a fruit tree in spring whether or not you feed them.",
+        a: "Sunflower hearts in a hanging feeder. They also take seed from the ground under the feeder. Nyjer is optional. They will still come for the buds on a fruit tree in spring whether or not you feed them.",
       },
       {
         q: "Bullfinches are eating the buds on my fruit tree. What helps?",
@@ -568,11 +568,11 @@ export const birds: Bird[] = [
     summary: "A small thrush with a cream stripe over the eye and a rusty patch under the wing, mostly seen in winter.",
     recognise:
       "Smaller than a blackbird and a little smaller than a song thrush. Brown above, with a pale stripe above the eye and a rusty orange patch along the flank, under the wing. The breast is streaked rather than covered in the song thrush’s neat spots. They often arrive in a flock and feed on berries or on a lawn with fieldfares. The rusty patch shows when the wing is lifted.",
-    food: "Berries, including hawthorn and holly, and invertebrates from soft ground. In a garden the useful offering is halved windfall apples on the lawn, not a hanging seed feeder. They will also take soaked mealworms from a ground tray if they are already feeding nearby. Do not put out salted or cooked food. When the ground freezes they rely more on fruit that is still on the shrubs.",
+    food: "Berries, including hawthorn and holly, and invertebrates from soft ground. In a garden the useful offer is berries left on the shrubs and windfalls left where they fall under a fruit tree, not a hanging seed feeder. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground. Do not put out salted or cooked food. When the ground freezes they rely more on fruit that is still on the shrubs.",
     nesting:
       "Most redwings in a UK garden are winter visitors. They arrive in autumn and leave in spring. A few nest in the north of Scotland. A garden in England, Wales or most of Scotland is a feeding place, not a nest site, and they do not use a nest box. Leave berry shrubs uncut until the fruit has been taken.",
     feeder: false,
-    attract: "Halved windfall apples on the lawn, and berries left on hawthorn or holly, are the garden foods they use. Most birds in a UK garden are winter visitors and will not use a nest box.",
+    attract: "Berries left on hawthorn or holly, and windfalls left under a fruit tree, are the garden foods they use. Most birds in a UK garden are winter visitors and will not use a nest box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/redwing" },
     ],
@@ -584,7 +584,7 @@ export const birds: Bird[] = [
       },
       {
         q: "Will redwings eat from a seed feeder?",
-        a: "Usually no. They are thrushes, not finches. Fruit on the ground and berries on the shrub are the foods they come for. A tube of sunflower seed is for the tits.",
+        a: "Usually no. They are thrushes, not finches. Windfalls and berries on the shrub are the foods they come for. A tube of sunflower seed is for the tits.",
       },
     ],
   },
@@ -594,11 +594,11 @@ export const birds: Bird[] = [
     summary: "A large, noisy winter thrush with a grey head, chestnut back and a dark tail.",
     recognise:
       "About the size of a blackbird, often looking bigger because of the way it sits upright. Grey head and rump, chestnut-brown back, black tail, and a spotted breast with a yellow-buff wash. The call is a harsh chak-chak, often from a flock. A redwing is smaller, with a pale eye stripe and a rusty flank. A mistle thrush is also large, but it is paler and more evenly spotted, and it lacks the fieldfare’s grey head and black tail.",
-    food: "Berries and fallen fruit, and worms and other invertebrates when the ground is soft. Halved apples on the lawn are the garden food they use. They often feed with redwings. They are not seed-feeder birds. Leave some hawthorn and holly until the fruit has gone, and do not put out cooked or salted scraps.",
+    food: "Berries and fallen fruit, and worms and other invertebrates when the ground is soft. Windfalls left under a fruit tree are the garden food they use. They often feed with redwings. They are not seed-feeder birds. Leave some hawthorn and holly until the fruit has gone, and do not put out cooked or salted scraps.",
     nesting:
       "Fieldfares are winter visitors in almost every UK garden. They very rarely nest in Britain, and a bird eating apples in December is not choosing a nest site. They do not use a nest box. The useful thing is fruit and an undisturbed lawn while the flock is there.",
     feeder: false,
-    attract: "Halved apples on the lawn, and berries, are the useful offer, often alongside redwings. They are winter visitors in almost every UK garden and very rarely nest here.",
+    attract: "Berries, and windfalls left where they fall, are the useful offer, often alongside redwings. They are winter visitors in almost every UK garden and very rarely nest here.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/fieldfare" },
     ],
@@ -610,7 +610,7 @@ export const birds: Bird[] = [
       },
       {
         q: "What should I put out for fieldfares in a frost?",
-        a: "Apples on the ground. Break ice on a shallow dish of water as well. Seed and suet are for other species. Remove fruit that has gone mouldy.",
+        a: "Windfalls left where they fall, and berries left on the shrubs. The RSPB's current guidance advises against scattering other foods on the ground. Change water daily if you offer it. Seed and suet are for other species. Remove fruit that has gone mouldy.",
       },
     ],
   },
@@ -624,7 +624,7 @@ export const birds: Bird[] = [
     nesting:
       "Bramblings breed in northern forests, not in a UK garden. A winter flock does not mean you should put up a box for them. Leave the nest boxes for tits and sparrows. Most birds leave in spring.",
     feeder: true,
-    attract: "Sunflower hearts and mixed seed on the ground under a feeder, often beside chaffinches, are what they take in a garden. They breed in northern forests, not in a UK nest box.",
+    attract: "Seed spilled under a hanging feeder, often beside chaffinches, is what they take in a garden. They breed in northern forests, not in a UK nest box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/brambling" },
     ],
@@ -646,11 +646,11 @@ export const birds: Bird[] = [
     summary: "A grey warbler. The male has a black cap, the female a brown one. Some spend winter in gardens.",
     recognise:
       "Smaller than a sparrow, grey-brown, with a thin bill. The male’s cap is glossy black and does not extend onto the cheeks as a bib. The female and young birds have a chestnut-brown cap. It is not a tit: the bill is fine, and there is no blue or yellow plumage. In winter a blackcap on the bird table is often assertive, flicking its wings at other birds.",
-    food: "In summer, insects. In winter, garden birds take soft fruit, especially halved apples, and suet or fat from a table or a cage. They may also take soaked mealworms. They are not a reason to put out bread as the main food. If a mild spell makes suet soft enough to smear, take it down. A blackcap that visits in December is usually a winter visitor from continental Europe. The blackcaps that nest in Britain mostly leave in autumn. One winter bird does not prove that the same bird nested in the hedge.",
+    food: "In summer, insects. In winter, garden birds take soft fruit and windfalls, and suet or fat from a hanging cage. They may also take soaked mealworms. They are not a reason to put out bread as the main food. If a mild spell makes suet soft enough to smear, take it down. A blackcap that visits in December is usually a winter visitor from continental Europe. The blackcaps that nest in Britain mostly leave in autumn. One winter bird does not prove that the same bird nested in the hedge.",
     nesting:
       "A cup low in a shrub, built by the birds that breed here in spring and summer. They do not use a hole-fronted nest box. Leave dense shrubs uncut while birds are nesting. A wintering blackcap is feeding, not building.",
     feeder: true,
-    attract: "In winter, halved apples and suet or fat from a table or a cage are the garden foods they take. Leave dense shrubs uncut for the birds that nest here in summer. They do not use a hole-fronted box.",
+    attract: "In winter, suet or fat in a hanging cage, and windfalls left under a fruit tree, are the garden foods they take. Leave dense shrubs uncut for the birds that nest here in summer. They do not use a hole-fronted box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackcap" },
     ],
@@ -672,11 +672,11 @@ export const birds: Bird[] = [
     summary: "A slim, pale dove with a thin black half-collar, common in gardens all year.",
     recognise:
       "Smaller and slimmer than a wood pigeon, with a longer-looking tail. Pale buff-grey all over, with a narrow black half-collar on the back of the neck, edged white. The tail has white corners that show when it is spread. There is no white neck patch and no broad white bar across the wing, which is how a wood pigeon looks. The song is a repeated three-note coo.",
-    food: "Seed and grain, mostly from the ground. They take spilled sunflower hearts and mixed seed under a feeder, and they will sit on a bird table. A hanging tube with short perches is a poor fit for them. If they are clearing the ground, put out less at a time so it is eaten while it is fresh. They also take buds and shoots. Net brassicas if pigeons of either kind are stripping them. Do not offer salted or dry-roasted nuts.",
+    food: "Seed and grain, mostly from the ground. They take spilled sunflower hearts and mixed seed under a feeder. A hanging tube with short perches is a poor fit for them. If they are clearing the ground, put out less at a time so it is eaten while it is fresh. They also take buds and shoots. Net brassicas if pigeons of either kind are stripping them. Do not offer salted or dry-roasted nuts.",
     nesting:
       "A thin platform of twigs in a tree, a climber or on a ledge, used from spring into autumn and sometimes more than once. The nest can look unfinished. They do not use a tit box. A dove on the lawn in December is feeding, not nesting.",
     feeder: true,
-    attract: "Spilled sunflower hearts and mixed seed on the ground, or on a bird table, suit them better than a hanging tube with short perches. They nest on a thin platform of twigs in a tree, a climber or on a ledge.",
+    attract: "They pick up seed spilled under a hanging feeder; the RSPB's current advice is not to use a bird table or scatter seed on the ground for them. They nest on a thin platform of twigs in a tree, a climber or on a ledge.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/collared-dove" },
     ],
@@ -698,7 +698,7 @@ export const birds: Bird[] = [
     summary: "A bold black-and-white crow with a long tail, common in UK gardens and often seen on lawns and roofs.",
     recognise:
       "Black head, breast and back, with a white belly and white patches on the wings. The tail is long and often shows a green or purple sheen in good light. It walks or hops on the ground, and the flight is a mix of flaps and glides. It is larger than a jackdaw and more pied than a carrion crow.",
-    food: "Magpies are opportunistic. The RSPB describes a diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds. In gardens they may take leftover food and visit a feeder for scraps or fat. They are not a reason to stop feeding other birds. A hanging feeder, kept clean, still suits tits and finches.",
+    food: "Magpies are opportunistic. The RSPB describes a diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds. In gardens they may visit a feeder for fat. They are not a reason to stop feeding other birds. A hanging feeder, kept clean, still suits tits and finches.",
     nesting:
       "They build a large, domed nest of sticks, often high in a tree or a tall hedge, from March to June. They do not use a tit box. Leave a tall tree or a thick hedge if you have one. A magpie on the lawn in winter is feeding, not nesting.",
     feeder: true,
@@ -715,7 +715,7 @@ export const birds: Bird[] = [
       },
       {
         q: "Will a magpie use a bird feeder?",
-        a: "They may take scraps or fat, usually from a table or the ground, and they often visit only briefly. Tits and finches still use hanging feeders. Keep feeders clean, as you would for any visitor.",
+        a: "They may take fat from a hanging feeder or pick up what falls, and they often visit only briefly. The RSPB's current advice is not to use bird tables or put scraps on the ground. Tits and finches still use hanging feeders. Keep feeders clean, as you would for any visitor.",
       },
     ],
   },
@@ -752,7 +752,7 @@ export const birds: Bird[] = [
     summary: "A small, sociable crow with a grey nape and a pale eye, often in pairs or small groups around roofs and chimneys.",
     recognise:
       "Smaller than a carrion crow, with a short bill, a pale grey eye, and a grey nape and back of the head. The rest of the plumage is black. They walk on lawns and roofs, and they often call with a short, sharp sound. Pairs stay close.",
-    food: "Invertebrates, grain, fruit and scraps. The RSPB notes that they visit garden feeders, often only briefly. They may take fat, scraps or seed from a table or the ground. A hanging feeder of sunflower hearts still suits smaller birds. Follow the same seasonal rule as for other seed-eaters: seeds and peanuts from 1 November to 30 April.",
+    food: "Invertebrates, grain, fruit and scraps. The RSPB notes that they visit garden feeders, often only briefly. They may take fat or seed spilled under a hanging feeder. A hanging feeder of sunflower hearts still suits smaller birds. Follow the same seasonal rule as for other seed-eaters: seeds and peanuts from 1 November to 30 April.",
     nesting:
       "They nest in cavities: chimneys, holes in trees, and large nest boxes. A small tit box is the wrong size. If you want to offer a box, it needs to be a large cavity box, and only if you are content to have a noisy family on the building. They nest in spring and early summer.",
     feeder: true,
@@ -769,7 +769,7 @@ export const birds: Bird[] = [
       },
       {
         q: "Do jackdaws use ordinary bird feeders?",
-        a: "They may drop in for fat or scraps, often in a pair, and they usually do not stay long. They are more often on the lawn or the roof than clinging to a seed tube.",
+        a: "They may drop in for fat, often in a pair, and they usually do not stay long. They are more often on the lawn or the roof than clinging to a seed tube.",
       },
     ],
   },
@@ -778,12 +778,12 @@ export const birds: Bird[] = [
     name: "Pied wagtail",
     summary: "A black-and-white bird with a long tail that wags constantly, often on pavements, roofs and the edges of puddles.",
     recognise:
-      "The usual UK bird is the pied wagtail, with a black or very dark back, a white face, a black bib, and a long, narrow black-and-white tail that wags up and down. It runs in short bursts, then pauses. It is slimmer than a sparrow and spends most of its time on the ground or a roof, not in a tree.",
-    food: "Insects and other small invertebrates are the main diet, taken from the ground, from roofs, and from the edges of water. In winter the RSPB notes that they also take seeds and scraps. In a garden they may take small amounts of mealworms or crumbs of fat, usually from the ground rather than a hanging tube.",
+      "The usual UK bird is the pied wagtail, with a black back in the breeding male (greyer in females and in winter), a white face, a black bib, and a long, narrow black-and-white tail that wags up and down. It runs in short bursts, then pauses. It is slimmer than a sparrow and spends most of its time on the ground or a roof, not in a tree.",
+    food: "Insects and other small invertebrates are the main diet, taken from the ground, from roofs, and from the edges of water. In winter the RSPB notes that they also take seeds and scraps. In a garden they may take a few soaked mealworms on the ground, cleared by dusk, rather than food from a hanging tube.",
     nesting:
       "A cup in a cavity, a hole in a wall, a bank, or under a roof, used from April to July. They can raise more than one brood. They do not use a small tit box in the usual way, though a hole or an open crevice in a building may be used. Leave gaps in walls and outbuildings if you can.",
     feeder: true,
-    attract: "Open ground, a shallow puddle or a dripping gutter, and a few insects will do more than a seed feeder. In winter, a few mealworms on a clean, raised tray, brought in if they are left, is a more useful offer than mixed seed.",
+    attract: "Open ground, a shallow puddle or a dripping gutter, and a few insects will do more than a seed feeder. In winter, a few soaked mealworms on the ground, cleared by dusk, are a more useful offer than mixed seed. The RSPB's current advice is not to use trays or tables.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/pied-wagtail" },
     ],
@@ -791,11 +791,11 @@ export const birds: Bird[] = [
     faqs: [
       {
         q: "Why does it wag its tail?",
-        a: "The constant wag is how you recognise the bird. The RSPB treats it as a normal part of the way the bird moves, not a sign of distress.",
+        a: "The constant up-and-down wag is normal for the bird and one of the easiest ways to recognise it. It is not a sign of distress.",
       },
       {
-        q: "Will a pied wagtail use a bird table?",
-        a: "Sometimes, especially in winter for scraps or mealworms, but most of their food is insects they find themselves on roofs, car parks and lawns.",
+        q: "Will a pied wagtail come to a bird feeder?",
+        a: "Rarely. In winter a few may take soaked mealworms from the ground, but most of their food is insects they find themselves on roofs, car parks and lawns. The RSPB's current advice is not to use a bird table.",
       },
     ],
   },
@@ -863,7 +863,7 @@ export const birds: Bird[] = [
     nesting:
       "A cup of grass, moss and earth, usually high in a tree, used from early spring, sometimes with more than one brood. They do not use a nest box. Leave tall trees and do not strip every berry bush. The mistle thrush has been on the UK Red List since 2015, according to the RSPB, which is a reason to keep berry trees standing.",
     feeder: true,
-    attract: "A tall tree, a holly, rowan or hawthorn with berries left on, and an undisturbed lawn for worms, will do more than a feeder. In winter, fallen apples can be left on the grass, as you would for blackbirds and fieldfares.",
+    attract: "A tall tree, a holly, rowan or hawthorn with berries left on, and an undisturbed lawn for worms, will do more than a feeder. In winter, windfalls can be left where they fall under a fruit tree.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/mistle-thrush" },
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/mistle-thrush" },
@@ -913,7 +913,7 @@ export const birds: Bird[] = [
     summary: "A countryside sparrow with a chestnut cap and a black spot on a white cheek; males and females look alike.",
     recognise:
       "Smaller than a house sparrow, with a rich chestnut cap, a white cheek with a neat black spot, a black bib, and a brown, streaked back. Both sexes look the same, which is the quick difference from the house sparrow, where only the male has a grey cap and a large black bib, and the female is plainer brown. Tree sparrows are more often in farmland and the edges of villages than in the middle of a city.",
-    food: "Seeds and grain, and insects in the breeding season, especially for the young. In rural gardens they will use a hanging feeder or take seed from the ground, including sunflower hearts and mixed seed, in the RSPB's 1 November to 30 April window. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms or suet if you offer anything.",
+    food: "Seeds and grain, and insects in the breeding season, especially for the young. In rural gardens they will use a hanging feeder of sunflower hearts or mixed seed, and pick up what falls under it, in the RSPB's 1 November to 30 April window. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms or suet if you offer anything.",
     nesting:
       "A hole nester: a tree hole, a farm building, or a hole-fronted nest box in a quiet rural garden. They sometimes nest in small colonies. They can raise more than one brood in spring and summer. The tree sparrow is on the UK Red List, according to the RSPB, so a box and a nearby hedge are worth leaving in place. A hole-fronted box of the sort sold for sparrows is the usual offer.",
     feeder: true,
@@ -993,7 +993,7 @@ export const birds: Bird[] = [
     name: "House martin",
     summary: "A summer visitor that catches insects in the air and builds a mud cup under the eaves of houses.",
     recognise:
-      "Blue-black upper parts, a bright white rump, white underparts, short legs with white feathers, and a shallowly forked tail. It is smaller than a swallow. A swallow has long tail streamers and a red throat, and it is darker below; a swift is larger, all dark, with a longer, scythe-shaped wing, and it almost never perches on a building. House martins often fly in small groups around roofs.",
+      "Blue-black upper parts, a bright white rump, white underparts, short legs with white feathers, and a shallowly forked tail. It is smaller than a swallow. A swallow has long tail streamers, a red throat and no white rump; a swift is larger and all dark, with long, scythe-shaped wings, and it does not perch on wires the way swallows and martins do. House martins often fly in small groups around roofs.",
     food: "Flying insects, taken on the wing. They do not use a bird feeder. A garden that avoids insecticides, and that has some damp mud nearby in late spring, is more use than any bag of seed.",
     nesting:
       "A cup of mud pellets, stuck under the eaves or on a similar overhang, built from May, with birds arriving in April and leaving in September or October. The RSPB notes that old nests are often reused, and that the cups cause no damage to the building. They can raise more than one brood. It is illegal to intentionally damage or destroy the nest of a wild bird while it is in use or being built. The house martin is on the UK Red List, according to the RSPB, so an old cup left in place is worth more than a tidy fascia.",
@@ -1179,7 +1179,7 @@ export function birdSearchDescription(bird: Bird): string {
     case "wren":
       return "Wrens in a UK garden live on insects and spiders in hedges and leaf litter. They rarely use a seed feeder. How to recognise one and how to help it.";
     case "house-sparrow":
-      return "House sparrows in a UK garden take sunflower hearts and mixed seed, on hanging feeders and on the ground. How to recognise one and where it nests.";
+      return "House sparrows in a UK garden take sunflower hearts and mixed seed, in hanging feeders. How to recognise one and where it nests.";
     default:
       return `What to feed a ${bird.name.toLowerCase()} in a UK garden, plus how to recognise one and where it nests.`;
   }

@@ -53,6 +53,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </div>
         <p className="mt-3 text-sm text-muted-foreground">
           By {BYLINE} · {formatLongDate(guide.date)}
+          {guide.updated ? <> · Updated {formatLongDate(guide.updated)}</> : null}
         </p>
         <p className="mt-4 text-lg text-muted-foreground">{guide.description}</p>
       </header>
@@ -82,6 +83,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           description: guide.description,
           path,
           datePublished: guide.date,
+          dateModified: guide.updated,
         })}
       />
       <JsonLd data={faqJsonLd(guide.faqs)} />

@@ -49,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const guides: MetadataRoute.Sitemap = getGuides().map((guide) => ({
     url: absoluteUrl(`/guides/${guide.slug}`),
-    lastModified: guide.date,
+    lastModified: guide.updated ?? guide.date,
     changeFrequency: "monthly" as const,
     priority: 0.7,
     alternates: { languages: absoluteLanguages(`/guides/${guide.slug}`) },

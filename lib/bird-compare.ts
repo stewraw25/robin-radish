@@ -213,7 +213,7 @@ export const comparePairs: ComparePair[] = [
       "Bramblings are winter visitors and often feed with chaffinches, under a feeder or on beech mast. The RSPB marks are the rump, the breast, and the wing pattern.",
     subjects: [{ kind: "site", slug: "chaffinch" }, { kind: "site", slug: "brambling" }],
     rows: [
-      { feature: "Male in winter", cells: ["A pink-buff breast, a blue-grey cap in breeding dress, and bold white flashes in the wings and tail.", "An orange breast and shoulder, a mottled dark head, and a white rump that shows in flight."] },
+      { feature: "Male", cells: ["A pink-buff breast, a blue-grey cap that is brightest in spring, and bold white flashes in the wings and tail.", "An orange breast and shoulder, a mottled dark head, and a white rump that shows in flight."] },
       { feature: "Female", cells: ["A paler, browner chaffinch, still with clear white wing bars.", "A duller orange-buff brambling, but still with a white rump."] },
       { feature: "When you see them", cells: ["A resident bird, in gardens all year.", "A winter visitor. They breed in northern forests, not in a UK garden nest box."] },
     ],

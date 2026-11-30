@@ -15,7 +15,7 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "January is a harvesting and planning month in most UK gardens. The soil is cold, and often frozen or sodden, so outdoor sowing is not the job. Under cover, leeks and onions from seed can be started on a bright windowsill. Garlic and shallot sets can still be planted if the ground is workable. Bare-root fruit bushes and rhubarb crowns can go in on the same terms. What you pick now was sown last year.",
     birds:
-      "Days are short and insects are scarce. This is inside the RSPB's 1 November to 30 April window, so seeds and peanuts can go out as well as mealworms and suet, in hanging feeders rather than on a bird table. Robins and blackbirds take mealworms and windfall fruit. Blue tits and great tits use sunflower hearts and suet. Goldfinches take nyjer as well as hearts. Starlings clear suet quickly. The RSPB's Big Garden Birdwatch 2027 is on 29 to 31 January; an hour's count, following their rules, is on the [Birdwatch guide](/guides/big-garden-birdwatch). Magpies and jackdaws work the lawn and may take scraps. Where ring-necked parakeets already occur, they may still be on the sunflower hearts. Break ice on a shallow dish of water in the morning, and only put water out if you can change it every day. Carrion crows may visit a garden feeder, often cautiously at first; rooks are more often in flocks in fields and on large lawns, according to the RSPB. A winter chiffchaff is possible, as increasing numbers now stay through the colder months.",
+      "Days are short and insects are scarce. This is inside the RSPB's 1 November to 30 April window, so seeds and peanuts can go out as well as mealworms and suet, in hanging feeders; the RSPB's current advice is not to use a bird table. Robins and blackbirds take mealworms and windfall fruit. Blue tits and great tits use sunflower hearts and suet. Goldfinches take nyjer as well as hearts. Starlings clear suet quickly. The RSPB's Big Garden Birdwatch 2027 is on 29 to 31 January; an hour's count, following their rules, is on the [Birdwatch guide](/guides/big-garden-birdwatch). Magpies and jackdaws work the lawn and may take scraps. Where ring-necked parakeets already occur, they may still be on the sunflower hearts. Break ice on a shallow dish of water in the morning, and only put water out if you can change it every day. Carrion crows may visit a garden feeder, often cautiously at first; rooks are more often in flocks in fields and on large lawns, according to the RSPB. A winter chiffchaff is possible, as increasing numbers now stay through the colder months.",
     birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "starling", "nuthatch", "siskin", "magpie", "jackdaw", "ring-necked-parakeet", "sparrowhawk", "tree-sparrow", "rook", "carrion-crow", "chiffchaff"],
     faqs: [
       {
@@ -28,7 +28,7 @@ export const monthNotes: Record<number, MonthNote> = {
       },
       {
         q: "What should I put out for birds in January?",
-        a: "Sunflower hearts and suet in hanging feeders cover tits, finches and starlings. Mealworms in a hanging feeder suit robins and blackbirds. The RSPB prefers hanging feeders to a bird table. Offer water only if you can change it every day, and clear ice in the morning. Put out what will be eaten while it is still fresh.",
+        a: "Sunflower hearts and suet in hanging feeders cover tits, finches and starlings. Mealworms in a hanging feeder suit robins and blackbirds. The RSPB's current advice is not to use a bird table. Offer water only if you can change it every day, and clear ice in the morning. Put out what will be eaten while it is still fresh.",
       },
     ],
   },
@@ -235,7 +235,7 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "November sowing is a short list. In the south, broad beans and hardy peas can still go in, ideally under a cloche. Garlic, shallot sets, rhubarb crowns and bare-root fruit bushes can be planted while the soil is workable. In the north, outdoor sowing of those beans and peas has finished in this list. The harvest is what is standing: leeks, parsnips, sprouts, kale and the last chard and parsley. Stay off wet soil.",
     birds:
-      "This is the core feeding season, inside the RSPB's 1 November to 30 April window. Robins, blackbirds, blue tits, great tits and goldfinches use hearts and suet in hanging feeders. Redwings and fieldfares take berries and windfall apples. Bramblings may join chaffinches on seed spilled under the feeder. Offer less at a time when the weather is wet, because damp seed goes mouldy. Where ring-necked parakeets already occur, visits often peak in November and December. Mistle thrushes may hold a holly or rowan. In farmland and village gardens, tree sparrows may use a hanging feeder in this winter window. Wash a feeder that smells sour, and prefer hanging feeders to a bird table.",
+      "This is the core feeding season, inside the RSPB's 1 November to 30 April window. Robins, blackbirds, blue tits, great tits and goldfinches use hearts and suet in hanging feeders. Redwings and fieldfares take berries and windfall apples. Bramblings may join chaffinches on seed spilled under the feeder. Offer less at a time when the weather is wet, because damp seed goes mouldy. Where ring-necked parakeets already occur, visits often peak in November and December. Mistle thrushes may hold a holly or rowan. In farmland and village gardens, tree sparrows may use a hanging feeder in this winter window. Wash a feeder that smells sour, and use hanging feeders, not a bird table, as the RSPB now advises.",
     birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "redwing", "fieldfare", "brambling", "ring-necked-parakeet", "mistle-thrush", "magpie", "jay", "tree-sparrow", "rook", "carrion-crow"],
     faqs: [
       {
@@ -248,7 +248,7 @@ export const monthNotes: Record<number, MonthNote> = {
       },
       {
         q: "How should birds be fed in a wet November?",
-        a: "Little and often. Suet and sunflower hearts in a hanging feeder that sheds rain stay usable longer than mixed seed on a table in the open. Clean anything that has clumped, and break ice on the water if you can change it every day.",
+        a: "Little and often. Suet and sunflower hearts in a hanging feeder that sheds rain stay usable longer than seed left in the open, and the RSPB now advises against bird tables. Clean anything that has clumped, and break ice on the water if you can change it every day.",
       },
     ],
   },
@@ -257,7 +257,7 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "December is the quietest sowing month. Garlic, shallot sets, rhubarb crowns and bare-root fruit bushes are the planting if you missed autumn and the soil is not frozen. There is nothing useful to sow outdoors in this list. Harvest leeks, parsnips, sprouts and kale as you need them, and check stored potatoes and onions for rot. Leave the digging if the ground is wet. A windowsill pot of pea shoots is a kitchen job, not a garden row.",
     birds:
-      "Short days. Blue tits, coal tits and great spotted woodpeckers use suet and sunflower hearts in hanging feeders. Starlings finish suet quickly. Robins and blackbirds take mealworms and fruit. Fieldfares and redwings take apples on the lawn. A blackcap may take fruit and suet. Collared doves pick up spilled seed. Where ring-necked parakeets already occur, they are often obvious at feeders this month. Pied wagtails pick over roofs and puddles in towns. Break ice on a shallow dish if you can change the water every day, and fill feeders in the morning. Increasing numbers of chiffchaffs now stay through the winter, according to the RSPB. Carrion crows and, in more open country, flocks of rooks may use a large garden or a nearby field.",
+      "Short days. Blue tits, coal tits and great spotted woodpeckers use suet and sunflower hearts in hanging feeders. Starlings finish suet quickly. Robins and blackbirds take mealworms and fruit. Fieldfares and redwings take berries and windfalls. A blackcap may take fruit and suet. Collared doves pick up spilled seed. Where ring-necked parakeets already occur, they are often obvious at feeders this month. Pied wagtails pick over roofs and puddles in towns. Break ice on a shallow dish if you can change the water every day, and fill feeders in the morning. Increasing numbers of chiffchaffs now stay through the winter, according to the RSPB. Carrion crows and, in more open country, flocks of rooks may use a large garden or a nearby field.",
     birdSlugs: ["robin", "blackbird", "blue-tit", "coal-tit", "starling", "fieldfare", "redwing", "blackcap", "collared-dove", "ring-necked-parakeet", "pied-wagtail", "jackdaw", "goldcrest", "rook", "carrion-crow", "chiffchaff"],
     faqs: [
       {

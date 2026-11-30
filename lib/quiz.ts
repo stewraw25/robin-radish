@@ -53,7 +53,7 @@ export const BIRD_OPTIONS: { id: BirdGroup; label: string }[] = [
 export const FEEDER_OPTIONS: { id: Feeder; label: string; hint: string }[] = [
   { id: "hanging", label: "A hanging seed feeder", hint: "The tube or cage most people start with." },
   { id: "nyjer", label: "A nyjer feeder", hint: "Fine mesh and very small holes." },
-  { id: "ground", label: "A ground tray or bird table", hint: "The RSPB prefers hanging feeders; use a tray only if you keep it small, dry and cleaned weekly." },
+  { id: "ground", label: "A ground tray or bird table", hint: "The RSPB now advises against bird tables and trays; the result will point you to a hanging feeder instead." },
   { id: "suet", label: "A suet cage or fat-ball feeder", hint: "For blocks, pellets or balls." },
   { id: "none", label: "No feeder yet", hint: "You can still put food out while you decide." },
 ];
@@ -61,7 +61,7 @@ export const FEEDER_OPTIONS: { id: Feeder; label: string; hint: string }[] = [
 export const BUDGET_OPTIONS: { id: Budget; label: string; hint: string }[] = [
   { id: "one", label: "One food", hint: "Keep the routine simple." },
   { id: "two", label: "Two foods", hint: "Enough for most small gardens." },
-  { id: "few", label: "A few foods", hint: "Room for a tray as well as a feeder." },
+  { id: "few", label: "A few foods", hint: "Room for more than one hanging feeder." },
 ];
 
 export const SQUIRREL_OPTIONS: { id: Squirrels; label: string }[] = [
@@ -89,7 +89,7 @@ export const FOODS: Record<FoodId, { name: string; explanation: string }> = {
   mealworms: {
     name: "Mealworms",
     explanation:
-      "Dried or live larvae. Robins and blackbirds often take them readily. Soak dried mealworms in water first so they are easier to eat and carry some moisture. The RSPB prefers a hanging feeder to a bird table.",
+      "Dried or live larvae. Robins and blackbirds often take them readily. Soak dried mealworms in water first so they are easier to eat and carry some moisture. The RSPB's current advice is to use a hanging feeder, not a bird table; a small amount scattered on the ground is fine if it is cleared by dusk.",
   },
   "mixed-seed": {
     name: "Mixed seed",
@@ -146,7 +146,7 @@ export function recommend(answers: QuizAnswers): QuizResult | { error: string } 
   };
 
   if (answers.birds.includes("robins")) {
-    note("mealworms", "Robins and blackbirds often take mealworms from a tray.", 3);
+    note("mealworms", "Robins and blackbirds often take soaked mealworms from a hanging mealworm feeder.", 3);
     note("sunflower-hearts", "They also eat sunflower hearts.", 2);
   }
   if (answers.birds.includes("tits")) {
@@ -159,7 +159,7 @@ export function recommend(answers: QuizAnswers): QuizResult | { error: string } 
   }
   if (answers.birds.includes("sparrows")) {
     note("sunflower-hearts", "Sparrows and dunnocks eat sunflower hearts.", 2);
-    note("mixed-seed", "A mixed seed with plenty of sunflower and millet suits sparrows on a table.", 2);
+    note("mixed-seed", "A mixed seed with plenty of sunflower and millet suits sparrows in a hanging feeder.", 2);
   }
   if (answers.birds.includes("starlings")) {
     note("suet", "Starlings take suet readily.", 3);
@@ -168,7 +168,7 @@ export function recommend(answers: QuizAnswers): QuizResult | { error: string } 
   if (answers.birds.includes("mix")) {
     note("sunflower-hearts", "Sunflower hearts are a straightforward food when several species visit.", 3);
     note("suet", "Suet adds a second food for cold days.", 1);
-    note("mixed-seed", "A mixed seed is a third option if you want variety on a table.", 1);
+    note("mixed-seed", "A mixed seed is a third option if you want variety in a second hanging feeder.", 1);
   }
 
   if (answers.feeder === "hanging") {
@@ -176,7 +176,7 @@ export function recommend(answers: QuizAnswers): QuizResult | { error: string } 
   } else if (answers.feeder === "nyjer") {
     note("nyjer", "You already have the fine-mesh feeder nyjer needs.", 3);
   } else if (answers.feeder === "ground") {
-    note("mealworms", "Offer mealworms in a hanging feeder. If you already have a tray, keep it small, dry, and cleaned and moved each week.", 2);
+    note("mealworms", "Offer mealworms in a hanging feeder. The RSPB's current advice is to stop using trays and bird tables.", 2);
     note("sunflower-hearts", "Hearts can go in a hanging feeder from 1 November to 30 April.", 1);
   } else if (answers.feeder === "suet") {
     note("suet", "You already have somewhere to hang suet.", 2);
@@ -200,7 +200,7 @@ export function recommend(answers: QuizAnswers): QuizResult | { error: string } 
   } else if (chosen.includes("nyjer") && answers.feeder !== "nyjer") {
     feederNote = "Nyjer needs its own feeder with tiny holes. It spills straight through a normal seed feeder.";
   } else if (chosen.includes("mealworms") && answers.feeder === "hanging") {
-    feederNote = "Mealworms can go in a hanging feeder. The RSPB prefers that to a bird table or a flat tray.";
+    feederNote = "Mealworms can go in a hanging feeder. The RSPB's current advice is not to use a bird table or a flat tray.";
   }
 
   let squirrelNote: string | null = null;

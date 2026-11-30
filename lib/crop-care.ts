@@ -678,7 +678,15 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
   if (crop.slug === "rhubarb") {
     faqs.unshift({
       q: "When can I harvest rhubarb I have just planted?",
-      a: "Not in the first year. Leave the stems so the plant can establish. Plant bare-root crowns from November to March, with the tip just above the soil, 75 to 90 cm apart, only where the ground is workable. In later years, pull stems from spring into early summer and always leave some on the plant.",
+      a: "Not in the first year. Leave the stems so the plant can establish. The RHS says to pick just a few in the second year and harvest normally from the third, taking up to a third of the stalks at any one time. Plant bare-root crowns from November to March, with the tip just above the soil, 75 to 90 cm apart, only where the ground is workable.",
+    });
+    faqs.push({
+      q: "When should I stop picking rhubarb?",
+      a: "Most varieties can be picked from April or May. The RHS advice is to stop in late June or early July, or take only a few stalks from an established clump after that, so the plant is not weakened. Pull and twist each stalk at the base rather than cutting it. The leaves are not eaten.",
+    });
+    faqs.push({
+      q: "What do I do with rhubarb in autumn and winter?",
+      a: "Let the leaves die back naturally in autumn, then clear them away so the crown is exposed to winter cold, which the RHS says is needed to trigger new growth in spring. Rhubarb is hardy and needs no winter protection. An established crown can be covered with a forcing jar or a bucket in late winter for earlier, paler stems, usually ready four to eight weeks after covering. After that first flush, take the cover off and let later stems grow normally, and the RHS advises against forcing the same plant in consecutive years.",
     });
   }
   return faqs;

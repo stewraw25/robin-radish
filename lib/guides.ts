@@ -10,6 +10,8 @@ export type Guide = {
   title: string;
   description: string;
   date: string;
+  /** Optional YYYY-MM-DD of the last substantive revision. */
+  updated?: string;
   category: GuideCategory;
   blocks: Block[];
   faqs: Faq[];
@@ -29,6 +31,10 @@ function parseGuide(file: string): Guide {
     throw new Error(`${file} needs title, description and date in frontmatter`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`${file} date must be YYYY-MM-DD`);
+  const updated = data.updated || undefined;
+  if (updated && (!/^\d{4}-\d{2}-\d{2}$/.test(updated) || updated < date)) {
+    throw new Error(`${file} updated must be YYYY-MM-DD and not before date`);
+  }
   if (category !== "grow" && category !== "birds") {
     throw new Error(`${file} category must be grow or birds`);
   }
@@ -39,6 +45,7 @@ function parseGuide(file: string): Guide {
     title,
     description,
     date,
+    updated,
     category,
     blocks,
     faqs,

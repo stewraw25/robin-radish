@@ -41,7 +41,7 @@
   "birds": [
     {
       "name": "Winter thrushes",
-      "detail": "Redwings and fieldfares move between berry hedges and gardens. Halved apples on the lawn are the food they use. They ignore a tube of seed."
+      "detail": "Redwings and fieldfares move between berry hedges and gardens. Berries and windfalls are the food they use. They ignore a tube of seed."
     },
     {
       "name": "Blackcaps",
@@ -53,7 +53,7 @@
     },
     {
       "name": "Robins",
-      "detail": "Soaked mealworms in a hanging feeder, with a clear view. The RSPB prefers hanging feeders to a bird table; if you still use a tray, keep it small, dry, and cleaned and moved each week."
+      "detail": "Soaked mealworms in a hanging feeder, with a clear view. The RSPB's current advice is not to use a bird table or a tray; a few mealworms on the ground are fine if cleared by dusk."
     }
   ],
   "food": [
@@ -71,7 +71,7 @@
     },
     {
       "name": "Apples",
-      "detail": "Sound windfalls, halved, on the ground. Clear them when they collapse into a brown mush."
+      "detail": "Windfalls left where they fall under the tree. Clear them when they collapse into a brown mush."
     }
   ],
   "also": [

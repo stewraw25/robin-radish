@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -88,12 +87,16 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
       </header>
 
       <figure className="mt-6 max-w-3xl overflow-hidden rounded-xl border border-border bg-card">
-        <Image
-          src={publicAsset(`plates/${month.slug}.webp`)}
+        {/* A plain img so phones get the 768px plate; next/image cannot build a srcset for a static export. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={publicAsset(`plates/${month.slug}-768.webp`)}
+          srcSet={`${publicAsset(`plates/${month.slug}-768.webp`)} 768w, ${publicAsset(`plates/${month.slug}.webp`)} 1152w`}
+          sizes="(max-width: 48rem) 100vw, 48rem"
           alt={`Drawing for ${month.label} from the 2027 sowing calendar. It is a plate, not a photograph.`}
           width={1152}
           height={864}
-          unoptimized
+          decoding="async"
           className="h-auto w-full"
         />
         <figcaption className="px-4 py-3 text-sm text-muted-foreground">
