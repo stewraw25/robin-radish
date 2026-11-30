@@ -797,6 +797,10 @@ export const birds: Bird[] = [
         q: "Will a pied wagtail come to a bird feeder?",
         a: "Rarely. In winter a few may take soaked mealworms from the ground, but most of their food is insects they find themselves on roofs, car parks and lawns. The RSPB's current advice is not to use a bird table.",
       },
+      {
+        q: "Why are there lots of pied wagtails in a town centre at dusk?",
+        a: "They are gathering to roost. The RSPB notes that pied wagtails can be seen at dusk forming large roosts in city centres. It is ordinary behaviour for the species, not a sign that something is wrong.",
+      },
     ],
   },
   {
