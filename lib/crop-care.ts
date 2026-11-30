@@ -29,6 +29,12 @@ const care: Record<string, CropCare> = {
       "Chocolate spot shows as brown marks on the leaves in a damp spell.",
       "Mice take ungerminated seed, and a hard frost can blacken an autumn sowing in a cold garden.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow broad beans indoors in February to March, and sow them outdoors in February to April, October to November in the south, and March to May, October in the north. The harvest window is June to August in the south, and July to September in the north. Hardy types can be sown in autumn in milder gardens, or in pots under cover. In the north, spring sowing is the more reliable outdoor crop. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow broad beans", href: "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own" },
+    ],
   },
   peas: {
     position: "Sun, and soil that is not waterlogged. Most types need something to climb.",
@@ -38,6 +44,12 @@ const care: Record<string, CropCare> = {
       "Mice and pigeons take seed and seedlings.",
       "Pea moth maggots turn up inside summer pods.",
       "Mildew is common late in the season if the plants are dry.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow peas indoors in February to March, and sow them outdoors in March to June, October to November in the south, and April to June in the north. The harvest window is May to September in the south, and June to September in the north. Autumn sowing is for hardy types in a mild garden, ideally under a cloche. Give them something to climb. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow peas", href: "https://www.rhs.org.uk/vegetables/peas/grow-your-own" },
     ],
   },
   "french-beans": {
@@ -49,15 +61,47 @@ const care: Record<string, CropCare> = {
       "Slugs graze young plants.",
       "Halo blight and other leaf spots spread in wet weather. Do not save seed from plants with spotted leaves.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow french beans indoors in April to May, and sow them outdoors in May to July in the south, and June to July in the north, and plant in May to June in the south, and June in the north. The harvest window is July to September in the south, and August to September in the north. Frost tender. Wait until the nights have warmed before sowing or planting outside. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow French beans", href: "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own" },
+    ],
   },
   "runner-beans": {
     position: "Sun, rich moist soil, and the supports in place before you sow or plant.",
     spacing: "About 15 cm apart along a double row of canes, or several seeds to a wigwam.",
-    care: "Sow about 5 cm deep. Water the roots in dry weather, or the flowers drop without setting pods. Pick before the pods turn stringy.",
+    care: "Sow about 5 cm deep, after the last frost outdoors. Water the roots in dry weather, and especially once flowering starts, or the flowers drop without setting pods. Pick pods at about 20 to 25 cm, every two or three days, before they turn stringy.",
+    watering: [
+      "Runner beans need moist soil at the roots, especially once they are in flower. Dry roots are a common reason flowers drop without setting pods.",
+      "There is no single interval. Feel the soil. If it is still damp, leave it. If it has started to dry out, water the root zone thoroughly. A mulch helps hold moisture in a dry spell.",
+    ],
     problems: [
       "Flowers fail to set in hot, dry weather.",
       "Blackfly colonise the tips.",
       "Frost kills spring plants that go out too early, and slugs take them while they are small.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Runner beans are frost-tender. In this list, sow indoors in April or May, or outdoors in May and June in the south and in June in the north, once the soil has warmed. Put the canes up first. Water the roots in dry weather, especially once they flower, and pick pods at about 20 to 25 cm every two or three days, from mid-summer into early autumn, or the plants stop producing.",
+    sections: [
+      {
+        heading: "After the last frost, with the supports already up",
+        paragraphs: [
+          "The RHS treats runner beans as a tender crop. Sow indoors from mid-April, and only sow or plant outdoors once the soil has warmed, often mid-May in a milder garden and early June further north. This site's month table follows that pattern: indoor sowing in April and May in both regions, outdoor sowing and planting in May and June in the south, and in June in the north. Put the wigwam or double row of canes in before you sow or plant, about 15 cm between plants, and sow about 5 cm deep.",
+          "A late frost will blacken young plants. Harden indoor-raised plants off, and wait rather than gambling on a warm April week.",
+        ],
+      },
+      {
+        heading: "Water at flowering, and keep picking",
+        paragraphs: [
+          "The RHS says to water regularly, especially once the plants are flowering, so the flowers set rather than drop. In a hot, dry spell that is the usual cause of a row full of blossom and no pods. Blackfly on the tips is the other common check.",
+          "Pick often. Pods are at their best at about 20 to 25 cm, and the RHS advice is to harvest every two or three days. If pods are left to swell and turn stringy, the plant stops making new ones. In this list the harvest runs from July to October in the south, and from August to October in the north, which matches a mid-summer to early-autumn crop.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow runner beans", href: "https://www.rhs.org.uk/vegetables/runner-beans/grow-your-own" },
     ],
   },
   carrots: {
@@ -69,6 +113,12 @@ const care: Record<string, CropCare> = {
       "Stones and fresh manure make roots fork.",
       "A drought followed by heavy rain makes roots split.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow carrots outdoors in March to July in the south, and April to June in the north. The harvest window is June to October in the south, and July to October in the north. Sow thinly in fine soil and thin the seedlings. Cover the row to keep carrot fly off. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow carrots", href: "https://www.rhs.org.uk/vegetables/carrots/grow-your-own" },
+    ],
   },
   beetroot: {
     position: "Sun, in soil that holds some moisture.",
@@ -78,6 +128,12 @@ const care: Record<string, CropCare> = {
       "They bolt if a cold early sowing is followed by dry weather.",
       "Roots turn woody if they are left too long or kept short of water.",
       "Leaf miner leaves pale tunnels in the foliage.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow beetroot outdoors in March to July in the south, and April to July in the north. The harvest window is June to October in the south, and July to October in the north. Each seed cluster can give several seedlings. Thin them if you want full-sized roots. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow beetroot", href: "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own" },
     ],
   },
   parsnips: {
@@ -89,21 +145,52 @@ const care: Record<string, CropCare> = {
       "Canker shows as orange-brown rot on the shoulder, worse on damaged roots.",
       "Stony ground makes the roots fork.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow parsnips outdoors in March to May in the south, and April to May in the north. The harvest window is October to February. Sow fresh seed. Roots can stay in the ground and are often sweeter after a frost. Mark the row before the tops die back. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow parsnips", href: "https://www.rhs.org.uk/vegetables/parsnips/grow-your-own" },
+    ],
   },
   radishes: {
     position: "Sun or light shade, in soil that does not dry out.",
     spacing: "About 2 to 3 cm apart, in rows about 15 cm apart.",
-    care: "Sow a short row every couple of weeks rather than one long row. They are quick in warm weather. Pull them while they are still small.",
+    care: "Sow a short row every couple of weeks rather than one long row. Salad types are often ready in about four weeks, at around 2.5 cm. Pull them while they are still small, and keep the moisture steady so the roots stay mild. Winter types are a later, slower sowing.",
+    watering: [
+      "Keep the moisture steady. Dry soil, or a drought followed by a soaking, is a common reason salad radishes turn woody and very hot.",
+      "There is no single interval. Feel the soil. If it is still damp, leave it. If it has started to dry out, water the root zone thoroughly. Newly sown seed should stay just moist until it germinates.",
+    ],
     problems: [
       "Roots turn woody and very hot if they are left, or grown dry.",
       "Flea beetle makes small holes in the leaves.",
       "Slugs graze the seedlings.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Salad radishes are a quick crop, often ready in about four weeks at around 2.5 cm. Sow a short row every couple of weeks, in soil that stays evenly moist. In this list, sow outdoors from March to September in the south, and from April to August in the north. Avoid the hottest, driest mid-summer weeks if you can, or the roots turn woody and hot. Winter radishes are a later, slower type, usually sown in July or August.",
+    sections: [
+      {
+        heading: "Short rows, often, and even moisture",
+        paragraphs: [
+          "The RHS treats salad radishes as a fast crop: many are ready in about four weeks, at roughly 2.5 cm across. Sow a short row every couple of weeks rather than one long row, about 2 to 3 cm apart, in rows about 15 cm apart. In this list, outdoor sowing runs from March to September in the south and from April to August in the north. The official advice is to sow in spring and early summer, and again in late summer, and to avoid the hottest, driest mid-summer stretch if you can, because heat and drought make the roots woody and very hot.",
+          "Keep the moisture steady from sowing onwards. There is no single watering interval: feel the soil, and water the root zone if it has started to dry out. Flea beetle makes small holes in the leaves; a cover of fine mesh from sowing helps. Pull the roots while they are still small, rather than leaving them to stand.",
+        ],
+      },
+      {
+        heading: "Winter radishes are a different sowing",
+        paragraphs: [
+          "Winter, or storage, radishes are larger and slower than the salad types. The RHS sows them in July and August for a later crop. They are not a four-week catch crop, and they need more space. If the packet says winter or Chinese radish, treat it as that later sowing, not as a March salad row.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow radishes", href: "https://www.rhs.org.uk/vegetables/radishes/grow-your-own" },
+    ],
   },
   lettuce: {
     position: "Sun, with some shade in high summer so the plants are less inclined to bolt.",
     spacing: "About 20 to 30 cm for hearting types. Loose-leaf plants can sit closer if you pick leaves rather than a whole head.",
-    care: "Sow little and often, and barely cover the seed. In hot weather they run to seed.",
+    care: "Sow little and often, and barely cover the seed. In hot weather they run to seed, so give summer sowings some shade and keep the moisture steady. Pick in the cool of the morning.",
     watering: [
       "There is no single interval that suits every lettuce plant in the UK. How often you water depends on the weather, the soil, and whether the plant is in a bed or a pot.",
       "Feel the soil a finger's depth down, not just the surface. If it is damp, leave it. If it is dry, water thoroughly so the root zone is wet, then let the extra drain. A light daily sprinkle that wets only the surface is less use, and wet leaves in the evening can sit damp overnight.",
@@ -116,6 +203,28 @@ const care: Record<string, CropCare> = {
       "Bolting is the usual summer failure.",
       "Tip burn follows uneven watering, and downy mildew shows in a cool, damp spell.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow lettuce little and often, barely covering the seed. In this list, sow outdoors from March to August in the south, and from April to July in the north, and start earlier indoors from February. Give summer sowings some shade and keep the moisture steady, or the plants bolt. Loose-leaf types can be picked a few leaves at a time; hearting types need about 20 to 30 cm. Harvest in the cool of the morning.",
+    sections: [
+      {
+        heading: "Little and often, not one big sowing",
+        paragraphs: [
+          "The RHS advice is to sow a short row regularly rather than a long row once, so you have leaves over a long season instead of a glut that all bolts together. In this list, outdoor sowing runs from March to August in the south and from April to July in the north. Indoor sowing in February, March and September covers an early start and a late batch. Barely cover the seed, and keep the surface just moist until it germinates.",
+          "Loose-leaf varieties can sit closer and be picked a few leaves at a time. Hearting types need about 20 to 30 cm, and you cut the whole head. Both need slug protection as seedlings.",
+        ],
+      },
+      {
+        heading: "Shade, water and a morning harvest in hot weather",
+        paragraphs: [
+          "Heat and dry soil are the usual reasons lettuce runs to seed. The RHS advice is to give summer plants some shade and to keep watering even. There is no single interval: feel the soil, and water the root zone thoroughly if it is dry. A pot in July may need checking every day; a mulched bed after rain may need nothing for several days. Swings from bone dry to sodden are a common cause of tip burn on the leaf edges.",
+          "Pick in the cool of the morning, when the leaves are still crisp. In this list the harvest runs from May to October in the south, and from June to September in the north.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow lettuce", href: "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own" },
+    ],
   },
   spinach: {
     position: "Sun or light shade, with enough moisture that the plants do not stall.",
@@ -125,6 +234,12 @@ const care: Record<string, CropCare> = {
       "Bolting in a heatwave.",
       "Downy mildew on crowded, damp leaves.",
       "Slugs on the seedlings.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow spinach outdoors in March to May, August to September in the south, and April to May, August in the north. The harvest window is May to July, September to November in the south, and June to July, September to October in the north. Spring and late-summer sowings are the usual windows. It bolts if it is hot and dry. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow spinach", href: "https://www.rhs.org.uk/vegetables/spinach/grow-your-own" },
     ],
   },
   kale: {
@@ -136,6 +251,12 @@ const care: Record<string, CropCare> = {
       "Cabbage white caterpillars and whitefly use the undersides.",
       "Clubroot builds up if brassicas stay in the same soil for years.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow kale outdoors in April to June in the south, and April to May in the north, and plant in June to July. The harvest window is September to March in the south, and October to March in the north. Pick leaves a few at a time. Net the plants if pigeons are stripping them. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow kale", href: "https://www.rhs.org.uk/vegetables/kale/grow-your-own" },
+    ],
   },
   "summer-cabbage": {
     position: "Sun and firm soil.",
@@ -145,6 +266,12 @@ const care: Record<string, CropCare> = {
       "Clubroot and cabbage root fly affect the roots.",
       "Caterpillars and pigeons eat the leaves.",
       "Hearts split if a dry spell is followed by heavy rain.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow summer cabbage indoors in February to April in the south, and March to April in the north, and sow them outdoors in March to April in the south, and April in the north, and plant in April to June in the south, and May to June in the north. The harvest window is June to October in the south, and July to October in the north. This row is for summer and autumn cabbage, not the spring hearts sown the previous summer. Firm the soil when you plant. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow cabbages", href: "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own" },
     ],
   },
   "brussels-sprouts": {
@@ -160,6 +287,27 @@ const care: Record<string, CropCare> = {
       "Pigeons and caterpillars.",
       "Clubroot, and aphids in the growing points.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Brussels sprouts need a long season and firm ground. In this list, sow indoors in March, or outdoors in March and April in the south and in April in the north, then plant in May or June, about 60 cm each way. Water young plants regularly; once they are established, water mainly in dry weather. Harvest from October to February, picking from the bottom of the stem upwards, and net against pigeons.",
+    sections: [
+      {
+        heading: "A long-season crop on firm ground",
+        paragraphs: [
+          "The RHS grows Brussels sprouts as a crop that stands into winter, and this list follows that long season: plants go in during late spring and occupy the bed until the last sprouts are picked in February. Firm the soil and the roots at planting. Loose, recently dug ground is a common reason sprouts stay open and leafy rather than tight.",
+          "A plant can grow tall. Stake it if the site is exposed, and net against pigeons and caterpillars from the start, not after the first holes appear. Clubroot is a risk because this is a brassica: rotate it, and do not plant into ground that has already grown a sick cabbage family crop.",
+        ],
+      },
+      {
+        heading: "Harvest from the bottom up",
+        paragraphs: [
+          "Pick the lowest, firm sprouts first and work up the stem, so the plant keeps producing higher up. In this list the harvest window is October to February in both regions. Leave blown, loose sprouts, and keep picking regularly once they reach a usable size rather than waiting for the whole stem to finish at once.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow Brussels sprouts", href: "https://www.rhs.org.uk/vegetables/brussels-sprouts/grow-your-own" },
+    ],
   },
   leeks: {
     position: "Sun, in soil with organic matter that is not waterlogged.",
@@ -170,6 +318,12 @@ const care: Record<string, CropCare> = {
       "Rust shows as orange pustules. It looks worse than it usually is.",
       "White rot can persist in soil that has already grown sick alliums.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow leeks indoors in January to March in the south, and February to March in the north, and sow them outdoors in March to April, and plant in May to July in the south, and June to July in the north. The harvest window is September to March. Transplant when the seedlings are about pencil thickness, into holes watered in rather than firmed hard. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow leeks", href: "https://www.rhs.org.uk/vegetables/leeks/grow-your-own" },
+    ],
   },
   onions: {
     position: "Sun and firm, well-drained soil.",
@@ -179,6 +333,12 @@ const care: Record<string, CropCare> = {
       "White rot, a fluffy rot at the base, stays in the soil for years.",
       "Downy mildew in a cool, damp summer.",
       "Neck rot in store if the bulbs were damp when they were dried.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow onions from seed indoors in January to March in the south, and February to March in the north, and plant in April in the south, and April to May in the north. The harvest window is August. Early indoor sowing needs a bright place or the seedlings stretch. Harvest when the tops fall over and the skins have dried. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow onions", href: "https://www.rhs.org.uk/vegetables/onions/grow-your-own" },
     ],
   },
   "onion-sets": {
@@ -261,6 +421,12 @@ const care: Record<string, CropCare> = {
       "White rot, and rotting in wet or poorly drained soil.",
       "Bolting after a check to growth, and small clusters if the plants were crowded or planted very late.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant shallots in November to March in the south, and February to March in the north. The harvest window is July to August. Plant sets, not seed, with the tip just showing, only where the soil crumbles. December and January are for milder, well-drained ground. In the north, wait until February or March. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow shallots", href: "https://www.rhs.org.uk/vegetables/shallots/grow-your-own" },
+    ],
   },
   "early-potatoes": {
     position: "Sun, in soil you can draw up around the stems. Earthing up protects early shoots from frost and keeps developing tubers in the dark, so they do not turn green.",
@@ -302,6 +468,12 @@ const care: Record<string, CropCare> = {
       "Slugs, and scab on dry, alkaline soil.",
       "Tubers turn green if light reaches them. Do not eat green potatoes.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant maincrop potatoes in April. The harvest window is August to October. Earth up the stems as they grow. Lift for storage once the tops have died back, on a dry day if you can. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow potatoes", href: "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own" },
+    ],
   },
   tomatoes: {
     position: "The warmest, most sheltered spot you have. A greenhouse or a sunny wall is easier than an exposed bed.",
@@ -311,6 +483,12 @@ const care: Record<string, CropCare> = {
       "Blight on outdoor plants in a wet late summer.",
       "Blossom end rot when watering swings from dry to flooded.",
       "Cold nights stopping the fruit from setting, and a closed greenhouse overheating on a sunny day.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow tomatoes indoors in February to April in the south, and March to April in the north, and plant in May to June in the south, and June in the north. The harvest window is July to October in the south, and August to October in the north. Sow indoors and plant out only after the last frost. Outdoor plants need a warm, sheltered spot. Greenhouse plants can go out earlier into the house, not the garden. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow tomatoes", href: "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own" },
     ],
   },
   courgettes: {
@@ -322,6 +500,12 @@ const care: Record<string, CropCare> = {
       "Powdery mildew on the leaves later in the season.",
       "Poor pollination in cold or wet weather, and stem rot if water sits against the crown.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow courgettes indoors in April to May, and sow them outdoors in May to June in the south, and June in the north, and plant in May to June in the south, and June in the north. The harvest window is July to October in the south, and August to October in the north. Two plants feed most households. They need sun, rich soil and regular water once they are cropping. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow courgettes", href: "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own" },
+    ],
   },
   cucumbers: {
     position: "Warmth. A greenhouse or a cold frame is the usual place. Outdoor varieties still need shelter.",
@@ -331,6 +515,12 @@ const care: Record<string, CropCare> = {
       "Cold nights.",
       "Powdery mildew.",
       "Red spider mite in a hot, dry greenhouse, and bitter fruit on a stressed plant.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow cucumbers indoors in March to May in the south, and April to May in the north, and plant in May to June in the south, and June in the north. The harvest window is July to September. A greenhouse or cold frame is the usual home. Outdoor varieties still need a warm, sheltered spot. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow cucumbers", href: "https://www.rhs.org.uk/vegetables/cucumbers/grow-your-own" },
     ],
   },
   sweetcorn: {
@@ -342,6 +532,12 @@ const care: Record<string, CropCare> = {
       "Mice taking seed and young cobs.",
       "Frost on plants put out too early.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow sweetcorn indoors in April to May, and plant in May to June in the south, and June in the north. The harvest window is August to September. Plant in a block rather than one long row so the wind can pollinate it. It wants a warm summer. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow sweetcorn", href: "https://www.rhs.org.uk/vegetables/sweetcorn/grow-your-own" },
+    ],
   },
   chard: {
     position: "Sun or light shade, in soil that does not dry out completely.",
@@ -351,6 +547,12 @@ const care: Record<string, CropCare> = {
       "Slugs.",
       "Leaf miner tunnels.",
       "Bolting if the bed is very dry.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow chard outdoors in April to July in the south, and May to July in the north. The harvest window is July to November in the south, and August to October in the north. Cut outer leaves and leave the centre to grow on. It often stands into autumn. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow chard", href: "https://www.rhs.org.uk/vegetables/chard/grow-your-own" },
     ],
   },
   "spring-onions": {
@@ -362,6 +564,12 @@ const care: Record<string, CropCare> = {
       "White rot if that disease is already in the soil.",
       "Bolting after a cold spell followed by warmth.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow spring onions outdoors in March to July in the south, and April to July in the north. The harvest window is May to October in the south, and June to September in the north. Sow little and often. They do not need transplanting. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow salad onions", href: "https://www.rhs.org.uk/vegetables/salad-onions/grow-your-own" },
+    ],
   },
   parsley: {
     position: "Sun or light shade, with moisture.",
@@ -371,6 +579,12 @@ const care: Record<string, CropCare> = {
       "Slow or failed germination.",
       "Celery leaf miner in the leaves.",
       "Flowering in the second year, which is how the plant grows, not a mistake.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow parsley indoors in February to April, and sow them outdoors in March to July in the south, and April to June in the north, and plant in May to June in the south, and June in the north. The harvest window is June to November in the south, and June to October in the north. Seed can be slow to germinate. A cloche or a pot by the door keeps a winter picking going longer. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow parsley", href: "https://www.rhs.org.uk/herbs/parsley/grow-your-own" },
     ],
   },
   coriander: {
@@ -382,6 +596,12 @@ const care: Record<string, CropCare> = {
       "Aphids on the flower stems.",
       "Poor germination from old seed, or from seed buried too deep.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow coriander outdoors in March to June, August to September in the south, and April to June, August in the north. The harvest window is May to October in the south, and June to September in the north. It runs to seed in hot, dry weather. Sow a small patch more than once. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow coriander", href: "https://www.rhs.org.uk/herbs/coriander/grow-your-own" },
+    ],
   },
   basil: {
     position: "Warmth and sun. A windowsill or a greenhouse is more reliable in a cool UK summer than an exposed bed.",
@@ -391,6 +611,12 @@ const care: Record<string, CropCare> = {
       "Cold, including one chilly night after planting out.",
       "Damping off of crowded, wet seedlings.",
       "Grey mould when the leaves stay wet.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow basil indoors in March to June, and plant in June. The harvest window is June to September in the south, and July to September in the north. Tender. A pot on a sunny windowsill is often more reliable than the open garden. Do not plant out until June. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow basil", href: "https://www.rhs.org.uk/herbs/basil/grow-your-own" },
     ],
   },
   chives: {
@@ -402,6 +628,12 @@ const care: Record<string, CropCare> = {
       "A clump rotting in waterlogged soil.",
       "Winter die-back, which is normal.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow chives indoors in March to April, and sow them outdoors in March to May, and plant in April to May. The harvest window is May to October. A clump comes back each year. Cut leaves as you need them and leave some to feed the plant. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow chives", href: "https://www.rhs.org.uk/herbs/chives/grow-your-own" },
+    ],
   },
   mint: {
     position: "Sun or light shade, with moisture. Keep it in a pot.",
@@ -412,6 +644,12 @@ const care: Record<string, CropCare> = {
       "Runners escaping a cracked pot or a pot that is not really containing them.",
       "A pot drying out in summer.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant mint in March to May, September to October in the south, and April to May, September in the north. The harvest window is May to October. Plant it in a pot, or a pot sunk in the ground. In open soil it spreads further than you wanted. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow mint", href: "https://www.rhs.org.uk/herbs/mint/grow-your-own" },
+    ],
   },
   rosemary: {
     position: "Sun and sharp drainage. Wet winter soil is what usually kills it.",
@@ -421,6 +659,12 @@ const care: Record<string, CropCare> = {
       "Rotting in cold, wet clay.",
       "Rosemary beetle: metallic green beetles and grey grubs on the shoots.",
       "A pot against a hot wall drying out in summer.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow rosemary indoors in February to April, and plant in April to June. The harvest window is May to October. A small plant is the usual start. Seed is slow. It hates sitting in wet winter soil. Once established, pick lightly, including in winter. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow rosemary", href: "https://www.rhs.org.uk/herbs/rosemary/grow-your-own" },
     ],
   },
   calabrese: {
@@ -433,26 +677,76 @@ const care: Record<string, CropCare> = {
       "The head opening and flowering in hot, dry weather.",
       "Clubroot, which stays in the soil. Do not follow it with another brassica in the same patch.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow calabrese indoors in February to May in the south, and March to May in the north, and sow them outdoors in April to June, and plant in April to July in the south, and May to July in the north. The harvest window is July to October. This is the green summer broccoli with one main head, not purple sprouting. Sow a short row more than once if you want heads over several weeks. Dry weather as the head forms makes it open and flower early. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow calabrese", href: "https://www.rhs.org.uk/vegetables/calabrese/grow-your-own" },
+    ],
   },
   "purple-sprouting-broccoli": {
     position: "Sun, and firm soil that will not rock the tall plants in winter.",
     spacing: "About 60 cm between plants. They are large by autumn.",
-    care: "Sow in late spring and plant out in early summer so the plants are well grown before winter. Stake them if the site is exposed. Leave them standing. The spears come the following spring. Pick often, before the flowers open.",
+    care: "Sow in late spring and plant out in early summer so the plants are well grown before winter. Firm the soil, give them some shelter, and stake them if the site is exposed. Leave them standing. The spears come the following spring. Pick the central spears first, then the sides, before the flower buds open.",
+    watering: [
+      "Water regularly while the plants are establishing after planting. Once they are growing strongly, they mainly need water in a drought.",
+      "There is no single interval. Feel the soil. If it is still damp, leave it. If it has started to dry out, water the root zone thoroughly.",
+    ],
     problems: [
       "Pigeons, especially in winter when other greens are scarce.",
       "Cabbage white caterpillars in summer.",
       "A plant that falls over in a wet, windy winter because the soil was loose.",
       "Clubroot. Treat it as a brassica when you rotate.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Purple sprouting broccoli is a long-season winter and spring crop, not the same as a summer calabrese heading broccoli. In this list, sow in late spring, plant in June or July, and harvest the spears the following February to April in the south, or March to May in the north. Firm and, if needed, stake the tall plants, net against pigeons and caterpillars, and pick the spears before the buds open, starting in the centre, then the sides.",
+    sections: [
+      {
+        heading: "Sprouting broccoli, not calabrese",
+        paragraphs: [
+          "The RHS distinguishes sprouting broccoli, which produces many small spears, from calabrese, the familiar heading broccoli. Purple sprouting is the traditional winter and spring form of sprouting broccoli: a large plant, sown in late spring, planted in summer, and left to stand through winter so the spears appear the following spring. This site's month table follows that long season. The RHS also lists faster summer sprouting types; those are not the crop in this list.",
+          "Give them sun, firm ground, and about 60 cm between plants. They are large by autumn. Water them well while they establish, then mainly in a drought. Net against pigeons, especially once other greens are scarce, and against cabbage-white caterpillars in summer. Clubroot is a risk because this is a brassica.",
+        ],
+      },
+      {
+        heading: "Pick the centre first, then the sides",
+        paragraphs: [
+          "Harvest starts when the first spears are ready, before the flower buds open. Pick the central spears first, then keep picking the sides so the plant produces more, rather than waiting for one big cut. In this list the harvest is February, March and April in the south, and March, April and May in the north.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow broccoli", href: "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own" },
+    ],
   },
   turnips: {
     position: "Sun or light shade, in soil that does not dry out.",
     spacing: "About 10 cm for small roots, a little wider if you are leaving them to size up. Rows about 25 cm apart.",
-    care: "Sow where they will grow. They transplant badly. Water in a dry spell. Pull early sowings while they are still small. Later sowings can stay in the ground.",
+    care: "Sow where they will grow. They transplant badly. Water in a dry spell, or the roots turn woody, split, or the plants bolt. Pull early sowings while they are still small, about golf-ball to tennis-ball size. Later sowings can stay in the ground a little longer. The young leaves are edible too.",
+    watering: [
+      "Water in a dry spell so the roots stay tender. A drought followed by a soaking is a common reason roots turn woody, split, or the plants run to seed.",
+      "There is no single interval. Feel the soil. If it is still damp, leave it. If it has started to dry out, water the root zone thoroughly.",
+    ],
     problems: [
       "Flea beetle: small holes in the young leaves. A cover of fine mesh from sowing helps.",
       "Woody, hot roots after a dry spell.",
       "Clubroot, because a turnip is a brassica even though you eat the root.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow turnips where they will grow; they dislike being transplanted. In this list, sow outdoors from March to August in the south, and from April to July in the north. Early sowings are often ready in about six weeks; later, maincrop sowings take longer, around ten weeks. Harvest while the roots are still small, about golf-ball to tennis-ball size, and water in a dry spell or they turn woody. The young leaves are edible. They are a brassica, even though you eat the root.",
+    sections: [
+      {
+        heading: "Early sowings and later sowings",
+        paragraphs: [
+          "The RHS splits turnips into an early sowing, typically from March to June, ready in about six weeks, and a maincrop sowing in July into mid-August, ready in around ten weeks. This site's month table covers that spread without inventing extra months: outdoor sowing from March to August in the south, and from April to July in the north. Sow them where they will grow. They transplant badly.",
+          "Pull early roots while they are still small, about golf-ball to tennis-ball size. Later sowings can stay in the ground a little longer, but turnips are not fully hardy, so do not leave a late crop to sit through a hard frost. The young leaves can be eaten as greens. Cover the row with fine mesh from sowing if flea beetle has been a problem.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow turnips", href: "https://www.rhs.org.uk/vegetables/turnips/grow-your-own" },
     ],
   },
   swede: {
@@ -465,6 +759,12 @@ const care: Record<string, CropCare> = {
       "Flea beetle on the seedlings.",
       "Clubroot. Rotate them with the other brassicas.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow swede outdoors in May to June. The harvest window is October to February in the south, and October to January in the north. Also a brassica. Sow where it will crop. It wants a long, moist season or the root turns woody. Leave it in the ground and lift it as you need it. A hard frost improves the flavour for many people, but a very hard spell can damage the shoulder. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow swede", href: "https://www.rhs.org.uk/vegetables/swede/grow-your-own" },
+    ],
   },
   rocket: {
     position: "Sun in spring and autumn. A little shade in high summer stops it running to seed so quickly.",
@@ -474,6 +774,12 @@ const care: Record<string, CropCare> = {
       "Flea beetle peppering the leaves.",
       "Bolting in heat and drought.",
       "Slugs on young leaves in a damp spring.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow rocket indoors in February to March, September in the south, and March, September in the north, and sow them outdoors in March to September in the south, and April to August in the north. The harvest window is April to October in the south, and May to October in the north. A quick salad leaf. Sow a short row every few weeks rather than one long row. It runs to seed in hot, dry weather, so a summer sowing wants water and a little shade. Late sowings under cover keep leaves coming when outdoor plants have finished. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow rocket", href: "https://www.rhs.org.uk/vegetables/rocket/grow-your-own" },
     ],
   },
   chillies: {
@@ -486,6 +792,12 @@ const care: Record<string, CropCare> = {
       "Blossom end rot on the fruit after uneven watering.",
       "Cold nights, which stop the fruit setting.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow chillies indoors in January to March in the south, and February to April in the north, and plant in May to June in the south, and June in the north. The harvest window is August to October. Most seed-packet chillies are Capsicum annuum and need a long warm season. Sow on a bright windowsill. A pot in a greenhouse, porch or sunny room is the usual place they fruit. Outdoors, wait until the nights are warm and choose a sheltered spot. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow chilli peppers", href: "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own" },
+    ],
   },
   thyme: {
     position: "Sun and drainage. A pot of gritty compost suits it.",
@@ -496,6 +808,12 @@ const care: Record<string, CropCare> = {
       "A woody, bare plant that was never trimmed.",
       "Nothing worse than bees on the flowers, which is a reason to leave some of them.",
     ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sow thyme indoors in February to April, and plant in May to June. The harvest window is May to October. Needs sun and drainage. Pick sprigs through the growing season. An established plant is evergreen, so a light winter pick is fine. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow thyme", href: "https://www.rhs.org.uk/herbs/thyme/grow-your-own" },
+    ],
   },
   rhubarb: {
     position: "Sun or light shade, in soil that holds moisture but is not waterlogged. Leave room; a crown sits for years.",
@@ -505,6 +823,12 @@ const care: Record<string, CropCare> = {
       "Rotting if the crown sits in wet, compacted soil, or if it is planted too deep.",
       "A weak plant the following year if you harvest in the first season, or if you strip every stem.",
       "Slugs grazing young leaves in a damp spring.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant rhubarb in November to March. The harvest window is April to July. Plant bare-root crowns from November to March, with the tip just above the soil, only where the ground is workable. Do not harvest in the first year. In later years, pick stems from spring into early summer and leave some on the plant. South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.",
+    sources: [
+      { label: "RHS: How to grow rhubarb", href: "https://www.rhs.org.uk/vegetables/rhubarb/grow-your-own" },
     ],
   },
 };
@@ -841,5 +1165,80 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
       a: "Let the leaves die back naturally in autumn, then clear them away so the crown is exposed to winter cold, which the RHS says is needed to trigger new growth in spring. Rhubarb is hardy and needs no winter protection. An established crown can be covered with a forcing jar or a bucket in late winter for earlier, paler stems, usually ready four to eight weeks after covering. After that first flush, take the cover off and let later stems grow normally, and the RHS advises against forcing the same plant in consecutive years.",
     });
   }
+  if (crop.slug === "brussels-sprouts") {
+    // watering and soil questions are added earlier
+    faqs.push({
+      q: "When do I harvest Brussels sprouts, and which ones do I pick first?",
+      a: "In this list the harvest window is October to February in both regions. Pick the lowest, firm sprouts first and work up the stem, so the plant keeps producing higher up. Leave blown, loose sprouts, and keep picking once they reach a usable size rather than waiting for the whole stem to finish at once.",
+    });
+    faqs.push({
+      q: "Why are my Brussels sprouts loose and open?",
+      a: "Loose, open sprouts usually follow soft growth or loose soil. The RHS-style advice on this page is to transplant deeply and firm the plants well, about 60 cm each way, on firm, well-drained ground, and to occupy the bed from early summer until winter. Stake a tall plant if the site is exposed, and net against pigeons.",
+    });
+  }
+  if (crop.slug === "runner-beans") {
+    faqs.unshift({
+      q: "When can I sow runner beans outdoors in the UK?",
+      a: "After the last frost, once the soil has warmed. In this list that is May and June in the south, and June in the north. Sow indoors in April or May, and only plant those out once the risk of frost has passed. The RHS treats runner beans as frost-tender. Put the canes up first, and sow about 5 cm deep.",
+    });
+    faqs.push({
+      q: "Why do runner bean flowers drop without making pods?",
+      a: "Usually because the roots are dry, especially in hot weather. The RHS says to water regularly once the plants are flowering. Feel the soil, and water the root zone thoroughly if it has started to dry out. A mulch helps. Blackfly on the tips is the other common check.",
+    });
+    faqs.push({
+      q: "How often should I pick runner beans?",
+      a: "Every two or three days, once they are at about 20 to 25 cm, and before they turn stringy. The RHS says that if pods are left to swell, the plant stops producing new ones. In this list the harvest runs from July to October in the south, and from August to October in the north.",
+    });
+  }
+  if (crop.slug === "lettuce") {
+    // watering question is added earlier
+    faqs.push({
+      q: "Why does lettuce bolt in summer?",
+      a: "Heat and dry, uneven moisture are the usual reasons. The RHS advice is to sow little and often, give summer sowings some shade, and keep the moisture steady. Pick in the cool of the morning. Loose-leaf types can be picked a few leaves at a time, which is often easier in a hot spell than waiting for a whole heart.",
+    });
+    faqs.push({
+      q: "Should I sow loose-leaf or hearting lettuce?",
+      a: "Both work in a UK garden. Loose-leaf varieties can sit closer and be picked a few leaves at a time over a longer stretch. Hearting types need about 20 to 30 cm, and you cut the whole head. Sow a short row regularly rather than one long row, so you are not left with a glut that all bolts together.",
+    });
+  }
+  if (crop.slug === "turnips") {
+    faqs.unshift({
+      q: "When should I sow turnips in the UK?",
+      a: "Sow them where they will grow, because they dislike being transplanted. In this list, sow outdoors from March to August in the south, and from April to July in the north. The RHS treats early sowings, typically from March to June, as a crop ready in about six weeks, and later, maincrop sowings in July into mid-August as a slower crop, around ten weeks.",
+    });
+    faqs.push({
+      q: "How small should I harvest turnips?",
+      a: "Pull early sowings while the roots are still small, about golf-ball to tennis-ball size. Later sowings can stay in the ground a little longer, but turnips are not fully hardy, so do not leave a late crop to sit through a hard frost. Water in a dry spell, or the roots turn woody, split, or the plants bolt. The young leaves are edible too.",
+    });
+  }
+  if (crop.slug === "radishes") {
+    faqs.unshift({
+      q: "How long do radishes take to grow in the UK?",
+      a: "Salad types are often ready in about four weeks, at around 2.5 cm. Sow a short row every couple of weeks, from March to September in the south and from April to August in the north in this list. Keep the moisture steady, and pull them while they are still small, or they turn woody and very hot. Avoid the hottest, driest mid-summer weeks if you can.",
+    });
+    faqs.push({
+      q: "When do I sow winter radishes?",
+      a: "The RHS sows winter, or storage, radishes in July and August. They are larger and slower than the salad types, and they need more space. If the packet says winter or Chinese radish, treat it as that later sowing, not as a March salad row.",
+    });
+    faqs.push({
+      q: "Why are my radishes woody or very hot?",
+      a: "Usually because they were left too long, or grown dry, especially in hot weather. Keep the moisture steady from sowing onwards, feel the soil rather than following a fixed interval, and harvest salad types at about 2.5 cm.",
+    });
+  }
+  if (crop.slug === "purple-sprouting-broccoli") {
+    faqs.unshift({
+      q: "Is purple sprouting broccoli the same as calabrese?",
+      a: "No. The RHS distinguishes sprouting broccoli, which produces many small spears, from calabrese, the familiar heading broccoli. Purple sprouting is the traditional winter and spring form: sown in late spring, planted in summer, and harvested the following spring. Faster summer sprouting types exist, but they are not the crop in this list.",
+    });
+    faqs.push({
+      q: "When do I harvest purple sprouting broccoli?",
+      a: "The spears come the spring after sowing. In this list that is February, March and April in the south, and March, April and May in the north. Pick the central spears first, then the sides, before the flower buds open, so the plant keeps producing.",
+    });
+    faqs.push({
+      q: "Do I need to stake or net purple sprouting broccoli?",
+      a: "Yes if the site is exposed, or if pigeons and caterpillars visit. Firm the soil at planting, give the plants some shelter, and stake a tall plant so it does not rock through winter. Net against pigeons, especially when other greens are scarce, and against cabbage-white caterpillars in summer. They need about 60 cm between plants.",
+    });
+  }
   return faqs;
 }
+

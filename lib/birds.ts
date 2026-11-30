@@ -166,8 +166,12 @@ export const birds: Bird[] = [
     attract: "Put sunflower hearts in a hanging feeder, and suet in cold weather. Peanuts belong in a rigid mesh feeder. A nest box with a hole about 25 mm, sited around two metres up and facing between north and east if you can, suits them.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blue-tit" },
+      { label: "BTO: Blue tit", href: "https://www.bto.org/understanding-birds/birdfacts/blue-tit" },
     ],
     related: ["great-tit", "coal-tit", "long-tailed-tit"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Blue tits take sunflower hearts in a hanging feeder, and suet in cold weather. Put peanuts in a rigid mesh feeder, not loose. They nest in a hole, and a nest box with a hole about 25 mm, sited around two metres up, suits them.",
     faqs: [
       {
         q: "What size of nest-box hole suits a blue tit?",
@@ -192,8 +196,12 @@ export const birds: Bird[] = [
     attract: "Offer sunflower hearts and suet on a hanging feeder, and peanuts in a mesh feeder. A nest box with a hole around 28 mm lets great tits in.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/great-tit" },
+      { label: "BTO: Great tit", href: "https://www.bto.org/understanding-birds/birdfacts/great-tit" },
     ],
     related: ["blue-tit", "coal-tit", "starling"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Great tits take sunflower hearts and suet in a hanging feeder, and peanuts from a mesh feeder. In the breeding season they hunt caterpillars in trees. A nest box with a hole around 28 mm suits them; they usually raise one brood, sometimes two.",
     faqs: [
       {
         q: "How do I tell a great tit from a blue tit?",
@@ -218,8 +226,12 @@ export const birds: Bird[] = [
     attract: "Hang sunflower hearts and suet, especially if you have conifers nearby. A 25 mm nest-box hole is suitable, and they also use low holes in banks and stumps.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/coal-tit" },
+      { label: "BTO: Coal tit", href: "https://www.bto.org/understanding-birds/birdfacts/coal-tit" },
     ],
     related: ["blue-tit", "great-tit", "long-tailed-tit"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Coal tits take sunflower hearts and suet from hanging feeders, and often cache food in bark and in the ground. They nest in a hole, often low, including banks, stumps and nest boxes. A 25 mm hole is suitable.",
     faqs: [
       {
         q: "Why does a coal tit take one seed and leave?",
@@ -244,8 +256,12 @@ export const birds: Bird[] = [
     attract: "In winter, offer suet or fat balls in a cage; they often arrive as a group. They do not use a standard hole-fronted tit box. Leave dense shrubs uncut through spring so they can build their moss and lichen nest.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/long-tailed-tit" },
+      { label: "BTO: Long-tailed tit", href: "https://www.bto.org/understanding-birds/birdfacts/long-tailed-tit" },
     ],
     related: ["blue-tit", "coal-tit", "goldfinch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Long-tailed tits eat insects in summer, and in winter they come to suet, fat balls and sometimes sunflower hearts, often as a passing group. They build a domed nest of moss, lichen and spider silk in a shrub, and they do not use a standard hole-fronted tit box.",
     faqs: [
       {
         q: "Will long-tailed tits use a nest box?",
@@ -260,52 +276,103 @@ export const birds: Bird[] = [
   {
     slug: "blackbird",
     name: "Blackbird",
-    summary: "A familiar thrush. Males are black with a yellow beak. Females are brown.",
+    summary: "A familiar thrush. Males are black with a yellow beak. Females are brown. They feed on the ground for worms, insects, berries and fruit, and most UK birds stay all year.",
     recognise:
-      "About the size of a small dove, with a long tail. The male is black with a yellow-orange beak and a yellow ring around the eye. The female is brown, with a darker beak and a mottled breast. They hop and run on lawns, and the song is a leisurely fluty phrase from a roof or a tree. Young birds are brown and speckled.",
-    food: "Worms, insects and fruit. They take soaked mealworms from a hanging mealworm feeder, or a small amount scattered on the ground and cleared away by dusk, which is the one ground food the RSPB's current guidance allows. Windfall apples left where they fall under a fruit tree are a natural autumn and winter food. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface.",
+      "The RSPB says the male is black with a bright orange-yellow beak and a yellow eye-ring, and that the female is brown, often with spots and streaks on the breast, and a beak that varies from brown to yellow. Young birds are brown and speckled. They hop and run on lawns, and the song is a leisurely, fluty phrase from a roof or a high branch. The alarm is a harsh, repeated clucking. A song thrush is smaller, with a neatly spotted breast. The UK conservation status is Green.",
+    food: "The RSPB says blackbirds are almost exclusively ground feeders, eating worms, insects, berries and fruit. In a garden they take soaked mealworms from a hanging mealworm feeder, or a small amount scattered on the ground and cleared away by dusk, which is the one ground food the RSPB's current guidance allows. Windfall apples left where they fall under a fruit tree are a natural autumn and winter food. Do not put out cooked or salted food, and clear fruit that rots. The current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface.",
     nesting:
-      "A cup of grass and mud in a hedge, a climber, a shed or a dense shrub, often not very high. They can raise several broods from early spring into summer. Leave hedges uncut while birds are nesting. The male may sing from the same perch each morning.",
+      "The RSPB says they usually nest from March to August, in bushes, hedges, trees and climbing plants, often close to the ground, and occasionally on the ground itself. The nest is a sturdy cup of twigs and grass bound with mud, built almost entirely by the female. The RSPB says she lays roughly three or four eggs and may have several broods through spring and summer, often building a new nest for each clutch. Leave hedges uncut while birds are nesting. The male often sings from a high, regular perch, especially from March to June, at dawn and again in the evening.",
     feeder: true,
-    attract: "Soaked mealworms in a hanging mealworm feeder, or a small handful on the ground cleared by dusk, and windfalls left under a fruit tree are the usual garden foods. An undisturbed lawn for worms, a hedge or a dense shrub for the cup nest, and fruit left on the tree or the grass will do more than mixed seed.",
+    attract: "Soaked mealworms in a hanging mealworm feeder, or a small handful on the ground cleared by dusk, and windfalls left under a fruit tree are the usual garden foods. An undisturbed lawn for worms, and a hedge or a dense shrub for the cup nest, will do more than mixed seed.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackbird" },
+      { label: "RSPB: Blackbird", href: "https://www.rspb.org.uk/birds-and-wildlife/blackbird" },
+      { label: "BTO: Blackbird", href: "https://www.bto.org/understanding-birds/birdfacts/blackbird" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
     related: ["robin", "dunnock", "mistle-thrush"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Blackbirds feed on the ground, on worms, insects, berries and fruit. In a garden they take soaked mealworms in a hanging feeder, or a small amount on the ground cleared by dusk, and windfall apples left under a tree. They usually nest from March to August in a hedge, shrub or climber, often low down, and can raise several broods. Most UK blackbirds stay all year; more arrive from northern Europe in autumn.",
+    sections: [
+      {
+        heading: "Song, and winter visitors",
+        paragraphs: [
+          "The RSPB lists the blackbird as a favourite garden songbird. The song is heard all year, but most regularly in the breeding season, from March to June, at dawn and often again at dusk, from a high perch. In winter the alarm is a sharp rattle of calls if a cat or another threat appears.",
+          "Most UK blackbirds stay all year, though some northern birds move south in winter. The RSPB says the UK population increases each autumn as large numbers from northern Europe spend the milder winter here. A new face on the lawn in November may be a winter visitor, not a replacement for a bird that has left for good.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "A brown bird is following the black one. Is that a different species?",
-        a: "Usually it is a female blackbird. She is brown rather than black, with a speckled breast. Young blackbirds are brown too. A song thrush is smaller, with a neatly spotted breast and no plain brown female of a black male.",
+        a: "Usually it is a female blackbird. The RSPB says females are mainly dark brown, with some streaking and mottling on the breast. Young blackbirds are brown too. A song thrush is smaller, with a neatly spotted breast.",
+      },
+      {
+        q: "What do blackbirds eat?",
+        a: "The RSPB says they are almost exclusively ground feeders, eating worms, insects, berries and fruit. In a garden, soaked mealworms and windfall apples are the usual offers. Follow current feeder advice: a hanging feeder, or a small amount of mealworms on the ground cleared by dusk, not a bird table.",
       },
       {
         q: "Will blackbirds eat apples?",
-        a: "Yes. Windfalls left where they fall under a tree are a natural winter food, separate from the seed feeder. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground, so leave windfalls rather than adding a pile of fruit, and clear any that rot. Do not put out cooked or salted food.",
+        a: "Yes. Windfalls left where they fall under a tree are a natural winter food. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground, so leave windfalls rather than adding a pile of fruit, and clear any that rot. Do not put out cooked or salted food.",
+      },
+      {
+        q: "When do blackbirds nest?",
+        a: "The RSPB says they usually nest from March to August and can raise several broods each year, often in a bush, hedge, tree or climber close to the ground. The female builds the cup nest and lays roughly three or four eggs.",
+      },
+      {
+        q: "Do UK blackbirds migrate?",
+        a: "Most stay all year. The RSPB says some northern birds move south in winter, and that large numbers from northern Europe arrive in autumn to spend winter here.",
       },
     ],
   },
   {
     slug: "house-sparrow",
     name: "House sparrow",
-    summary: "A stocky, sociable brown bird with a thick beak, often in a noisy group.",
+    summary: "A stocky, sociable brown bird with a thick beak, often in a noisy group. It is still a familiar garden bird, and it is listed as Red by the RSPB and the BTO.",
     recognise:
-      "The male has a grey crown, chestnut sides to the head, a black bib and pale cheeks. The female is plainer brown, with a pale stripe behind the eye. The beak is thick. They chirp, they hop, and they usually arrive as a group. A dunnock is slimmer, with a fine bill, and it shuffles alone under the feeder.",
-    food: "Sunflower hearts, and a mixed seed that contains sunflower and millet rather than mostly wheat. They feed on hanging feeders and pick up spilled seed on the ground. They also take insects while they are raising young, and buds and seed from the garden.",
+      "The RSPB says they are about the size of a chaffinch, with a short, chunky beak, and that males and females look very different. The male has a grey cap, chestnut-brown on the back and sides of the head, pale grey underparts, grey cheeks and a black bib. The female and the young birds are plainer brown, with a pale stripe behind the eye and no bib. They chirp, they hop, and they usually arrive as a group. A dunnock is slimmer, with a fine bill, and it shuffles alone under the feeder. The UK conservation status is Red. They remain common and widespread, but the official lists mark a serious long-term decline. This page does not quote population counts, which go out of date.",
+    food: "The RSPB says house sparrows eat seeds, grains, insects and food scraps, and that in gardens they commonly take bird seed, especially millet and sunflower seeds. They particularly take sunflower hearts and fat balls or suet. Offer those in a hanging feeder, and they will also pick up spilled seed on the ground. From 1 November to 30 April, seeds fit the RSPB's current seasonal feeding advice; from 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. They also take insects while they are raising young.",
     nesting:
-      "A hole in a building, a nest box, or a dense climber such as ivy. They nest in loose colonies, so a row of boxes or a terrace of sparrow boxes is sometimes used where a single box is ignored. The nest is an untidy mass of grass and feathers. Leave ivy on a wall if sparrows are using it.",
+      "The RSPB says they usually nest in cavities around buildings — roof spaces, eaves, wall gaps and nest boxes — and may also nest in dense vegetation such as ivy or a hedge. They nest in loose colonies, so a row of boxes, or a terrace of sparrow boxes with a hole about 32 mm, is sometimes used where a single box is ignored. They can breed from spring through to late summer, and often raise up to three broods when conditions are favourable. The nest is an untidy mass of grass and feathers. Leave ivy on a wall if sparrows are using it. Most UK birds stay all year, with only short local movements.",
     feeder: true,
-    attract: "Offer sunflower hearts, or a mixed seed that contains sunflower and millet, in a hanging feeder. A hole-fronted nest box, or a row of boxes, and a dense climber such as ivy, give them somewhere to nest in loose colonies.",
+    attract: "Offer sunflower hearts, or a mixed seed that contains sunflower and millet, in a hanging feeder from 1 November to 30 April, and suet or fat balls in small amounts all year. A hole-fronted nest box, or a row of boxes under the eaves, and a dense climber such as ivy, give them somewhere to nest in loose colonies. They are not strong fliers, so cover close to the feeder helps.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/house-sparrow" },
+      { label: "RSPB: House sparrow", href: "https://www.rspb.org.uk/birds-and-wildlife/house-sparrow" },
+      { label: "BTO: House sparrow", href: "https://www.bto.org/understanding-birds/birdfacts/house-sparrow" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
     related: ["dunnock", "starling", "tree-sparrow"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "House sparrows eat seeds, grains and insects, and in a UK garden they take sunflower hearts, millet and suet or fat balls in a hanging feeder. They nest in holes around buildings, in ivy, or in a 32 mm nest box, often in a loose colony, from spring to late summer. They can raise up to three broods. They stay in the UK all year. The species is listed as Red; they are still common, but official sources mark a serious decline.",
+    sections: [
+      {
+        heading: "A Red-listed bird that is still a familiar visitor",
+        paragraphs: [
+          "The RSPB says house sparrows remain common and widespread, and that they have taken the top spot in the Big Garden Birdwatch for many years, but they are on the Red List of Birds of Conservation Concern because of a long-term decline, including in towns. This page does not quote headcounts. A hanging feeder, cover to dash into, and nest sites in a roof, eaves or a row of boxes are the practical help.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How do I tell a house sparrow from a dunnock?",
-        a: "The sparrow has a thick seed-eater’s beak and, in the male, a black bib. The dunnock is slimmer and greyer, with a thin bill, and it creeps on the ground rather than chirping from the gutter in a flock.",
+        a: "The sparrow has a thick seed-eater's beak and, in the male, a black bib, and it is usually in a flock. The dunnock is slimmer and greyer, with a thin bill, and it creeps on the ground rather than chirping from the gutter.",
+      },
+      {
+        q: "What should I feed house sparrows?",
+        a: "The RSPB says they commonly take millet and sunflower seeds in gardens, and that they particularly like sunflower hearts and fat balls. Offer those in a hanging feeder. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms or suet.",
       },
       {
         q: "What nest box suits house sparrows?",
-        a: "A hole about 32 mm, or a dedicated sparrow terrace with several compartments. They like to nest near each other. Fix boxes under the eaves, out of the strong sun, before spring.",
+        a: "The RSPB says they usually nest in cavities around buildings, including nest boxes, and may also nest in dense vegetation. A hole about 32 mm, or a dedicated sparrow terrace with several compartments, suits a loose colony. Fix boxes under the eaves, out of the strong sun, before spring.",
+      },
+      {
+        q: "When do house sparrows nest?",
+        a: "The RSPB says they can breed from spring through to late summer, and often produce up to three broods when conditions are favourable.",
+      },
+      {
+        q: "Are house sparrows rare in the UK?",
+        a: "The RSPB says no: they remain common and widespread, but their numbers have declined significantly in some areas, particularly in towns, and they are listed as Red. This page does not quote population counts.",
       },
     ],
   },
@@ -322,8 +389,12 @@ export const birds: Bird[] = [
     attract: "Nyjer in a feeder with very small holes, and sunflower hearts in an ordinary hanging feeder, are the foods they take most readily. Leave teasels, thistles and other seed heads standing if you can.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/goldfinch" },
+      { label: "BTO: Goldfinch", href: "https://www.bto.org/understanding-birds/birdfacts/goldfinch" },
     ],
     related: ["greenfinch", "chaffinch", "blue-tit"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Goldfinches take nyjer seed in a feeder with very small holes, and sunflower hearts in an ordinary seed feeder. They also feed on teasels, thistles and other seed heads left standing. They nest later than tits, commonly from late spring, in a cup towards the end of a branch or in a garden shrub, and may have two broods.",
     faqs: [
       {
         q: "Why is the nyjer feeder ignored?",
@@ -348,8 +419,12 @@ export const birds: Bird[] = [
     attract: "Sunflower hearts in a hanging feeder are the straightforward offer. Leave a dense shrub or a conifer uncut through spring for the nest.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/greenfinch" },
+      { label: "BTO: Greenfinch", href: "https://www.bto.org/understanding-birds/birdfacts/greenfinch" },
     ],
     related: ["goldfinch", "chaffinch", "house-sparrow"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Greenfinches take sunflower hearts, and sunflower seed in the shell, from a hanging feeder, and they are less interested in nyjer than goldfinches are. Keep the feeder clean. They nest in a cup in a dense shrub or a conifer, often in loose groups.",
     faqs: [
       {
         q: "Greenfinches at the feeder look fluffed and sleepy. What should I do?",
@@ -374,8 +449,12 @@ export const birds: Bird[] = [
     attract: "A hanging seed feeder suits them, and they pick up the seed other birds drop under it. A fork in a tree or a shrub is the usual nest site; they do not need a hole-fronted box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/chaffinch" },
+      { label: "BTO: Chaffinch", href: "https://www.bto.org/understanding-birds/birdfacts/chaffinch" },
     ],
     related: ["goldfinch", "greenfinch", "dunnock"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Chaffinches take sunflower hearts and mixed seed from a hanging feeder, and a lot of their feeding is under it, on what other birds drop. They nest in a neat cup of moss and lichen in a fork of a tree or a shrub.",
     faqs: [
       {
         q: "Why do chaffinches stay on the ground?",
@@ -390,26 +469,52 @@ export const birds: Bird[] = [
   {
     slug: "starling",
     name: "Starling",
-    summary: "A noisy, short-tailed bird that looks black, and spotted in winter.",
+    summary: "A noisy, short-tailed bird that looks black, and spotted in winter. It is still a common garden visitor, and it is listed as Red by the RSPB and the BTO.",
     recognise:
-      "Smaller than a blackbird, with a short tail and a pointed beak. At a distance it looks black. In good light the feathers are glossy purple and green, and in winter they are spangled with pale spots. It walks rather than hops. Flocks are loud. Young birds are plain brown.",
-    food: "Suet is the feeder food they clear first. They also eat sunflower hearts and mealworms, often in a group that arrives together. On a lawn they probe for leatherjackets and other soil insects. A suet cage disappears quickly if a flock has found it. Put out what you are willing to see gone in one visit.",
+      "The RSPB says they are smaller than a blackbird, with a short tail, a pointed head, triangular wings and a pointed beak that is yellow in the breeding season and dark in winter. At a distance they look black. Close to, the feathers have a glossy purple and green sheen, and in winter they are more brown and densely spotted with white. They walk and run rather than hop, and they fly fast and direct. Flocks are loud, and they are impressive mimics. Young birds start plain grey-brown and gain the spots as they moult. The UK conservation status is Red. They remain widespread, but official sources mark a serious decline. This page does not quote population counts.",
+    food: "The RSPB says they eat a variety of foods, but that their favourite is cranefly larvae and worms in short grass, and that they will readily come to feeders, especially for suet pellets and fat balls. They also take sunflower hearts and mealworms, often as a group that arrives together. In autumn and winter they feed on soft fruit. A suet cage disappears quickly if a flock has found it. Put out what you are willing to see gone in one visit. From 1 November to 30 April, seeds can be offered as well; from 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms or suet.",
     nesting:
-      "A hole in a building, a tree or a nest box with a hole about 45 mm. They are colonial and noisy around the nest. The nest is an untidy lining of grass and feathers. Leave the box alone once birds are going in and out.",
+      "The RSPB says they nest between April and June, with one or two broods, in cavities in trees, rocks, and often in the eaves or roof of a house. The nest is made of grasses and leaves, and both adults incubate and feed the chicks. A nest box with a hole about 45 mm is the usual garden offer. They are colonial and noisy around the nest. Leave the box alone once birds are going in and out. Most UK birds stay all year; numbers swell in winter when birds arrive from northern and central Europe, and those visitors leave again in spring.",
     feeder: true,
-    attract: "Suet is the feeder food they clear first, often as a noisy group. A nest box with a hole about 45 mm, or a hole in a building, is the nest site they use.",
+    attract: "Suet or fat balls are the feeder food they clear first, often as a noisy group. A short lawn for leatherjackets and worms, and soft fruit in autumn, matter as well. A nest box with a hole about 45 mm, or a hole in a building, is the nest site they use.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/starling" },
+      { label: "RSPB: Starling", href: "https://www.rspb.org.uk/birds-and-wildlife/starling" },
+      { label: "BTO: Starling", href: "https://www.bto.org/understanding-birds/birdfacts/starling" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
     related: ["house-sparrow", "blackbird", "great-spotted-woodpecker"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Starlings favour cranefly larvae and worms in short grass, and at a feeder they take suet and fat balls first, often as a flock. They nest from April to June in a hole in a building, a tree, or a box with a 45 mm entrance, and can raise one or two broods. Most UK birds stay all year; more arrive from Europe for the winter. The species is listed as Red; they are still widespread, but official sources mark a serious decline.",
+    sections: [
+      {
+        heading: "Winter flocks and murmurations",
+        paragraphs: [
+          "From November to February, the RSPB describes large winter flocks gathering at dusk to roost, sometimes in reedbeds, on piers or on coastal marshes, in the aerial displays known as murmurations. A garden flock clearing a suet feeder is the same sociable habit on a smaller scale. Extra birds from Scandinavia and the rest of northern Europe swell numbers in winter and leave in spring.",
+          "They are listed as Red, and the RSPB notes that they remain a regular garden visitor even so. This page does not quote headcounts, which go out of date. Offering suet in an amount you can accept disappearing in one visit, and leaving short grass for soil larvae, is the practical help.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Starlings empty the suet in a morning. Should I stop?",
-        a: "Only if you do not want to feed them. They are doing what a flock does. Offer a smaller piece, or accept that suet is a starling food as well as a tit food. They also eat a lot of lawn grubs.",
+        a: "Only if you do not want to feed them. The RSPB says they will readily come to feeders, especially for suet pellets and fat balls, and that they often arrive as a flock. Offer a smaller piece, or accept that suet is a starling food as well as a tit food. They also eat a lot of lawn grubs.",
+      },
+      {
+        q: "What do starlings eat?",
+        a: "The RSPB says their favourite food is cranefly larvae and worms in short grass, and that they also take suet, fat balls, and soft fruit in autumn and winter. Sunflower hearts and mealworms are taken too. From 1 May to 31 October, pause seeds and peanuts.",
       },
       {
         q: "Are the brown birds young starlings?",
-        a: "Plain brown, short-tailed birds with a pointed beak, following the glossy adults in summer, are juvenile starlings. They gain the spots as they moult.",
+        a: "The RSPB says juveniles start with grey-brown plumage and then develop the spotted winter plumage. Plain brown, short-tailed birds with a pointed beak, following the glossy adults in summer, are young starlings.",
+      },
+      {
+        q: "When do starlings nest?",
+        a: "The RSPB says they nest between April and June, with one or two broods, in a cavity in a tree, a rock or a building, or in a nest box. Both adults incubate and feed the chicks. A hole about 45 mm suits a box.",
+      },
+      {
+        q: "Are starlings rare in the UK?",
+        a: "The RSPB says no, but the population is in decline and they are Red-listed. They remain widespread in towns, farmland and woodland. This page does not quote population counts.",
       },
     ],
   },
@@ -473,18 +578,32 @@ export const birds: Bird[] = [
   {
     slug: "dunnock",
     name: "Dunnock",
-    summary: "A quiet, sparrow-like bird with a fine bill that shuffles under the feeder.",
+    summary: "A quiet, sparrow-like bird with a fine bill that shuffles under the feeder. People sometimes call it a hedge sparrow; it is an accentor, not a sparrow, and it is listed as Amber.",
     recognise:
-      "About sparrow-sized but slimmer, with a thin bill rather than a thick seed beak. Grey head and breast, brown streaked back and flanks. It creeps and shuffles, and it flicks its wings. It is often alone or in a pair, under a bush, not chirping from the roof in a flock. People sometimes call it a hedge sparrow. It is not a sparrow.",
-    food: "Insects, and small seeds on the ground. Under a feeder it takes what tits drop, including broken sunflower hearts. A few soaked mealworms on the ground, cleared by dusk, suit it better than a hanging tube it will not cling to; the RSPB's current advice is not to use a ground tray. It does not dominate a feeder.",
+      "The RSPB says dunnocks are about the size of a house sparrow, with males and females looking the same. They have a grey head and chest, a brown crown, a streaky brown back, pinkish legs, and a thinner, more pointed beak than a sparrow. They creep and shuffle, often flicking their wings, usually alone or in a pair at the edge of a border or under a bush, not chirping from the roof in a flock. People sometimes call it a hedge sparrow. The RSPB says it is the only UK member of the accentor family, not a sparrow. Juveniles are less grey than the adults. The UK conservation status is Amber; they remain common and widespread.",
+    food: "The RSPB says they feed primarily on insects such as beetles, snails, spiders and worms, and that they also eat berries, seed and spilled grain. They prefer to feed on the ground under shrubs, so they are not particularly active at hanging feeders. Under a feeder they take what tits drop, including broken sunflower hearts. A few soaked mealworms on the ground, cleared by dusk, suit them better than a hanging tube they will not cling to. The RSPB's current advice is not to use a ground tray.",
     nesting:
-      "A neat cup low in a hedge or a dense shrub. Dunnocks have a complicated breeding life, with more than one male or female sometimes involved at one nest. For the gardener the practical point is the same as for robins: do not cut the hedge in spring, and keep a bit of cover near the ground.",
+      "The RSPB says they nest between April and July and can have two or three broods. The female builds a cup of leaves, grasses and stems, lined with soft material such as moss, low to the ground in dense shrubs. Dunnocks have a complicated breeding life, with more than one male or female sometimes involved at one nest. For the gardener the practical point is the same as for robins: do not cut the hedge in spring, and keep a bit of cover near the ground. Most UK birds stay all year; the RSPB says some from northern Europe arrive in autumn to winter here.",
     feeder: true,
-    attract: "They feed on the ground, taking insects and small seeds, including broken sunflower hearts under a feeder. A low, dense hedge or shrub is the nest site. A hanging tube is a poor fit for them.",
+    attract: "They feed on the ground, taking insects and small seeds, including broken sunflower hearts and crumbs under a hanging feeder. A low, dense hedge or shrub is the nest site. A hanging tube is a poor fit for them.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/dunnock" },
+      { label: "RSPB: Dunnock", href: "https://www.rspb.org.uk/birds-and-wildlife/dunnock" },
+      { label: "BTO: Dunnock", href: "https://www.bto.org/understanding-birds/birdfacts/dunnock" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
     related: ["robin", "house-sparrow", "wren"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Dunnocks, also called hedge sparrows, are not sparrows. They eat insects, and also berries, seed and spilled grain, almost always on the ground under a shrub or a hanging feeder. A few soaked mealworms, cleared by dusk, suit them better than a tube feeder. They nest low in a dense hedge from April to July, and can raise two or three broods. The species is listed as Amber, but remains common.",
+    sections: [
+      {
+        heading: "Hedge sparrow, not a sparrow",
+        paragraphs: [
+          "The RSPB is clear that the nickname hedge sparrow is misleading: a dunnock is the only UK accentor, not a sparrow. It is usually alone or in a pair, and it stays low, while house sparrows arrive in a noisy group. The dunnock-or-house-sparrow comparison shows the marks side by side.",
+          "The song is a loud, squeaky warble, heard mainly from March to May, and the call is a sharp peep. The RSPB says you can still hear a high, thin trill in winter, when males warn others off a patch.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Is a dunnock a female sparrow?",
@@ -504,7 +623,15 @@ export const birds: Bird[] = [
       },
       {
         q: "Where should I put food for dunnocks?",
-        a: "On the ground near cover, but not so hidden that a cat can sit in it. They pick up small seeds and the broken bits under a hanging feeder.",
+        a: "The RSPB says they prefer to feed on the ground under shrubs, so they are not particularly active at hanging feeders. Put a few soaked mealworms, or leave spilled seed, on the ground near cover, but not so hidden that a cat can sit in it, and clear leftovers by dusk. The current advice is not to use a ground tray.",
+      },
+      {
+        q: "When do dunnocks nest?",
+        a: "The RSPB says they nest between April and July and can have two or three broods. The female builds a cup nest low in a dense shrub. Leave hedges uncut while they are nesting.",
+      },
+      {
+        q: "Are dunnocks rare in the UK?",
+        a: "The RSPB says they remain common and widespread, but they are listed as Amber because of a decline. This page does not quote population counts.",
       },
     ],
   },
@@ -521,8 +648,12 @@ export const birds: Bird[] = [
     attract: "They find a lot of their own food on lawns and in vegetable plots. If they empty a feeder, a caged feeder lets smaller birds in, and netting protects brassicas. They are not a bird most people are trying to attract.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/wood-pigeon" },
+      { label: "BTO: Wood pigeon", href: "https://www.bto.org/understanding-birds/birdfacts/woodpigeon" },
     ],
     related: ["collared-dove", "blackbird", "chaffinch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Wood pigeons eat seed, buds, leaves and spilled grain, and they will eat brassicas in a vegetable plot. They nest on a thin platform of sticks in a tree or a tall shrub, from spring well into autumn.",
     faqs: [
       {
         q: "Wood pigeons are eating the kale. What helps?",
@@ -547,8 +678,12 @@ export const birds: Bird[] = [
     attract: "Suet, and peanuts in a mesh feeder they can cling to, are the usual garden foods. They excavate a nest hole in a tree and do not use a standard nest box. Leave a dead or soft trunk if it is safe.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker" },
+      { label: "BTO: Great spotted woodpecker", href: "https://www.bto.org/understanding-birds/birdfacts/great-spotted-woodpecker" },
     ],
     related: ["green-woodpecker", "great-tit", "blue-tit"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Great spotted woodpeckers take insects under bark, and in gardens they take suet and peanuts in a mesh feeder, and sometimes sunflower hearts. They excavate a hole in a tree and do not use a standard nest box.",
     faqs: [
       {
         q: "Something is drumming on the tree in spring. Is it feeding?",
@@ -573,8 +708,12 @@ export const birds: Bird[] = [
     attract: "An undisturbed lawn and beds for worms, snails and insects, plus fallen fruit, are the useful offers. They are not seed-feeder birds. Leave a dense hedge or climber for the mud-lined cup nest.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/song-thrush" },
+      { label: "BTO: Song thrush", href: "https://www.bto.org/understanding-birds/birdfacts/song-thrush" },
     ],
     related: ["blackbird", "robin", "mistle-thrush"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Song thrushes eat worms, insects and snails from the lawn and the beds, and they also take fallen fruit and berries. They nest in a cup in a hedge, shrub or climber, lined with a smooth mud cup.",
     faqs: [
       {
         q: "What should I feed a song thrush?",
@@ -599,8 +738,12 @@ export const birds: Bird[] = [
     attract: "Sunflower hearts and peanuts in a mesh feeder, or a suet cake on a trunk, suit them. They nest in a tree hole and plaster mud around the entrance; they do not use a standard tit box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/nuthatch" },
+      { label: "BTO: Nuthatch", href: "https://www.bto.org/understanding-birds/birdfacts/nuthatch" },
     ],
     related: ["great-tit", "great-spotted-woodpecker", "treecreeper"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Nuthatches take insects from bark, and in gardens they take sunflower hearts and peanuts in a mesh feeder, often wedging nuts in bark to hammer them. They nest in a hole in a tree.",
     faqs: [
       {
         q: "What should I feed a nuthatch?",
@@ -683,8 +826,12 @@ export const birds: Bird[] = [
     attract: "Nyjer and sunflower hearts in a hanging feeder are the usual way people see them, especially in winter. They nest high in a conifer, not in a garden nest box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/siskin" },
+      { label: "BTO: Siskin", href: "https://www.bto.org/understanding-birds/birdfacts/siskin" },
     ],
     related: ["goldfinch", "greenfinch", "chaffinch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Siskins eat seeds, especially from alder and birch, and in gardens they take nyjer and sunflower hearts. A nyjer feeder is the usual way people see them. They nest high in a conifer, not in a garden nest box.",
     faqs: [
       {
         q: "What should I feed a siskin?",
@@ -709,8 +856,12 @@ export const birds: Bird[] = [
     attract: "Berries left on hawthorn or holly, and windfalls left under a fruit tree, are the garden foods they use. Most birds in a UK garden are winter visitors and will not use a nest box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/redwing" },
+      { label: "BTO: Redwing", href: "https://www.bto.org/understanding-birds/birdfacts/redwing" },
     ],
     related: ["fieldfare", "song-thrush", "blackbird"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Most redwings in a UK garden are winter visitors. They eat berries, including hawthorn and holly, and invertebrates from soft ground. In a garden, leave berries on the shrubs and windfalls under a fruit tree rather than offering a hanging seed feeder.",
     faqs: [
       {
         q: "Why have redwings appeared and then gone?",
@@ -735,8 +886,12 @@ export const birds: Bird[] = [
     attract: "Berries, and windfalls left where they fall, are the useful offer, often alongside redwings. They are winter visitors in almost every UK garden and very rarely nest here.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/fieldfare" },
+      { label: "BTO: Fieldfare", href: "https://www.bto.org/understanding-birds/birdfacts/fieldfare" },
     ],
     related: ["redwing", "blackbird", "song-thrush"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Fieldfares are winter visitors in almost every UK garden. They eat berries and fallen fruit, and worms and other invertebrates when the ground is soft. Windfalls left under a fruit tree are the garden food they use.",
     faqs: [
       {
         q: "Fieldfares are guarding the holly. Is that normal?",
@@ -761,8 +916,12 @@ export const birds: Bird[] = [
     attract: "Seed spilled under a hanging feeder, often beside chaffinches, is what they take in a garden. They breed in northern forests, not in a UK nest box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/brambling" },
+      { label: "BTO: Brambling", href: "https://www.bto.org/understanding-birds/birdfacts/brambling" },
     ],
     related: ["chaffinch", "goldfinch", "siskin"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Bramblings breed in northern forests, not in a UK garden. Beech mast is the main wild food; in gardens they take sunflower hearts and mixed seed from the ground under a feeder, often beside chaffinches.",
     faqs: [
       {
         q: "How do I tell a brambling from a chaffinch?",
@@ -787,8 +946,12 @@ export const birds: Bird[] = [
     attract: "In winter, suet or fat in a hanging cage, and windfalls left under a fruit tree, are the garden foods they take. Leave dense shrubs uncut for the birds that nest here in summer. They do not use a hole-fronted box.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackcap" },
+      { label: "BTO: Blackcap", href: "https://www.bto.org/understanding-birds/birdfacts/blackcap" },
     ],
     related: ["chiffchaff", "willow-warbler", "blackbird"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Blackcaps eat insects in summer. In winter, garden birds take soft fruit and windfalls, and suet or fat from a hanging cage. The birds that breed here nest in a cup low in a shrub in spring and summer.",
     faqs: [
       {
         q: "A warbler is eating apples in December. What is it?",
@@ -813,8 +976,12 @@ export const birds: Bird[] = [
     attract: "They pick up seed spilled under a hanging feeder; the RSPB's current advice is not to use a bird table or scatter seed on the ground for them. They nest on a thin platform of twigs in a tree, a climber or on a ledge.",
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/collared-dove" },
+      { label: "BTO: Collared dove", href: "https://www.bto.org/understanding-birds/birdfacts/collared-dove" },
     ],
     related: ["wood-pigeon", "chaffinch", "house-sparrow"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Collared doves eat seed and grain, mostly from the ground, including spilled sunflower hearts and mixed seed under a feeder. They nest on a thin platform of twigs in a tree, a climber or on a ledge, from spring into autumn, and sometimes more than once.",
     faqs: [
       {
         q: "How do I tell a collared dove from a wood pigeon?",
@@ -842,6 +1009,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/magpie" },
     ],
     related: ["jackdaw", "rook", "carrion-crow"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Magpies have a broad diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds, according to the RSPB. They build a large, domed nest of sticks, often high in a tree or a tall hedge, from March to June.",
     faqs: [
       {
         q: "Do magpies kill all the songbirds in a garden?",
@@ -869,6 +1039,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/jay" },
     ],
     related: ["magpie", "jackdaw", "nuthatch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Acorns are the famous wild food; jays collect and bury them in autumn. In gardens the RSPB notes that they take peanuts, and they may also take scraps and other seeds from a feeder. They nest in a hidden cup of twigs in a tree or a tall shrub, in spring and early summer.",
     faqs: [
       {
         q: "Why does a jay bury acorns in the lawn?",
@@ -896,6 +1069,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/jackdaw" },
     ],
     related: ["magpie", "rook", "carrion-crow"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Jackdaws eat invertebrates, grain, fruit and scraps, and the RSPB notes that they visit garden feeders, often only briefly. They nest in cavities: chimneys, holes in trees, and large nest boxes.",
     faqs: [
       {
         q: "Why are jackdaws in my chimney?",
@@ -922,6 +1098,9 @@ export const birds: Bird[] = [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/pied-wagtail" },
     ],
     related: ["dunnock", "robin", "wren"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Pied wagtails eat insects and other small invertebrates from the ground, from roofs, and from the edges of water. In winter the RSPB notes that they also take seeds and scraps. They nest in a cup in a cavity, a hole in a wall, a bank, or under a roof, from April to July.",
     faqs: [
       {
         q: "Why does it wag its tail?",
@@ -953,6 +1132,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/goldcrest" },
     ],
     related: ["wren", "long-tailed-tit", "treecreeper"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "The RSPB describes the diet as invertebrates: insects, spiders and their eggs, taken from foliage and twigs. Goldcrests do not routinely use a seed feeder. They build a hammock-like nest of moss, lichen and spider silk, usually hung in a conifer or a dense shrub, in spring and summer.",
     faqs: [
       {
         q: "Will a goldcrest use a bird feeder?",
@@ -980,6 +1162,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/treecreeper" },
     ],
     related: ["nuthatch", "goldcrest", "great-spotted-woodpecker"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Treecreepers eat insects and spiders, taken from bark. The RSPB does not list seed or peanuts as a regular food. They nest behind loose bark, in a crevice, or in a crack in a trunk or a wall, in spring and summer.",
     faqs: [
       {
         q: "Is a treecreeper the same as a nuthatch?",
@@ -1007,6 +1192,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/mistle-thrush" },
     ],
     related: ["song-thrush", "blackbird", "fieldfare"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Mistle thrushes eat worms and insects on the ground in the breeding season, and berries in autumn and winter. The RSPB notes that a mistle thrush will defend a holly, rowan or other berry tree. They nest in a cup, usually high in a tree, from early spring, sometimes with more than one brood.",
     faqs: [
       {
         q: "How do I tell a mistle thrush from a song thrush?",
@@ -1034,6 +1222,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/green-woodpecker" },
     ],
     related: ["great-spotted-woodpecker", "starling", "blackbird"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Ants and their larvae are the main food, taken on lawns and in short grass. The RSPB does not treat green woodpeckers as regular visitors to a seed or peanut feeder. They excavate a nest hole in a tree, used in spring.",
     faqs: [
       {
         q: "Why is a green woodpecker on my lawn, not on a tree?",
@@ -1061,6 +1252,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/tree-sparrow" },
     ],
     related: ["house-sparrow", "dunnock", "chaffinch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Tree sparrows eat seeds and grain, and insects in the breeding season, especially for the young. In rural gardens they will use a hanging feeder of sunflower hearts or mixed seed in the RSPB's 1 November to 30 April window. They nest in a tree hole, a farm building, or a hole-fronted nest box.",
     faqs: [
       {
         q: "How do I tell a tree sparrow from a house sparrow?",
@@ -1088,6 +1282,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/ring-necked-parakeet" },
     ],
     related: ["starling", "jackdaw", "wood-pigeon"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "According to the BTO, ring-necked parakeets eat seeds, nuts, fruit and fat cakes, and they visit garden feeders, with numbers often highest in November and December. They nest in a hole in a tree, often an old woodpecker hole, in spring.",
     faqs: [
       {
         q: "Are ring-necked parakeets native to the UK?",
@@ -1115,6 +1312,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/sparrowhawk" },
     ],
     related: ["house-sparrow", "starling", "wood-pigeon"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Sparrowhawks eat small birds, caught in flight or snatched from cover or from the area around a feeder. The RSPB treats them as natural predators in a garden. They nest on a platform of sticks in a tree, often in woodland or a large garden, in spring and summer.",
     faqs: [
       {
         q: "Should I take my feeders down if a sparrowhawk is hunting in the garden?",
@@ -1142,6 +1342,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/house-martin" },
     ],
     related: ["house-sparrow", "starling", "pied-wagtail"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "House martins eat flying insects, taken on the wing, and they do not use a bird feeder. They build a cup of mud pellets under the eaves or on a similar overhang, from May, arriving in April and leaving in September or October.",
     faqs: [
       {
         q: "When do house martins arrive and leave the UK?",
@@ -1169,6 +1372,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/chiffchaff" },
     ],
     related: ["willow-warbler", "blackcap", "goldcrest"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "The RSPB describes the diet as insects, including flies, aphids and caterpillars, picked from trees or snapped up in flight. They do not use a seed feeder. They nest low down, often in bushes and shrubs as well as on the ground, from April to July.",
     faqs: [
       {
         q: "How do I tell a chiffchaff from a willow warbler?",
@@ -1198,6 +1404,9 @@ export const birds: Bird[] = [
       { label: "RSPB: migration special", href: "https://www.rspb.org.uk/birds-and-wildlife/the-year-in-nature/the-year-in-nature-migration-special" },
     ],
     related: ["chiffchaff", "blackcap", "goldcrest"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Willow warblers are summer visitors that breed in the UK in spring and summer. They feed among trees and shrubs and do not use a seed feeder. They do not use a hole-fronted nest box; leave low cover uncut while they are nesting. By late September most have left, according to the RSPB.",
     faqs: [
       {
         q: "If I only hear the bird, how do I tell it from a chiffchaff?",
@@ -1225,6 +1434,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/rook" },
     ],
     related: ["carrion-crow", "jackdaw", "magpie"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "The RSPB describes rooks as opportunistic, with a broad diet including insects, seeds, small birds and eggs, and small mammals, and they also bury food. They nest communally in the tops of mature trees, and they are early nesters, often carrying sticks from February. The species is on the UK Amber List, according to the RSPB and the BTO.",
     faqs: [
       {
         q: "How do I tell a rook from a carrion crow?",
@@ -1252,6 +1464,9 @@ export const birds: Bird[] = [
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/carrion-crow" },
     ],
     related: ["rook", "jackdaw", "magpie"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "The RSPB describes a broad, opportunistic diet: scraps, seeds and fruit, carrion, and eggs and young birds. They will visit garden feeders, and they pick up food under a feeder more readily than they cling to a small hanging tube. They build a stick nest in a tree, on a building, or in a similar site, and they tend to be more secretive about the nest than rooks or magpies.",
     faqs: [
       {
         q: "Will a carrion crow use a bird feeder?",
