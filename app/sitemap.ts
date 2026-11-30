@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { comparePairs } from "@/lib/bird-compare";
 import { birds } from "@/lib/birds";
 import { crops, MONTHS } from "@/lib/crops";
 import { getGuides } from "@/lib/guides";
@@ -19,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/what-to-sow", priority: 0.8, changeFrequency: "monthly" },
     { path: "/grow", priority: 0.7, changeFrequency: "monthly" },
     { path: "/birds", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/birds/identify", priority: 0.8, changeFrequency: "monthly" },
     { path: "/planner", priority: 0.8, changeFrequency: "monthly" },
     { path: "/quiz", priority: 0.8, changeFrequency: "monthly" },
     { path: "/guides", priority: 0.7, changeFrequency: "monthly" },
@@ -74,5 +76,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     alternates: { languages: absoluteLanguages(`/birds/${bird.slug}`) },
   }));
 
-  return [...staticPages, ...months, ...cropPages, ...birdPages, ...weeks, ...guides];
+  const comparePages: MetadataRoute.Sitemap = comparePairs.map((pair) => ({
+    url: absoluteUrl(`/birds/compare/${pair.slug}`),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+    alternates: { languages: absoluteLanguages(`/birds/compare/${pair.slug}`) },
+  }));
+
+  return [...staticPages, ...months, ...cropPages, ...birdPages, ...comparePages, ...weeks, ...guides];
 }

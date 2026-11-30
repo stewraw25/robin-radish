@@ -180,6 +180,10 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
       </section>
 
       <p className="mt-8 text-sm">
+        <Link href="/birds/identify" className="underline decoration-soil/60 underline-offset-2">
+          What bird is in my garden?
+        </Link>
+        <span className="text-muted-foreground"> · </span>
         <Link href="/guides/feeder-hygiene" className="underline decoration-soil/60 underline-offset-2">
           Cleaning feeders
         </Link>

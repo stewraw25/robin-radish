@@ -50,6 +50,10 @@ const groups = [
     title: "Feed the birds",
     links: [
       { href: "/quiz", label: "Bird food quiz" },
+      { href: "/birds/identify", label: "What bird is in my garden?" },
+      { href: "/guides/feeding-garden-birds", label: "Feeding garden birds" },
+      { href: "/guides/big-garden-birdwatch", label: "Big Garden Birdwatch 2027" },
+      { href: "/guides/national-nest-box-week", label: "National Nest Box Week" },
       { href: "/birds/robin", label: "Robin" },
       { href: "/birds/blue-tit", label: "Blue tit" },
       { href: "/birds/blackbird", label: "Blackbird" },

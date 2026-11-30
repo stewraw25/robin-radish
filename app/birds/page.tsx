@@ -90,6 +90,14 @@ export default function BirdsIndex() {
           {birds.length} species that turn up at feeders, on lawns, or in hedges, including robins and winter thrushes. Each page covers how to recognise the bird, what it eats, where it nests, and how to attract one, with no scores and no product claims.
         </p>
         <p className="mt-3 text-sm">
+          <Link href="/birds/identify" className="font-medium underline decoration-soil/60 underline-offset-2">
+            What bird is in my garden?
+          </Link>
+          <span className="text-muted-foreground"> · </span>
+          <Link href="/guides/feeding-garden-birds" className="font-medium underline decoration-soil/60 underline-offset-2">
+            Feeding garden birds
+          </Link>
+          <span className="text-muted-foreground"> · </span>
           <Link href="/guides/garden-birds-in-winter" className="font-medium underline decoration-soil/60 underline-offset-2">
             Garden birds in winter
           </Link>
@@ -134,6 +142,10 @@ export default function BirdsIndex() {
         </section>
       ))}
       <p className="mt-8 text-sm">
+        <Link href="/birds/identify" className="font-medium underline decoration-soil/60 underline-offset-2">
+          What bird is in my garden?
+        </Link>
+        <span className="text-muted-foreground"> · </span>
         <Link href="/quiz" className="font-medium underline decoration-soil/60 underline-offset-2">
           Bird food quiz
         </Link>

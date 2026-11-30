@@ -65,7 +65,10 @@ export default function QuizPage() {
           <Link href="/birds" className="underline decoration-soil/60 underline-offset-2">
             garden birds
           </Link>{" "}
-          pages.
+          pages. If you are not sure which bird you are seeing, start with{" "}
+          <Link href="/birds/identify" className="underline decoration-soil/60 underline-offset-2">
+            what bird is in my garden
+          </Link>.
         </p>
       </header>
       <div className="mb-6">

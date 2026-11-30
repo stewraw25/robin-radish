@@ -1,3 +1,4 @@
+import { comparePairs } from "@/lib/bird-compare";
 import { birds } from "@/lib/birds";
 import { crops, MONTHS } from "@/lib/crops";
 import { getGuides } from "@/lib/guides";
@@ -36,6 +37,7 @@ export function GET() {
   lines.push(`- [Sowing wall chart](${absoluteUrl("/sowing-chart")}): evergreen A3 UK vegetable sowing and growing chart, plus a free digital A3 PDF of the same artwork`);
   lines.push(`- [Sowing planner](${absoluteUrl("/planner")}): pick crops and region to get sowing windows`);
   lines.push(`- [Bird food quiz](${absoluteUrl("/quiz")}): which food suits which garden birds`);
+  lines.push(`- [What bird is in my garden](${absoluteUrl("/birds/identify")}): a size, colour and behaviour chooser that links to species pages`);
   lines.push(`- [Ireland sowing dates](${absoluteUrl("/ie/sowing")}): sowing ranges for Ireland`);
   lines.push("");
 
@@ -58,8 +60,14 @@ export function GET() {
   lines.push("");
 
   lines.push("## Garden birds");
+  lines.push(`- [What bird is in my garden](${absoluteUrl("/birds/identify")}): pick a size, colour and behaviour to reach the species pages`);
   for (const bird of birds) {
     lines.push(`- [${bird.name}: what it eats and how to feed it](${absoluteUrl(`/birds/${bird.slug}`)})`);
+  }
+  lines.push("");
+  lines.push("## Similar species");
+  for (const pair of comparePairs) {
+    lines.push(`- [${pair.title}](${absoluteUrl(`/birds/compare/${pair.slug}`)}): ${pair.description}`);
   }
   lines.push("");
 
