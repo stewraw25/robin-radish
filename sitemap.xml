@@ -488,6 +488,13 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/grow/rhubarb/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/grow/rhubarb/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/grow/rhubarb/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/birds/robin/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/robin/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/robin/" />
@@ -652,6 +659,90 @@
 <loc>https://robinandradish.co.uk/birds/collared-dove/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/collared-dove/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/collared-dove/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/magpie/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/magpie/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/magpie/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/jay/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/jay/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/jay/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/jackdaw/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/jackdaw/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/jackdaw/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/pied-wagtail/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/pied-wagtail/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/pied-wagtail/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/goldcrest/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/goldcrest/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/goldcrest/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/treecreeper/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/treecreeper/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/treecreeper/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/mistle-thrush/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/mistle-thrush/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/mistle-thrush/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/green-woodpecker/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/green-woodpecker/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/green-woodpecker/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/tree-sparrow/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/tree-sparrow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/tree-sparrow/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/ring-necked-parakeet/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/ring-necked-parakeet/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/ring-necked-parakeet/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/sparrowhawk/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/sparrowhawk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/sparrowhawk/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/house-martin/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/house-martin/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/house-martin/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -896,6 +987,14 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/bare-root-fruit-bushes/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/bare-root-fruit-bushes/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/bare-root-fruit-bushes/" />
+<lastmod>2026-11-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/raised-beds/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/raised-beds/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/raised-beds/" />
@@ -924,6 +1023,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/successional-sowing/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/successional-sowing/" />
 <lastmod>2026-11-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/sowing-sweet-peas/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/sowing-sweet-peas/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/sowing-sweet-peas/" />
+<lastmod>2026-11-30</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

@@ -54,10 +54,12 @@
 - [Netting fruit without trapping birds](https://robinandradish.co.uk/guides/netting-soft-fruit/): How to net fruit and brassicas in a UK garden so pigeons and bullfinches stay off the crop and birds are not caught in the mesh.
 - [No-dig beds for vegetables](https://robinandradish.co.uk/guides/no-dig-beds/): How a no-dig vegetable bed works in a UK garden: compost on the surface, cardboard on a new plot, and what still has to be done by hand.
 - [Planning a vegetable plot for 2027](https://robinandradish.co.uk/guides/planning-a-veg-plot-2027/): How to plan a UK vegetable plot for 2027 in winter: sketch the beds, order seed, and leave tender sowings until the days lengthen.
+- [Planting bare-root fruit bushes](https://robinandradish.co.uk/guides/bare-root-fruit-bushes/): How to plant bare-root fruit bushes in the UK between autumn and early spring, including hole size, soaking, and when to wait. RHS timing.
 - [Raised beds for vegetables](https://robinandradish.co.uk/guides/raised-beds/): Size, materials and filling for a raised vegetable bed in a UK garden, including timber to avoid on a food bed.
 - [Saving vegetable seed](https://robinandradish.co.uk/guides/saving-seed/): Which UK garden vegetables are worth saving seed from, which ones will not come true, and how to dry and store a small packet.
 - [Slugs without pellets](https://robinandradish.co.uk/guides/slugs-without-pellets/): How to protect UK seedlings from slugs without pellets: where they hide, what to pick off, and which barriers are worth trying.
 - [Sow little and often](https://robinandradish.co.uk/guides/successional-sowing/): How to sow short rows of UK salads and quick crops every few weeks so they do not all finish on the same day.
+- [Sowing sweet peas in a UK garden](https://robinandradish.co.uk/guides/sowing-sweet-peas/): When to sow sweet peas in the UK, in autumn or from late winter, and how to pinch, support and deadhead them. Ranges, not a forecast.
 - [Sowing under cover](https://robinandradish.co.uk/guides/sowing-under-cover/): When a UK gardener should sow on a windowsill, in a cold frame or under a cloche, and how to harden plants off before they go outside.
 - [Starting a vegetable patch](https://robinandradish.co.uk/guides/starting-a-veg-patch/): How to choose a spot, clear weeds and start a small UK vegetable patch, with a short list of forgiving first crops.
 - [The hungry gap](https://robinandradish.co.uk/guides/hungry-gap/): What is still edible in a UK garden from April into early June, and what to sow so the gap is shorter next year.
@@ -106,6 +108,7 @@
 - [How to grow mint](https://robinandradish.co.uk/grow/mint/)
 - [How to grow rosemary](https://robinandradish.co.uk/grow/rosemary/)
 - [How to grow thyme](https://robinandradish.co.uk/grow/thyme/)
+- [How to grow rhubarb](https://robinandradish.co.uk/grow/rhubarb/)
 
 ## Garden birds
 - [Robin: what it eats and how to feed it](https://robinandradish.co.uk/birds/robin/)
@@ -132,6 +135,18 @@
 - [Brambling: what it eats and how to feed it](https://robinandradish.co.uk/birds/brambling/)
 - [Blackcap: what it eats and how to feed it](https://robinandradish.co.uk/birds/blackcap/)
 - [Collared dove: what it eats and how to feed it](https://robinandradish.co.uk/birds/collared-dove/)
+- [Magpie: what it eats and how to feed it](https://robinandradish.co.uk/birds/magpie/)
+- [Jay: what it eats and how to feed it](https://robinandradish.co.uk/birds/jay/)
+- [Jackdaw: what it eats and how to feed it](https://robinandradish.co.uk/birds/jackdaw/)
+- [Pied wagtail: what it eats and how to feed it](https://robinandradish.co.uk/birds/pied-wagtail/)
+- [Goldcrest: what it eats and how to feed it](https://robinandradish.co.uk/birds/goldcrest/)
+- [Treecreeper: what it eats and how to feed it](https://robinandradish.co.uk/birds/treecreeper/)
+- [Mistle thrush: what it eats and how to feed it](https://robinandradish.co.uk/birds/mistle-thrush/)
+- [Green woodpecker: what it eats and how to feed it](https://robinandradish.co.uk/birds/green-woodpecker/)
+- [Tree sparrow: what it eats and how to feed it](https://robinandradish.co.uk/birds/tree-sparrow/)
+- [Ring-necked parakeet: what it eats and how to feed it](https://robinandradish.co.uk/birds/ring-necked-parakeet/)
+- [Sparrowhawk: what it eats and how to feed it](https://robinandradish.co.uk/birds/sparrowhawk/)
+- [House martin: what it eats and how to feed it](https://robinandradish.co.uk/birds/house-martin/)
 
 ## Optional
 - [About](https://robinandradish.co.uk/about/)
