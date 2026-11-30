@@ -15,8 +15,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "January is a harvesting and planning month in most UK gardens. The soil is cold, and often frozen or sodden, so outdoor sowing is not the job. Under cover, leeks and onions from seed can be started on a bright windowsill. Garlic and shallot sets can still be planted if the ground is workable. Bare-root fruit bushes and rhubarb crowns can go in on the same terms. What you pick now was sown last year.",
     birds:
-      "Days are short and insects are scarce. This is inside the RSPB's 1 November to 30 April window, so seeds and peanuts can go out as well as mealworms and suet, in hanging feeders rather than on a bird table. Robins and blackbirds take mealworms and windfall fruit. Blue tits and great tits use sunflower hearts and suet. Goldfinches take nyjer as well as hearts. Starlings clear suet quickly. The RSPB's Big Garden Birdwatch 2027 is on 29 to 31 January; an hour's count, following their rules, is on the [Birdwatch guide](/guides/big-garden-birdwatch). Magpies and jackdaws work the lawn and may take scraps. Where ring-necked parakeets already occur, they may still be on the sunflower hearts. Break ice on a shallow dish of water in the morning, and only put water out if you can change it every day.",
-    birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "starling", "nuthatch", "siskin", "magpie", "jackdaw", "ring-necked-parakeet", "sparrowhawk", "tree-sparrow"],
+      "Days are short and insects are scarce. This is inside the RSPB's 1 November to 30 April window, so seeds and peanuts can go out as well as mealworms and suet, in hanging feeders rather than on a bird table. Robins and blackbirds take mealworms and windfall fruit. Blue tits and great tits use sunflower hearts and suet. Goldfinches take nyjer as well as hearts. Starlings clear suet quickly. The RSPB's Big Garden Birdwatch 2027 is on 29 to 31 January; an hour's count, following their rules, is on the [Birdwatch guide](/guides/big-garden-birdwatch). Magpies and jackdaws work the lawn and may take scraps. Where ring-necked parakeets already occur, they may still be on the sunflower hearts. Break ice on a shallow dish of water in the morning, and only put water out if you can change it every day. Carrion crows may visit a garden feeder, often cautiously at first; rooks are more often in flocks in fields and on large lawns, according to the RSPB. A winter chiffchaff is possible, as increasing numbers now stay through the colder months.",
+    birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "starling", "nuthatch", "siskin", "magpie", "jackdaw", "ring-necked-parakeet", "sparrowhawk", "tree-sparrow", "rook", "carrion-crow", "chiffchaff"],
     faqs: [
       {
         q: "Can I sow tomatoes in January?",
@@ -37,8 +37,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "February is still winter, with longer days. In the south, broad beans and peas can be started in pots under cover, and onion seed wants a bright windowsill. Outdoor sowing waits until the soil is workable. Shallot sets, rhubarb crowns and bare-root fruit bushes can go in if the ground crumbles, in the south and the north. In the north, keep most other sowings under cover, or wait for March. Chit early potatoes somewhere light and frost-free.",
     birds:
-      "Feeders are still busy. Coal tits snatch a seed and hide it. Long-tailed tits arrive as a party on the suet. Chaffinches work the ground underneath. Dunnocks shuffle there too. Wrens stay in the hedge and rarely use the feeder. Goldcrests work through conifers for insects. National Nest Box Week runs from 14 to 21 February; hole sizes and siting are in the [nest box week guide](/guides/national-nest-box-week). This is a sound month to put nest boxes up, before most birds are choosing sites.",
-    birdSlugs: ["coal-tit", "long-tailed-tit", "chaffinch", "dunnock", "wren", "robin", "bullfinch", "goldcrest", "treecreeper", "jay", "pied-wagtail"],
+      "Feeders are still busy. Coal tits snatch a seed and hide it. Long-tailed tits arrive as a party on the suet. Chaffinches work the ground underneath. Dunnocks shuffle there too. Wrens stay in the hedge and rarely use the feeder. Goldcrests work through conifers for insects. National Nest Box Week runs from 14 to 21 February; hole sizes and siting are in the [nest box week guide](/guides/national-nest-box-week). This is a sound month to put nest boxes up, before most birds are choosing sites. From February, rooks may be seen carrying sticks back to a rookery, according to the RSPB.",
+    birdSlugs: ["coal-tit", "long-tailed-tit", "chaffinch", "dunnock", "wren", "robin", "bullfinch", "goldcrest", "treecreeper", "jay", "pied-wagtail", "rook", "carrion-crow"],
     faqs: [
       {
         q: "Can I sow carrots outdoors in February?",
@@ -59,8 +59,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "March is when a lot of UK sowing begins, especially in the south. Hardy vegetables can go outdoors if the soil has dried enough to rake. Shallot sets and rhubarb crowns can still be planted in both regions if the soil is fit. Sweet peas sown earlier can be planted out later in spring, once the nights ease. Tender crops such as tomatoes stay indoors. Frost is still ordinary, and more so in the north, so nothing soft is planted out. If the soil sticks to your boots, wait.",
     birds:
-      "Tits, robins, blackbirds, house sparrows and dunnocks are still using food you put out, and they are also singing and looking at nest sites. Natural food is increasing. Keep portions small and fresh. Pied wagtails are on roofs and lawns. Green woodpeckers start to show on lawns as ants become active. A cold snap sends them back to the feeder in numbers.",
-    birdSlugs: ["robin", "great-tit", "blue-tit", "house-sparrow", "blackbird", "dunnock", "song-thrush", "pied-wagtail", "green-woodpecker", "magpie"],
+      "Tits, robins, blackbirds, house sparrows and dunnocks are still using food you put out, and they are also singing and looking at nest sites. Natural food is increasing. Keep portions small and fresh. Pied wagtails are on roofs and lawns. Green woodpeckers start to show on lawns as ants become active. A cold snap sends them back to the feeder in numbers. A chiffchaff singing its two-note song in March is an early sign of spring, according to the RSPB.",
+    birdSlugs: ["robin", "great-tit", "blue-tit", "house-sparrow", "blackbird", "dunnock", "song-thrush", "pied-wagtail", "green-woodpecker", "magpie", "chiffchaff"],
     faqs: [
       {
         q: "Can tender vegetables be planted out in March?",
@@ -81,8 +81,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "April is a full sowing month. Hardy crops go outdoors in both halves of the country when the soil is fit. Tender plants are still raised under cover. A late frost is still normal, particularly in the north and on high ground. Early potatoes go in. Maincrop potatoes go in this month too.",
     birds:
-      "Nesting is underway for some tits, robins and blackbirds, and others are still building. Wrens are singing from the hedge. April is still inside the RSPB's 1 November to 30 April window, so seeds and peanuts can stay out in hanging feeders if they are eaten quickly. Mealworms are useful for robins and blackbirds. The seed and peanut pause starts on 1 May. House martins may start to arrive and look at last year's mud cups under the eaves. Do not cut hedges. Water still matters if you can change it every day.",
-    birdSlugs: ["robin", "blue-tit", "great-tit", "wren", "house-sparrow", "blackbird", "song-thrush", "bullfinch", "house-martin", "pied-wagtail", "green-woodpecker"],
+      "Nesting is underway for some tits, robins and blackbirds, and others are still building. Wrens are singing from the hedge. April is still inside the RSPB's 1 November to 30 April window, so seeds and peanuts can stay out in hanging feeders if they are eaten quickly. Mealworms are useful for robins and blackbirds. The seed and peanut pause starts on 1 May. House martins may start to arrive and look at last year's mud cups under the eaves. Do not cut hedges. Water still matters if you can change it every day. Willow warblers can be heard from mid-April, according to the BTO, and are easily confused with chiffchaffs until you hear the song.",
+    birdSlugs: ["robin", "blue-tit", "great-tit", "wren", "house-sparrow", "blackbird", "song-thrush", "bullfinch", "house-martin", "pied-wagtail", "green-woodpecker", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "Can tomatoes go outside in April?",
@@ -104,7 +104,7 @@ export const monthNotes: Record<number, MonthNote> = {
       "May is the changeover. Hardy crops are already in the ground or going in. In the south, tender plants can go out once the nights are reliably mild. In the north that move is often June. Keep fleece for a cold night. Short, repeated sowings of salad and roots keep the bed going later.",
     birds:
       "Tits, robins, blackbirds, wrens and house sparrows may be feeding young or sitting on eggs. Starlings are noisy around roofs. Do not cut hedges or pull ivy off a wall that birds are using. From 1 May the RSPB asks you to pause seeds and peanuts. Small amounts of mealworms, fat balls or suet can still go out in a hanging feeder, cleaned and moved each week. House martins may be building mud cups under the eaves; leave those nests in place. Slugs, not birds, are the usual problem on the new plantings. Net the brassicas against pigeons.",
-    birdSlugs: ["blackbird", "house-sparrow", "starling", "robin", "wren", "blue-tit", "house-martin", "green-woodpecker"],
+    birdSlugs: ["blackbird", "house-sparrow", "starling", "robin", "wren", "blue-tit", "house-martin", "green-woodpecker", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "When can courgettes be planted out?",
@@ -126,7 +126,7 @@ export const monthNotes: Record<number, MonthNote> = {
       "June is for planting what is still in pots, and for sowing crops that will be ready in late summer and autumn. Frost has usually finished. Water is the limit, especially while beans and courgettes are flowering. In a cold northern garden, this is the month tender plants finally go out.",
     birds:
       "Blackbirds, robins, house sparrows and starlings are often feeding fledglings. The RSPB's May to October advice is to pause seeds and peanuts, including nyjer, and to offer only small amounts of mealworms, fat balls or suet in hanging feeders. Great spotted woodpeckers visit suet, sometimes with a noisy youngster later in the summer. Keep cats away from the feeder, and wash it weekly. Goldfinches can use seed heads in the garden. House martins are still feeding on flying insects around roofs.",
-    birdSlugs: ["house-sparrow", "starling", "blackbird", "goldfinch", "robin", "great-spotted-woodpecker", "house-martin", "green-woodpecker"],
+    birdSlugs: ["house-sparrow", "starling", "blackbird", "goldfinch", "robin", "great-spotted-woodpecker", "house-martin", "green-woodpecker", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "Is June too late for carrots?",
@@ -148,7 +148,7 @@ export const monthNotes: Record<number, MonthNote> = {
       "July is a harvesting month as well as a sowing month. Pick beans, courgettes, early potatoes and salads while they are tender. Sow short rows if you want roots and leaves into autumn. Water at the root in a dry spell. A plant that sets flowers and then dries out will drop them.",
     birds:
       "Goldfinches and greenfinches use seed heads in the garden. House sparrows are still in noisy groups, often with young. Wood pigeons and collared doves find brassicas. Blackbirds take fruit. From 1 May to 31 October the RSPB asks you to pause seeds and peanuts, including nyjer. Small amounts of mealworms or suet in a hanging feeder are optional. House martins may still be using mud cups under the eaves. Water in a bird bath matters in a dry spell if you can change it every day. Clean feeders weekly if you keep them up.",
-    birdSlugs: ["goldfinch", "greenfinch", "house-sparrow", "blackbird", "wood-pigeon", "collared-dove", "robin", "song-thrush", "house-martin", "green-woodpecker"],
+    birdSlugs: ["goldfinch", "greenfinch", "house-sparrow", "blackbird", "wood-pigeon", "collared-dove", "robin", "song-thrush", "house-martin", "green-woodpecker", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "What is worth sowing in July for an autumn picking?",
@@ -170,7 +170,7 @@ export const monthNotes: Record<number, MonthNote> = {
       "August is for picking, and for a few sowings that prefer cooling weather. Spinach and coriander sown now are less inclined to bolt than a sowing made in a June heatwave. Maincrop potatoes are lifted from this month onwards, on a dry day once the tops have died back. Keep watering tomatoes, beans and courgettes.",
     birds:
       "Goldfinches, greenfinches and chaffinches are on seed heads in the garden. Blue tits may return to a suet feeder as the easy insects thin. Wood pigeons are still in the brassicas if the net has slipped. Blackbirds take berries and fallen fruit. Jays may start to cache acorns. Leave a few seed heads standing if you can spare them. Sunflower hearts and other seeds wait until 1 November.",
-    birdSlugs: ["goldfinch", "greenfinch", "chaffinch", "blue-tit", "wood-pigeon", "blackbird", "bullfinch", "jay", "green-woodpecker"],
+    birdSlugs: ["goldfinch", "greenfinch", "chaffinch", "blue-tit", "wood-pigeon", "blackbird", "bullfinch", "jay", "green-woodpecker", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "What can still be sown in August?",
@@ -191,8 +191,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "September is the turn toward winter. Outdoor sowing is a short list: spinach, coriander and, in the south, radishes. Lettuce can be sown under cover for a late picking. In milder southern gardens, overwintering onion sets can be planted. Finish picking tender crops before a frost blackens them. Garlic is next month if the bed is free.",
     birds:
-      "Robins become obvious again and sing. Blue tits and great tits may use a suet feeder. Chaffinches and goldfinches are still on seed heads in the garden. Blackbirds start to take fallen apples. The RSPB's pause on seeds and peanuts runs to 31 October, so sunflower hearts wait until 1 November. House martins are leaving, or have left, by the end of the month. Jays begin to cache acorns. Small amounts of mealworms or suet can continue in a hanging feeder.",
-    birdSlugs: ["robin", "great-tit", "blue-tit", "chaffinch", "goldfinch", "blackbird", "jay", "house-martin", "mistle-thrush"],
+      "Robins become obvious again and sing. Blue tits and great tits may use a suet feeder. Chaffinches and goldfinches are still on seed heads in the garden. Blackbirds start to take fallen apples. The RSPB's pause on seeds and peanuts runs to 31 October, so sunflower hearts wait until 1 November. House martins are leaving, or have left, by the end of the month. Jays begin to cache acorns. Small amounts of mealworms or suet can continue in a hanging feeder. By late September most willow warblers have left for their wintering grounds, according to the RSPB, so a late leaf warbler is much more likely to be a chiffchaff.",
+    birdSlugs: ["robin", "great-tit", "blue-tit", "chaffinch", "goldfinch", "blackbird", "jay", "house-martin", "mistle-thrush", "chiffchaff", "willow-warbler"],
     faqs: [
       {
         q: "Can broad beans be sown in September?",
@@ -236,7 +236,7 @@ export const monthNotes: Record<number, MonthNote> = {
       "November sowing is a short list. In the south, broad beans and hardy peas can still go in, ideally under a cloche. Garlic, shallot sets, rhubarb crowns and bare-root fruit bushes can be planted while the soil is workable. In the north, outdoor sowing of those beans and peas has finished in this list. The harvest is what is standing: leeks, parsnips, sprouts, kale and the last chard and parsley. Stay off wet soil.",
     birds:
       "This is the core feeding season, inside the RSPB's 1 November to 30 April window. Robins, blackbirds, blue tits, great tits and goldfinches use hearts and suet in hanging feeders. Redwings and fieldfares take berries and windfall apples. Bramblings may join chaffinches on seed spilled under the feeder. Offer less at a time when the weather is wet, because damp seed goes mouldy. Where ring-necked parakeets already occur, visits often peak in November and December. Mistle thrushes may hold a holly or rowan. In farmland and village gardens, tree sparrows may use a hanging feeder in this winter window. Wash a feeder that smells sour, and prefer hanging feeders to a bird table.",
-    birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "redwing", "fieldfare", "brambling", "ring-necked-parakeet", "mistle-thrush", "magpie", "jay", "tree-sparrow"],
+    birdSlugs: ["robin", "blackbird", "blue-tit", "great-tit", "goldfinch", "redwing", "fieldfare", "brambling", "ring-necked-parakeet", "mistle-thrush", "magpie", "jay", "tree-sparrow", "rook", "carrion-crow"],
     faqs: [
       {
         q: "Can broad beans still be sown in November?",
@@ -257,8 +257,8 @@ export const monthNotes: Record<number, MonthNote> = {
     intro:
       "December is the quietest sowing month. Garlic, shallot sets, rhubarb crowns and bare-root fruit bushes are the planting if you missed autumn and the soil is not frozen. There is nothing useful to sow outdoors in this list. Harvest leeks, parsnips, sprouts and kale as you need them, and check stored potatoes and onions for rot. Leave the digging if the ground is wet. A windowsill pot of pea shoots is a kitchen job, not a garden row.",
     birds:
-      "Short days. Blue tits, coal tits and great spotted woodpeckers use suet and sunflower hearts in hanging feeders. Starlings finish suet quickly. Robins and blackbirds take mealworms and fruit. Fieldfares and redwings take apples on the lawn. A blackcap may take fruit and suet. Collared doves pick up spilled seed. Where ring-necked parakeets already occur, they are often obvious at feeders this month. Pied wagtails pick over roofs and puddles in towns. Break ice on a shallow dish if you can change the water every day, and fill feeders in the morning.",
-    birdSlugs: ["robin", "blackbird", "blue-tit", "coal-tit", "starling", "fieldfare", "redwing", "blackcap", "collared-dove", "ring-necked-parakeet", "pied-wagtail", "jackdaw", "goldcrest"],
+      "Short days. Blue tits, coal tits and great spotted woodpeckers use suet and sunflower hearts in hanging feeders. Starlings finish suet quickly. Robins and blackbirds take mealworms and fruit. Fieldfares and redwings take apples on the lawn. A blackcap may take fruit and suet. Collared doves pick up spilled seed. Where ring-necked parakeets already occur, they are often obvious at feeders this month. Pied wagtails pick over roofs and puddles in towns. Break ice on a shallow dish if you can change the water every day, and fill feeders in the morning. Increasing numbers of chiffchaffs now stay through the winter, according to the RSPB. Carrion crows and, in more open country, flocks of rooks may use a large garden or a nearby field.",
+    birdSlugs: ["robin", "blackbird", "blue-tit", "coal-tit", "starling", "fieldfare", "redwing", "blackcap", "collared-dove", "ring-necked-parakeet", "pied-wagtail", "jackdaw", "goldcrest", "rook", "carrion-crow", "chiffchaff"],
     faqs: [
       {
         q: "Is there anything to sow outdoors in December?",

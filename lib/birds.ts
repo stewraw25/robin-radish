@@ -35,6 +35,10 @@ export const birdSlugs = [
   "ring-necked-parakeet",
   "sparrowhawk",
   "house-martin",
+  "chiffchaff",
+  "willow-warbler",
+  "rook",
+  "carrion-crow",
 ] as const;
 
 export type BirdSlug = (typeof birdSlugs)[number];
@@ -650,7 +654,7 @@ export const birds: Bird[] = [
     sources: [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackcap" },
     ],
-    related: ["blackbird", "robin", "blue-tit"],
+    related: ["chiffchaff", "willow-warbler", "blackbird"],
     faqs: [
       {
         q: "A warbler is eating apples in December. What is it?",
@@ -703,7 +707,7 @@ export const birds: Bird[] = [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/magpie" },
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/magpie" },
     ],
-    related: ["jackdaw", "jay", "blackbird"],
+    related: ["jackdaw", "rook", "carrion-crow"],
     faqs: [
       {
         q: "Do magpies kill all the songbirds in a garden?",
@@ -757,7 +761,7 @@ export const birds: Bird[] = [
       { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/jackdaw" },
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/jackdaw" },
     ],
-    related: ["magpie", "jay", "starling"],
+    related: ["magpie", "rook", "carrion-crow"],
     faqs: [
       {
         q: "Why are jackdaws in my chimney?",
@@ -1011,6 +1015,117 @@ export const birds: Bird[] = [
       },
     ],
   },
+  {
+    slug: "chiffchaff",
+    name: "Chiffchaff",
+    summary: "A small, olive-brown warbler that flits through trees and shrubs, named for the two-note song it repeats in spring.",
+    recognise:
+      "A small olive-brown warbler, about the size of a blue tit, which flits through trees and shrubs and often wags its tail. It usually, though not always, has dark legs and a pale eye stripe. The willow warbler is the bird it is most often confused with: that species has pale legs and a more distinct yellow eye stripe. The surest check is the song. The chiffchaff repeats a short 'chiff-chaff' phrase; no other UK warbler makes that tune, according to the RSPB.",
+    food: "The RSPB describes the diet as insects, including flies, aphids and caterpillars, picked from trees or snapped up in flight. They do not use a seed feeder. A garden with trees or large shrubs, and insects in the foliage, is the useful offer, not a bag of mix.",
+    nesting:
+      "They nest low down, often in bushes and shrubs as well as on the ground, in woods and in thick undergrowth, from April to July, according to the RSPB. They do not use a hole-fronted nest box. Leave low cover uncut while they are nesting. Most chiffchaffs are summer visitors, but increasing numbers now stay in the UK through the winter. A bird singing 'chiff-chaff' in March is an early sign of spring.",
+    feeder: false,
+    attract: "Trees, large shrubs and insect-rich foliage will do more than a feeder. They do not take sunflower hearts. Leave low cover uncut from April, and listen for the two-note song from March.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/chiffchaff" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/chiffchaff" },
+    ],
+    related: ["willow-warbler", "blackcap", "goldcrest"],
+    faqs: [
+      {
+        q: "How do I tell a chiffchaff from a willow warbler?",
+        a: "The RSPB's usual marks are the song, the legs and the eye stripe. A chiffchaff repeats 'chiff-chaff', usually has darker legs, and has a paler, less distinct eye stripe. A willow warbler has paler legs, a more distinct yellow eye stripe, and a different, descending song. The two also have a side-by-side comparison on this site.",
+      },
+      {
+        q: "Will a chiffchaff use a bird feeder?",
+        a: "No. The RSPB diet is insects, taken from trees or in flight. A seed feeder will not bring one in.",
+      },
+    ],
+  },
+  {
+    slug: "willow-warbler",
+    name: "Willow warbler",
+    summary: "A small, grey-green summer warbler, very like a chiffchaff, told apart mainly by its descending song and paler legs.",
+    recognise:
+      "A small warbler with a grey-green back, pale underparts, a yellow tinge to the chest and throat, and a pale stripe above the eye, according to the RSPB. It is easily confused with the chiffchaff. The RSPB notes paler legs and a longer, more yellow eye stripe, and, most reliably, a different song: a waterfall of notes that starts high and descends, rather than a repeated 'chiff-chaff'. The willow warbler is on the UK Amber List, according to the RSPB.",
+    food: "They feed among trees and shrubs and do not use a seed feeder. This page does not add a prey list beyond what the RSPB currently publishes on the species page; the useful offer is insect-rich cover, not mixed seed.",
+    nesting:
+      "They are summer visitors and breed in the UK in spring and summer. The BTO notes that the song can be heard from mid-April. They do not use a hole-fronted nest box. Leave low cover and undergrowth uncut while warblers are nesting. By late September most have left for their wintering grounds, according to the RSPB, so a late-autumn leaf warbler is much more likely to be a chiffchaff.",
+    feeder: false,
+    attract: "You cannot stock a feeder for them. Trees, shrubs and uncut low cover in spring and summer are the useful offer. Listen from mid-April for the descending song.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/willow-warbler" },
+      { label: "RSPB: Sounds of Woodlands", href: "https://www.rspb.org.uk/birds-and-wildlife/sounds-of-spring/sounds-of-woodlands" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/willow-warbler" },
+      { label: "RSPB: migration special", href: "https://www.rspb.org.uk/birds-and-wildlife/the-year-in-nature/the-year-in-nature-migration-special" },
+    ],
+    related: ["chiffchaff", "blackcap", "goldcrest"],
+    faqs: [
+      {
+        q: "If I only hear the bird, how do I tell it from a chiffchaff?",
+        a: "The RSPB describes the willow warbler's song as a waterfall of notes that starts high and descends, with a final flourish. A chiffchaff repeats a short 'chiff-chaff' phrase. Song is the most reliable check when you cannot see the legs or the eye stripe.",
+      },
+      {
+        q: "When do willow warblers arrive and leave?",
+        a: "They are summer visitors. The BTO notes that the song can be heard from mid-April. The RSPB notes that by late September most have left for their wintering grounds in Africa, so a leaf warbler later than that is much more likely to be a chiffchaff.",
+      },
+    ],
+  },
+  {
+    slug: "rook",
+    name: "Rook",
+    summary: "A sociable countryside crow with a bare, pale face at the base of the bill, usually seen in flocks rather than alone.",
+    recognise:
+      "A large, black crow. The RSPB's marks for an adult are a pale greyish-white face and bill base, a thinner, pointier bill than a carrion crow, a peaked head, and a slightly dishevelled look, with feathered 'pantaloons' on the legs. In bright light the plumage can show a purple sheen, and the tail can look slightly wedge-shaped in flight. Young rooks have an all-black bill and can look more like crows. You are not likely to see one on its own: they feed, roost and nest in flocks, often with jackdaws in winter.",
+    food: "The RSPB describes rooks as opportunistic, with a broad diet including insects, seeds, small birds and eggs, and small mammals. They also bury food and return to it later. They are most common in the countryside, around farmland and rural villages, though they will come into towns if the habitat suits them. They are less a hanging-feeder bird than a bird of fields and lawns.",
+    nesting:
+      "They nest communally in the tops of mature trees. These rookeries can be used for years, and the messy nests are often visible in bare branches in winter. The RSPB notes that they are early nesters, and that from February they can be seen carrying sticks back to repair the nests. A small tit box is the wrong size. The rook is on the UK Amber List, according to the RSPB and the BTO.",
+    feeder: false,
+    attract: "A rook is a bird of fields, mature trees and, sometimes, a large lawn or a village green, more than of a hanging feeder. If they already use the area, they will find their own food. Leave a rookery in a tall tree alone.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/rook" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/rook" },
+    ],
+    related: ["carrion-crow", "jackdaw", "magpie"],
+    faqs: [
+      {
+        q: "How do I tell a rook from a carrion crow?",
+        a: "An adult rook has a bare, pale grey face at the base of the bill, a thinner pointier bill, and is usually in a flock. A carrion crow has an all-black, feathered face, a heavier blunt bill, and is typically alone or in a pair. Young rooks can still have a feathered face, which is why a single bird can be tricky. There is a side-by-side page with the jackdaw as well.",
+      },
+      {
+        q: "Why are there so many messy nests in that clump of trees?",
+        a: "That is a rookery. The RSPB notes that rooks nest communally in the tops of mature trees, and that a rookery can be used for years. The nests are often obvious in winter, when the branches are bare.",
+      },
+    ],
+  },
+  {
+    slug: "carrion-crow",
+    name: "Carrion crow",
+    summary: "A large, all-black crow, usually seen alone or in a pair, that will visit gardens for food once it has decided the place is safe.",
+    recognise:
+      "A big, heavy, all-black crow with a large, blunt black bill and glossy plumage. Males, females and juveniles look similar. The RSPB's usual contrast with a rook is the feathered face, with no pale bare patch at the base of the bill, and the habit of being alone or in a pair rather than in a large feeding flock. Jackdaws are smaller, with a pale eye and a grey nape. In Ireland, the Isle of Man, and northern and western Scotland, the hooded crow is the usual crow: a grey body with a black head and wings.",
+    food: "The RSPB describes a broad, opportunistic diet: scraps, seeds and fruit, carrion, and eggs and young birds. They will visit garden feeders, often nervously at first, then repeatedly once they have learned it is safe. They may take food from a table or the ground more readily than from a small hanging tube. Follow the same seasonal rule as for other seed-eaters if you offer seed: from 1 November to 30 April.",
+    nesting:
+      "They build a stick nest in a variety of places, including trees, buildings, cliffs and pylons, and they tend to be more secretive about the nest than rooks or magpies, according to the RSPB. They do not use a small tit box. A crow on the lawn in winter is feeding, not nesting.",
+    feeder: true,
+    attract: "If they already use the area, leftover food or a garden feeder can bring them in, though they are often cautious at first. They are not a reason to stop feeding smaller birds; a hanging feeder still suits tits and finches. In much of Scotland and in Ireland you are more likely to see a hooded crow.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/carrion-crow" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/carrion-crow" },
+    ],
+    related: ["rook", "jackdaw", "magpie"],
+    faqs: [
+      {
+        q: "Will a carrion crow use a bird feeder?",
+        a: "Yes, according to the RSPB. They may be cautious at first, then return once they have learned it is safe. They often take food from a table or the ground. A hanging tube still suits smaller birds.",
+      },
+      {
+        q: "Is the grey-and-black crow in Scotland or Ireland a carrion crow?",
+        a: "Usually not. The RSPB treats the hooded crow as a separate species: a grey body with a black head and wings, and the usual crow in Ireland, the Isle of Man, and northern and western Scotland. The two sometimes interbreed where their ranges meet.",
+      },
+    ],
+  },
+
 ];
 
 const seen = new Set<string>();

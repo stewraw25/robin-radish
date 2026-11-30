@@ -411,6 +411,50 @@ function shape(slug: BirdSlug) {
           <polygon points="100,62 118,82 110,78 104,64" />
         </>
       );
+    case "chiffchaff":
+      return (
+        <>
+          <polygon points="86,58 72,54 74,64" />
+          <ellipse cx="98" cy="60" rx="15" ry="11" />
+          <circle cx="111" cy="52" r="8" />
+          <polygon points="118,51 130,52 118,55" />
+          <rect x="92" y="70" width="2" height="11" rx="1" />
+          <rect x="104" y="70" width="2" height="11" rx="1" />
+        </>
+      );
+    case "willow-warbler":
+      return (
+        <>
+          <polygon points="84,56 68,50 70,62" />
+          <ellipse cx="98" cy="58" rx="17" ry="11" />
+          <circle cx="114" cy="50" r="8" />
+          <polygon points="121,49 136,50 121,54" />
+          <rect x="90" y="68" width="2" height="12" rx="1" />
+          <rect x="104" y="68" width="2" height="12" rx="1" />
+        </>
+      );
+    case "rook":
+      return (
+        <>
+          <polygon points="60,50 26,38 34,70 64,62" />
+          <ellipse cx="86" cy="56" rx="26" ry="17" />
+          <circle cx="112" cy="42" r="13" />
+          <polygon points="122,40 142,48 122,50" />
+          <rect x="74" y="72" width="3" height="16" rx="1" />
+          <rect x="96" y="72" width="3" height="16" rx="1" />
+        </>
+      );
+    case "carrion-crow":
+      return (
+        <>
+          <polygon points="58,52 24,44 32,72 62,64" />
+          <ellipse cx="88" cy="58" rx="28" ry="16" />
+          <circle cx="114" cy="46" r="12" />
+          <polygon points="124,46 146,54 124,56" />
+          <rect x="76" y="72" width="3" height="16" rx="1" />
+          <rect x="98" y="72" width="3" height="16" rx="1" />
+        </>
+      );
 
     default: {
       const exhaustive: never = slug;

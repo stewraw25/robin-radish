@@ -44,13 +44,13 @@ const BIRD_GROUPS: { title: string; intro: string; slugs: BirdSlug[] }[] = [
   },
   {
     title: "Insect-eaters",
-    intro: "Birds that live mainly on insects and spiders. House martins are summer visitors; goldcrests may stay or arrive for winter.",
-    slugs: ["wren", "goldcrest", "pied-wagtail", "house-martin", "blackcap"],
+    intro: "Birds that live mainly on insects and spiders. House martins and willow warblers are summer visitors; some chiffchaffs now stay through the winter, and goldcrests may stay or arrive for winter.",
+    slugs: ["wren", "goldcrest", "pied-wagtail", "house-martin", "blackcap", "chiffchaff", "willow-warbler"],
   },
   {
     title: "Crows",
-    intro: "Magpies, jays and jackdaws are regular in many UK gardens, on lawns, roofs and, at times, feeders.",
-    slugs: ["magpie", "jay", "jackdaw"],
+    intro: "Magpies, jays and jackdaws are regular in many UK gardens. Carrion crows also visit gardens for food; rooks are more a bird of fields and rookeries.",
+    slugs: ["magpie", "jay", "jackdaw", "rook", "carrion-crow"],
   },
   {
     title: "Birds of prey",

@@ -102,6 +102,10 @@ export const birdIdProfiles: Record<BirdSlug, BirdIdProfile> = {
   "ring-necked-parakeet": { slug: "ring-necked-parakeet", sizes: ["medium"], colours: ["yellow-green"], behaviours: ["hanging-feeder", "hedge"] },
   sparrowhawk: { slug: "sparrowhawk", sizes: ["medium", "large"], colours: ["grey", "brown-streaky"], behaviours: ["hunting-birds"] },
   "house-martin": { slug: "house-martin", sizes: ["small"], colours: ["pied"], behaviours: ["air", "roof-path"] },
+  "chiffchaff": { slug: "chiffchaff", sizes: ["tiny", "small"], colours: ["yellow-green"], behaviours: ["hedge"] },
+  "willow-warbler": { slug: "willow-warbler", sizes: ["tiny", "small"], colours: ["yellow-green"], behaviours: ["hedge"] },
+  "rook": { slug: "rook", sizes: ["large"], colours: ["black"], behaviours: ["ground"] },
+  "carrion-crow": { slug: "carrion-crow", sizes: ["large"], colours: ["black"], behaviours: ["ground", "roof-path"] },
 };
 
 const seen = new Set<string>(Object.keys(birdIdProfiles));

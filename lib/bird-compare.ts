@@ -110,15 +110,43 @@ export const comparePairs: ComparePair[] = [
     sources: [rspb("coal-tit"), rspb("great-tit"), rspb("blue-tit")],
   },
   {
+    slug: "chiffchaff-or-willow-warbler",
+    title: "Chiffchaff or willow warbler",
+    description: "How to tell a chiffchaff from a willow warbler: the song, the legs, and the eye stripe.",
+    intro:
+      "These two small leaf warblers are easily confused in trees and shrubs. The RSPB's usual marks are the song, the legs, and the eye stripe. Neither uses a seed feeder. Song is the most reliable check when you cannot see the legs clearly.",
+    subjects: [{ kind: "site", slug: "chiffchaff" }, { kind: "site", slug: "willow-warbler" }],
+    rows: [
+      { feature: "Song", cells: ["A short, repeated 'chiff-chaff' phrase. The RSPB notes that no other UK warbler makes that tune, and that March song is an early sign of spring.", "A waterfall of notes that starts high and descends, with a final flourish, as the RSPB describes it. The BTO notes that the song can be heard from mid-April."] },
+      { feature: "Legs and eye stripe", cells: ["Usually, though not always, dark legs, and a paler, less distinct eye stripe.", "Paler legs, and a longer, more distinct yellow eye stripe."] },
+      { feature: "When you are likely to see one", cells: ["Most are summer visitors, but increasing numbers stay in the UK through the winter. A late-autumn or winter leaf warbler is much more likely to be this species.", "A summer visitor. By late September most have left for their wintering grounds in Africa, according to the RSPB."] },
+    ],
+    notes: [
+      "In poor light, or when the bird is silent, the legs and eye stripe can still mislead you. Wait for a song if you can.",
+      "They take insects from trees and shrubs. A hanging seed feeder is not a useful identification aid for either bird.",
+    ],
+    faqs: [
+      { q: "The bird is silent and I cannot see the legs. Can I still tell them apart?", a: "Not always. The RSPB treats song as the surest check. A pale, less distinct eye stripe leans towards a chiffchaff, and a longer yellow stripe towards a willow warbler, but those marks can fail in shade. If it is late autumn or winter, a chiffchaff is much more likely." },
+      { q: "Will either bird use a seed feeder?", a: "No. They hunt among foliage. The useful offer is insect-rich trees and shrubs, not mixed seed." },
+    ],
+    sources: [
+      rspb("chiffchaff"),
+      rspb("willow-warbler"),
+      { label: "RSPB: Sounds of Woodlands", href: "https://www.rspb.org.uk/birds-and-wildlife/sounds-of-spring/sounds-of-woodlands" },
+      { label: "BTO: willow warbler", href: "https://www.bto.org/understanding-birds/birdfacts/willow-warbler" },
+      { label: "BTO: chiffchaff", href: "https://www.bto.org/understanding-birds/birdfacts/chiffchaff" },
+    ],
+  },
+  {
     slug: "jackdaw-rook-or-crow",
     title: "Jackdaw, rook or crow",
     description: "How to tell a jackdaw from a rook or a carrion crow: size, the pale eye and grey nape, and whether the face is bare.",
     intro:
-      "These three black crows are commonly mixed up in gardens, fields and on roofs. This site has a jackdaw page. Rook and carrion crow notes below follow the RSPB's field marks, with links to the RSPB species pages. There is no rook or crow page here yet.",
+      "These three black crows are commonly mixed up in gardens, fields and on roofs. Each now has a page on this site. The field marks below follow the RSPB: size, the face and bill, and whether the bird is usually in a flock or alone.",
     subjects: [
       { kind: "site", slug: "jackdaw" },
-      { kind: "external", name: "Rook", href: "https://www.rspb.org.uk/birds-and-wildlife/rook" },
-      { kind: "external", name: "Carrion crow", href: "https://www.rspb.org.uk/birds-and-wildlife/carrion-crow" },
+      { kind: "site", slug: "rook" },
+      { kind: "site", slug: "carrion-crow" },
     ],
     rows: [
       { feature: "Size and shape", cells: ["The smallest of the three, with a short bill.", "A large crow, slightly slimmer-billed than a carrion crow, often with a peaked crown.", "A large, heavy-billed crow."] },
@@ -215,4 +243,10 @@ for (const pair of comparePairs) {
 
 export function getComparePair(slug: string): ComparePair | undefined {
   return comparePairs.find((pair) => pair.slug === slug);
+}
+
+export function comparesForBird(slug: BirdSlug): ComparePair[] {
+  return comparePairs.filter((pair) =>
+    pair.subjects.some((subject) => subject.kind === "site" && subject.slug === slug),
+  );
 }

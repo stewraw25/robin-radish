@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/json-ld";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { ShopList } from "@/components/shop-list";
 import { amazonSearchesForFoodText } from "@/lib/affiliates";
+import { comparesForBird } from "@/lib/bird-compare";
 import { birdSearchDescription, birdSearchTitle, birds, getBird, relatedBirds } from "@/lib/birds";
 import { monthLabel, monthSlug } from "@/lib/crops";
 import { monthsFeaturingBird } from "@/lib/month-notes";
@@ -44,6 +45,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
   const path = `/birds/${bird.slug}`;
   const related = relatedBirds(bird);
   const months = monthsFeaturingBird(bird.slug);
+  const compares = comparesForBird(bird.slug);
   const feedQuestion = `What should I feed a ${bird.name.toLowerCase()} in the UK?`;
   const faqs = [{ q: feedQuestion, a: bird.food }, ...bird.faqs];
 
@@ -74,6 +76,20 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         <h2 className="font-heading text-2xl">How to recognise one</h2>
         <p className="leading-relaxed">{bird.recognise}</p>
       </section>
+      {compares.length > 0 ? (
+        <p className="mt-4 text-sm">
+          <span className="text-muted-foreground">If two similar birds are easy to mix up, see </span>
+          {compares.map((pair, index) => (
+            <span key={pair.slug}>
+              {index > 0 ? <span className="text-muted-foreground"> or </span> : null}
+              <Link href={`/birds/compare/${pair.slug}`} className="font-medium underline decoration-soil/60 underline-offset-2">
+                {pair.title.toLowerCase()}
+              </Link>
+            </span>
+          ))}
+          <span className="text-muted-foreground">.</span>
+        </p>
+      ) : null}
       <section className="mt-8 space-y-3">
         <h2 className="font-heading text-2xl">What to feed a {bird.name.toLowerCase()}</h2>
         <p className="leading-relaxed">{bird.food}</p>
@@ -82,6 +98,10 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
             Try the bird food quiz
           </Link>
           <span className="text-muted-foreground"> if you want a short list of foods for the birds you actually see. </span>
+          <Link href="/guides/feeding-garden-birds" className="font-medium underline decoration-soil/60 underline-offset-2">
+            Feeding garden birds
+          </Link>
+          <span className="text-muted-foreground">, </span>
           <Link href="/guides/bird-food-for-winter" className="font-medium underline decoration-soil/60 underline-offset-2">
             Winter food
           </Link>
@@ -182,6 +202,10 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
       <p className="mt-8 text-sm">
         <Link href="/birds/identify" className="underline decoration-soil/60 underline-offset-2">
           What bird is in my garden?
+        </Link>
+        <span className="text-muted-foreground"> · </span>
+        <Link href="/guides/feeding-garden-birds" className="underline decoration-soil/60 underline-offset-2">
+          Feeding garden birds
         </Link>
         <span className="text-muted-foreground"> · </span>
         <Link href="/guides/feeder-hygiene" className="underline decoration-soil/60 underline-offset-2">

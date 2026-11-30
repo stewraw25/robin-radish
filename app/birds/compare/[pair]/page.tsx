@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +7,7 @@ import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
+import { birdPhoto } from "@/lib/bird-photos";
 import { getBird } from "@/lib/birds";
 import { comparePairs, getComparePair, type CompareSubject } from "@/lib/bird-compare";
 import { articleJsonLd, faqJsonLd } from "@/lib/schema";
@@ -31,13 +34,18 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   });
 }
 
+function cardDataUri(slug: string): string {
+  const file = path.join(process.cwd(), "public", "images", "birds", "card", `${slug}.webp`);
+  return `data:image/webp;base64,${fs.readFileSync(file).toString("base64")}`;
+}
+
 function subjectName(subject: CompareSubject): string {
   if (subject.kind === "external") return subject.name;
   const bird = getBird(subject.slug);
   return bird?.name ?? subject.slug;
 }
 
-function SubjectCard({ subject }: { subject: CompareSubject }) {
+function SubjectCard({ subject, priority }: { subject: CompareSubject; priority?: boolean }) {
   if (subject.kind === "external") {
     return (
       <div className="rounded-xl border border-border bg-card p-3">
@@ -51,10 +59,32 @@ function SubjectCard({ subject }: { subject: CompareSubject }) {
   }
   const bird = getBird(subject.slug);
   if (!bird) return null;
+  const meta = birdPhoto(bird.slug);
+  const cardWidth = Math.min(480, meta.width);
+  const cardHeight = Math.round((meta.height * cardWidth) / meta.width);
+  const photo = (
+    <div className="aspect-[4/3] w-full overflow-hidden rounded-lg bg-secondary">
+      {priority ? (
+        // Inlined so the LCP image does not wait on a second request.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={cardDataUri(bird.slug)}
+          alt={meta.alt}
+          width={cardWidth}
+          height={cardHeight}
+          fetchPriority="high"
+          decoding="sync"
+          className="h-full w-full object-cover"
+        />
+      ) : (
+        <BirdPhoto slug={bird.slug} variant="card" imageOnly className="aspect-[4/3] w-full" />
+      )}
+    </div>
+  );
   return (
     <div className="rounded-xl border border-border bg-card p-3">
-      <Link href={`/birds/${bird.slug}`} className="block">
-        <BirdPhoto slug={bird.slug} imageOnly className="aspect-[4/3] w-full" />
+      <Link href={`/birds/${bird.slug}`} className="block" prefetch={false}>
+        {photo}
         <span className="mt-2 block font-heading text-xl">{bird.name}</span>
         <span className="mt-1 block text-sm text-muted-foreground">{bird.summary}</span>
       </Link>
@@ -76,7 +106,6 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         items={[
           { name: "Home", path: "/" },
           { name: "Garden birds", path: "/birds" },
-          { name: "Similar species", path: "/birds/identify" },
           { name: pair.title, path },
         ]}
       />
@@ -87,8 +116,12 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
       </header>
 
       <div className={`mt-8 grid gap-3 ${pair.subjects.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
-        {pair.subjects.map((subject) => (
-          <SubjectCard key={subject.kind === "site" ? subject.slug : subject.href} subject={subject} />
+        {pair.subjects.map((subject, index) => (
+          <SubjectCard
+            key={subject.kind === "site" ? subject.slug : subject.href}
+            subject={subject}
+            priority={index === 0}
+          />
         ))}
       </div>
 

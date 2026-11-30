@@ -56,15 +56,30 @@ export function BirdPhoto({
   const photo = birdPhoto(slug);
   if (creditOnly) return <BirdPhotoCredit slug={slug} className={className} />;
 
+  const useCardFile = variant !== "hero";
+  const width = useCardFile ? Math.min(480, photo.width) : photo.width;
+  const height = Math.round((photo.height * width) / photo.width);
+  const src = useCardFile ? photo.src.replace("images/birds/", "images/birds/card/") : photo.src;
+  const sizes =
+    variant === "hero"
+      ? "(max-width: 640px) 100vw, 320px"
+      : variant === "thumb"
+        ? "80px"
+        : "(max-width: 640px) 50vw, 280px";
+
   const image = (
     <div className={cn("overflow-hidden rounded-lg bg-secondary", imageOnly ? className : frameClass(variant))}>
       <Image
-        src={publicAsset(photo.src)}
+        src={publicAsset(src)}
         alt={photo.alt}
-        width={photo.width}
-        height={photo.height}
+        width={width}
+        height={height}
+        sizes={sizes}
         unoptimized
         priority={priority}
+        fetchPriority={priority ? "high" : "auto"}
+        decoding={priority ? "sync" : "async"}
+        loading={priority ? undefined : "lazy"}
         className="h-full w-full object-cover"
       />
     </div>
