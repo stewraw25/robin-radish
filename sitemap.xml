@@ -65,6 +65,13 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/birds/identify/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/identify/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/identify/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/planner/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/planner/" />
 <xhtml:link rel="alternate" hreflang="en-IE" href="https://robinandradish.co.uk/ie/sowing/" />
@@ -747,6 +754,62 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/house-sparrow-or-tree-sparrow/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/house-sparrow-or-tree-sparrow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/house-sparrow-or-tree-sparrow/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/song-thrush-or-mistle-thrush/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/song-thrush-or-mistle-thrush/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/song-thrush-or-mistle-thrush/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/jackdaw-rook-or-crow/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/jackdaw-rook-or-crow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/jackdaw-rook-or-crow/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/green-or-great-spotted-woodpecker/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/green-or-great-spotted-woodpecker/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/green-or-great-spotted-woodpecker/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/goldcrest-or-wren/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/goldcrest-or-wren/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/goldcrest-or-wren/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/birds/compare/chaffinch-or-brambling/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/birds/compare/chaffinch-or-brambling/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/birds/compare/chaffinch-or-brambling/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/this-week/2026-12-07/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/this-week/2026-12-07/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/this-week/2026-12-07/" />
@@ -791,6 +854,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/aphids-without-sprays/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/aphids-without-sprays/" />
 <lastmod>2026-11-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/big-garden-birdwatch/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/big-garden-birdwatch/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/big-garden-birdwatch/" />
+<lastmod>2026-11-30</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -883,6 +954,14 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/feeding-garden-birds/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/feeding-garden-birds/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/feeding-garden-birds/" />
+<lastmod>2026-11-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/first-frost-dates/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/first-frost-dates/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/first-frost-dates/" />
@@ -950,6 +1029,14 @@
 <loc>https://robinandradish.co.uk/guides/january-gardening-jobs/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/january-gardening-jobs/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/january-gardening-jobs/" />
+<lastmod>2026-11-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/national-nest-box-week/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/national-nest-box-week/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/national-nest-box-week/" />
 <lastmod>2026-11-30</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>

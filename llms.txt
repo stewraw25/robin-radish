@@ -11,6 +11,7 @@
 - [Sowing wall chart](https://robinandradish.co.uk/sowing-chart/): evergreen A3 UK vegetable sowing and growing chart, plus a free digital A3 PDF of the same artwork
 - [Sowing planner](https://robinandradish.co.uk/planner/): pick crops and region to get sowing windows
 - [Bird food quiz](https://robinandradish.co.uk/quiz/): which food suits which garden birds
+- [What bird is in my garden](https://robinandradish.co.uk/birds/identify/): a size, colour and behaviour chooser that links to species pages
 - [Ireland sowing dates](https://robinandradish.co.uk/ie/sowing/): sowing ranges for Ireland
 
 ## What to sow each month
@@ -30,17 +31,19 @@
 ## Guides
 - [A UK seed-starting calendar](https://robinandradish.co.uk/guides/seed-starting-calendar/): When to start vegetable and herb seeds in a UK garden, month by month, for the south and the north. The same ranges as the sowing planner, not a forecast.
 - [Aphids without a spray](https://robinandradish.co.uk/guides/aphids-without-sprays/): What to do about aphids on UK beans, chillies and soft growth, using your fingers, water and the insects that eat them.
+- [Big Garden Birdwatch 2027](https://robinandradish.co.uk/guides/big-garden-birdwatch/): The RSPB Big Garden Birdwatch 2027 is on 29 to 31 January. How to count for one hour, and how to prepare a UK garden, from official RSPB guidance.
 - [Bird feeder buying guide](https://robinandradish.co.uk/guides/bird-feeder-buying-guide/): How to choose a hanging feeder, a nyjer feeder or a suet cage for a UK garden, following the RSPB's preference for hanging feeders over bird tables. No prices or rankings.
 - [Bird food for winter](https://robinandradish.co.uk/guides/bird-food-for-winter/): From 1 November to 30 April the RSPB says you can offer seeds and peanuts as well as mealworms and suet, in hanging feeders that stay clean and dry. Bread is not on that list.
 - [Blight on potatoes and tomatoes](https://robinandradish.co.uk/guides/blight-potatoes-tomatoes/): How to spot potato and tomato blight in a UK summer, what to do with the foliage, and how rotation helps next year.
 - [Carrot fly on the vegetable row](https://robinandradish.co.uk/guides/carrot-fly/): How carrot fly shows up in a UK garden, and the covers, timing and thinning that limit the damage.
 - [Christmas gifts for UK gardeners](https://robinandradish.co.uk/guides/christmas-gifts-for-gardeners/): Plain gift ideas for a UK gardener or someone who feeds garden birds, with example Amazon listings. Not a ranking, and no prices or reviews.
-- [Cleaning bird feeders](https://robinandradish.co.uk/guides/feeder-hygiene/): Clean and move bird feeders every week, change the water every day, and avoid flat feeders such as bird tables, following the RSPB's current hygiene advice.
+- [Cleaning bird feeders](https://robinandradish.co.uk/guides/feeder-hygiene/): Clean bird feeders every week, following RSPB advice, and what to do if finches look ill, including Garden Wildlife Health guidance on trichomonosis.
 - [Compost for a small plot](https://robinandradish.co.uk/guides/compost-small-plot/): How to make compost in a small UK garden, what to leave out of the heap, and how to use it on a vegetable bed.
 - [Composting in a UK winter](https://robinandradish.co.uk/guides/composting-in-winter/): How to keep a compost heap going in a UK winter, when to spread finished compost, and why wet soil should be left undug. The heap slows down, which is normal.
 - [Crop rotation for a small plot](https://robinandradish.co.uk/guides/crop-rotation/): A practical crop rotation for a UK bed that is too small for a textbook four-year plan, using the plant families on this site.
 - [December jobs in a UK garden](https://robinandradish.co.uk/guides/december-gardening-jobs/): What to do in a UK garden in December: harvest winter crops, plant garlic if the soil allows, plan 2027, and feed the birds. Outdoor sowing can wait.
 - [Feeding birds in spring and summer](https://robinandradish.co.uk/guides/feeding-birds-spring-summer/): The RSPB's current advice is to pause seeds and peanuts from 1 May to 31 October. Small amounts of mealworms, fat balls or suet can still go out, in hanging feeders that you clean weekly.
+- [Feeding garden birds in the UK](https://robinandradish.co.uk/guides/feeding-garden-birds/): When to put out seed, what hanging feeders to use, and how to keep them clean, following current RSPB advice. No scores or product claims.
 - [First frost dates in a UK garden](https://robinandradish.co.uk/guides/first-frost-dates/): How to judge first and last frost in a UK garden, and how to protect plants, without treating a published date as a promise.
 - [Garden birds in a UK winter](https://robinandradish.co.uk/guides/garden-birds-in-winter/): How to help robins and other garden birds through a UK winter: hanging feeders, seasonal food, water, and cover. Follows the RSPB's current seasonal advice.
 - [Garlic and broad beans over winter](https://robinandradish.co.uk/guides/garlic-and-broad-beans-over-winter/): How to plant garlic and hardy broad beans for a UK winter, by region, and when to leave the bed alone.
@@ -50,6 +53,7 @@
 - [How to attract robins to a UK garden](https://robinandradish.co.uk/guides/attracting-robins/): Attract robins to a UK garden with mealworms in a hanging feeder, some cover, and an open-fronted nest box hidden low in a shrub.
 - [How to chit seed potatoes](https://robinandradish.co.uk/guides/chitting-potatoes/): When to buy seed potatoes in the UK, how to chit them in a frost-free place, and when to plant early and maincrop types.
 - [January jobs in a UK garden](https://robinandradish.co.uk/guides/january-gardening-jobs/): What to do in a UK garden in January: harvest winter crops, plant garlic if the soil allows, start leeks and onions on a bright windowsill, and plan 2027.
+- [National Nest Box Week](https://robinandradish.co.uk/guides/national-nest-box-week/): National Nest Box Week runs from 14 to 21 February each year. Hole sizes, siting and cleaning, from BTO and RSPB advice, before birds start to nest.
 - [Nest boxes for garden birds](https://robinandradish.co.uk/guides/nest-boxes/): Which UK garden birds use a hole box, which need an open front, and where to put a box so it has a chance of being used.
 - [Netting fruit without trapping birds](https://robinandradish.co.uk/guides/netting-soft-fruit/): How to net fruit and brassicas in a UK garden so pigeons and bullfinches stay off the crop and birds are not caught in the mesh.
 - [No-dig beds for vegetables](https://robinandradish.co.uk/guides/no-dig-beds/): How a no-dig vegetable bed works in a UK garden: compost on the surface, cardboard on a new plot, and what still has to be done by hand.
@@ -111,6 +115,7 @@
 - [How to grow rhubarb](https://robinandradish.co.uk/grow/rhubarb/)
 
 ## Garden birds
+- [What bird is in my garden](https://robinandradish.co.uk/birds/identify/): pick a size, colour and behaviour to reach the species pages
 - [Robin: what it eats and how to feed it](https://robinandradish.co.uk/birds/robin/)
 - [Blue tit: what it eats and how to feed it](https://robinandradish.co.uk/birds/blue-tit/)
 - [Great tit: what it eats and how to feed it](https://robinandradish.co.uk/birds/great-tit/)
@@ -147,6 +152,16 @@
 - [Ring-necked parakeet: what it eats and how to feed it](https://robinandradish.co.uk/birds/ring-necked-parakeet/)
 - [Sparrowhawk: what it eats and how to feed it](https://robinandradish.co.uk/birds/sparrowhawk/)
 - [House martin: what it eats and how to feed it](https://robinandradish.co.uk/birds/house-martin/)
+
+## Similar species
+- [Dunnock or house sparrow](https://robinandradish.co.uk/birds/compare/dunnock-or-house-sparrow/): How to tell a dunnock from a house sparrow in a UK garden: bill shape, grey head, and how they feed on the ground.
+- [House sparrow or tree sparrow](https://robinandradish.co.uk/birds/compare/house-sparrow-or-tree-sparrow/): How to tell a house sparrow from a tree sparrow: grey cap or chestnut cap, and the black cheek spot.
+- [Song thrush or mistle thrush](https://robinandradish.co.uk/birds/compare/song-thrush-or-mistle-thrush/): How to tell a song thrush from a mistle thrush: size, the shape of the spots, and whether the bird sits high in a tree.
+- [Coal tit or great tit](https://robinandradish.co.uk/birds/compare/coal-tit-or-great-tit/): How to tell a coal tit from a great tit, and from a blue tit: the white nape patch, the yellow belly, and size.
+- [Jackdaw, rook or crow](https://robinandradish.co.uk/birds/compare/jackdaw-rook-or-crow/): How to tell a jackdaw from a rook or a carrion crow: size, the pale eye and grey nape, and whether the face is bare.
+- [Green or great spotted woodpecker](https://robinandradish.co.uk/birds/compare/green-or-great-spotted-woodpecker/): How to tell a green woodpecker from a great spotted woodpecker: a green bird on the lawn, or a black-and-white bird on a trunk or feeder.
+- [Goldcrest or wren](https://robinandradish.co.uk/birds/compare/goldcrest-or-wren/): How to tell a goldcrest from a wren: Britain's smallest bird, with a yellow crown stripe, versus a dumpy brown bird with a cocked tail.
+- [Chaffinch or brambling](https://robinandradish.co.uk/birds/compare/chaffinch-or-brambling/): How to tell a chaffinch from a wintering brambling: the white wing bars of a chaffinch, or the orange breast and white rump of a brambling.
 
 ## Optional
 - [About](https://robinandradish.co.uk/about/)
