@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/quiz", priority: 0.8, changeFrequency: "monthly" },
     { path: "/guides", priority: 0.7, changeFrequency: "monthly" },
     { path: "/about", priority: 0.4, changeFrequency: "yearly" },
+    { path: "/editorial-policy", priority: 0.3, changeFrequency: "yearly" },
     { path: "/disclosure", priority: 0.3, changeFrequency: "yearly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
     { path: "/contact", priority: 0.3, changeFrequency: "yearly" },

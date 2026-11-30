@@ -30,7 +30,7 @@ export const metadata = pageMeta({
 const homeFaqs = [
   {
     q: "Is Robin & Radish a shop?",
-    a: "It is a UK garden guide. Printed sowing calendars and wall charts are sold on Etsy from the shop page. Some other links go to seed and bird-food shops. If an affiliate ID is set, the site may earn a commission when you buy from those shops. You do not pay extra. The Etsy listings are our own products, not affiliate links.",
+    a: "It is a UK garden guide. Printed sowing calendars and wall charts are sold on Etsy from the shop page. Amazon search links may still appear, but this site does not claim commission from Amazon purchases. Some other links go to seed and bird-food shops, and may be affiliate links if that shop's programme is in use. You do not pay extra. The Etsy listings are our own products, not affiliate links.",
   },
   {
     q: "Will the sowing months suit my garden?",

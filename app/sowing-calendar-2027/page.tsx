@@ -44,7 +44,7 @@ function fileSize(file: string): string {
 export const metadata = pageMeta({
   title: "2027 UK vegetable sowing calendar",
   description:
-    "A3 wire-bound 2027 UK vegetable sowing calendar for allotments, with moon phases and botanical prints. £24.99, free UK postage, made to order.",
+    "A 2027 UK vegetable growing and sowing calendar: A3 wire-bound, with moon phases and botanical prints. £24.99, free UK postage, made to order.",
   path: "/sowing-calendar-2027",
   imageFile: product.ogImage,
   imageAlt: product.cardImage.alt,
@@ -66,6 +66,10 @@ const faqs = [
   {
     q: "Are the free PDFs on this page the same as the printed calendar?",
     a: "They use the same artwork and the same sowing information. The free files are a digital A3 download for a screen or a home printer. The Etsy edition is a physical A3 wire-bound calendar on 250gsm silk, made to order, with free UK postage.",
+  },
+  {
+    q: "Is this a 2027 growing calendar?",
+    a: "Yes. It is a UK vegetable sowing calendar for 2027, which is also a growing calendar for those crops. It is not a farming calendar.",
   },
 ];
 
@@ -154,7 +158,7 @@ export default function SowingCalendarPage() {
             unoptimized
             className="h-auto w-full"
           />
-          <figcaption className="px-4 py-3 text-sm text-muted-foreground">Cover from the free digital calendar PDF.</figcaption>
+          <figcaption className="px-4 py-3 text-sm text-muted-foreground">Artwork: Robin & Radish. Cover from the free digital calendar PDF. A drawing, not a photograph.</figcaption>
         </figure>
       </section>
 

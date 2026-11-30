@@ -3,7 +3,6 @@ import {
   AMAZON_DOMAIN,
   affiliateUrl,
   amazonSearchUrl,
-  amazonTrackingConfigured,
   merchants,
   trackingConfigured,
 } from "@/lib/affiliates";
@@ -12,10 +11,10 @@ export function AffiliateDisclosure() {
   return (
     <div className="mt-6 space-y-4 leading-relaxed">
       <p>
-        As an Amazon Associate we earn from qualifying purchases. In plain terms: if you follow an Amazon link on this site and later buy something, Robin & Radish may earn a commission. You should not pay more because you clicked through.
+        The Amazon Associates account used on this site was closed on 30 November 2026. Amazon search links may still appear, but this site does not claim commission from Amazon purchases.
       </p>
       <p>
-        Some other links go to seed or bird-food shops. If the affiliate ID for that shop is set, and you buy after following the link, the site may earn a commission in the same way. If the ID is not set yet, the link goes straight to the shop and is not tracked.
+        Some other links go to seed or bird-food shops. If the affiliate ID for that shop is set, and you buy after following the link, the site may earn a commission. You should not pay more because you clicked through. If the ID is not set yet, the link goes straight to the shop and is not tracked.
       </p>
       <p>
         Shop links use <code className="rounded bg-secondary px-1">rel=&quot;sponsored nofollow noopener&quot;</code> and open in a new tab. A short notice appears on pages that contain those links.
@@ -31,12 +30,11 @@ export function AffiliateDisclosure() {
         <ShopLink href={amazonSearchUrl("vegetable seeds")}>Amazon.co.uk</ShopLink>
         <span className="text-muted-foreground">
           {" "}
-          · Amazon Associates
-          {amazonTrackingConfigured() ? " · tracking is set" : " · tracking is not set yet"}
+          · the UK Associates account was closed on 30 November 2026
         </span>
       </p>
       <p className="text-sm text-muted-foreground">
-        The same UK Associates account is used on Sleep Better Hub. Amazon asks every website that uses the tag to be listed on that account.
+        Amazon search links may still include an Associates tag in the URL. That does not mean a commission is claimed.
       </p>
       <h2 className="pt-4 font-heading text-2xl">Shops and networks</h2>
       <ul className="space-y-4">

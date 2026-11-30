@@ -144,9 +144,13 @@ const care: Record<string, CropCare> = {
     ],
   },
   "brussels-sprouts": {
-    position: "Sun and firm ground. They occupy the space from early summer until winter.",
+    position: "Sun and firm, well-drained ground. They occupy the space from early summer until winter.",
     spacing: "About 60 cm each way.",
     care: "Transplant deeply and firm the plants well. Loose soil gives loose, open sprouts. Pick from the bottom of the stem upwards, and net against pigeons.",
+    watering: [
+      "Water young plants regularly, and do not let the soil dry out while they establish. Once they are growing strongly, they mainly need water in dry weather or on very free-draining soil.",
+      "There is no single interval. Feel the soil. If it is still damp, leave it. If it has started to dry out, water the root zone thoroughly. A mulch of well-rotted compost or manure around the plants helps hold moisture.",
+    ],
     problems: [
       "Blown, loose sprouts on soft growth or loose soil.",
       "Pigeons and caterpillars.",
@@ -497,20 +501,44 @@ export function whenToSowLead(crop: Crop): string {
 }
 
 export function cropSearchTitle(crop: Crop): string {
-  const sows =
-    crop.sowIndoors.south.length +
-    crop.sowIndoors.north.length +
-    crop.sowOutdoors.south.length +
-    crop.sowOutdoors.north.length;
-  return `When to ${sows > 0 ? "sow" : "plant"} ${crop.name.toLowerCase()}`;
+  switch (crop.slug) {
+    case "onion-sets":
+      return "When to plant onion sets in the UK";
+    case "garlic":
+      return "When to plant garlic in the UK";
+    case "brussels-sprouts":
+      return "When to sow Brussels sprouts";
+    case "lettuce":
+      return "When to sow lettuce in the UK";
+    case "radishes":
+      return "When to plant radishes in the UK";
+    case "peas":
+      return "When to plant peas in the UK";
+    default: {
+      const sows =
+        crop.sowIndoors.south.length +
+        crop.sowIndoors.north.length +
+        crop.sowOutdoors.south.length +
+        crop.sowOutdoors.north.length;
+      return `When to ${sows > 0 ? "sow" : "plant"} ${crop.name.toLowerCase()}`;
+    }
+  }
 }
 
 export function cropSearchDescription(crop: Crop): string {
   switch (crop.slug) {
     case "onion-sets":
-      return "Plant spring onion sets in March or April in the UK. In milder southern gardens, overwintering sets go in during September and October.";
+      return "When to plant onion sets in the UK: spring sets in March or April, and autumn overwintering sets in September or October in milder southern gardens.";
     case "garlic":
-      return "Autumn is the usual time to plant garlic in the UK. Cloves can still go in through winter where the soil is workable.";
+      return "When to plant garlic in the UK. Autumn is the usual time, from October. Cloves can still go in through winter where the soil is workable.";
+    case "brussels-sprouts":
+      return "Sow Brussels sprouts in the UK on firm ground in sun. Water young plants regularly; once established, water mainly in dry weather.";
+    case "lettuce":
+      return "Sow lettuce in the UK, and how often to water it. There is no single interval: feel the soil and keep moisture steady to avoid bolting and tip burn.";
+    case "radishes":
+      return "When to plant or sow radishes in the UK. Sow a short row every couple of weeks. They are a quick crop and need soil that does not dry out.";
+    case "peas":
+      return "When to sow or plant peas in the UK, including hardy autumn types in a mild garden. They need something to climb, and damp soil once they flower.";
     case "early-potatoes":
       return "Plant early potatoes in March or April in the UK, later in the north, after chitting the tubers in a light, frost-free place.";
     default:
@@ -643,6 +671,16 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
     faqs.unshift({
       q: "How often should I water lettuce in the UK?",
       a: "There is no single interval. Feel the soil a finger's depth down. If it is damp, leave it. If it is dry, water the root zone thoroughly. A pot or grow-bag in a hot, dry spell often needs checking every day. A mulched bed after rain may need no extra water for several days. Keep the moisture steady: swings from bone dry to sodden are a common cause of tip burn.",
+    });
+  }
+  if (crop.slug === "brussels-sprouts") {
+    faqs.unshift({
+      q: "How often should I water Brussels sprouts in the UK?",
+      a: "Water young plants regularly so the soil does not dry out. Once they are established, they mainly need water in dry weather or on very free-draining soil. There is no single interval: feel the soil, and water the root zone thoroughly if it has started to dry out. A mulch helps hold moisture.",
+    });
+    faqs.splice(1, 0, {
+      q: "What soil do Brussels sprouts need?",
+      a: "Sun and firm, well-drained ground. Loose soil gives loose, open sprouts. Transplant deeply and firm the plants well, about 60 cm each way. They occupy the space from early summer until winter.",
     });
   }
   if (crop.slug === "onion-sets") {

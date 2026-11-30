@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Affiliate disclosure",
-  description: "How Robin & Radish uses Amazon Associates and other affiliate links, and what those links do and do not mean.",
+  description: "How Robin & Radish treats Amazon search links and other affiliate links, including that the Amazon Associates account closed on 30 November 2026.",
   path: "/disclosure",
 });
 

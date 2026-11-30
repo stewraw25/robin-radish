@@ -100,7 +100,7 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
           className="h-auto w-full"
         />
         <figcaption className="px-4 py-3 text-sm text-muted-foreground">
-          Plate from the{" "}
+          Artwork: Robin & Radish. Plate from the{" "}
           <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>

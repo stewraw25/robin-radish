@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 const base = pageMeta({
   title: "Amazon and shop links",
-  description: "A short note that Robin & Radish uses Amazon Associates and other shop links. The full wording is on the affiliate disclosure page.",
+  description: "A short note on Amazon search links and other shop links on Robin & Radish. The full wording is on the affiliate disclosure page.",
   path: "/disclosure",
 });
 

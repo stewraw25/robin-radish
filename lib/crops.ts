@@ -232,7 +232,7 @@ export const crops: Crop[] = [
     sowOutdoors: win([3, 4], [4]),
     plant: same(5, 6),
     harvest: same(10, 11, 12, 1, 2),
-    note: "They need a long season and firm ground. Pick sprouts from the bottom of the stem upwards.",
+    note: "They need a long season and firm ground. Water young plants regularly; once established, water mainly in dry weather. Pick sprouts from the bottom of the stem upwards.",
   },
   {
     slug: "leeks",

@@ -45,7 +45,7 @@ export function isLiveEtsyUrl(url: string): boolean {
   }
 }
 
-const MOCKUP_NOTE = "A mockup, not a photograph.";
+const MOCKUP_NOTE = "Artwork and mockup: Robin & Radish. A mockup, not a photograph.";
 
 export const printProducts: PrintProduct[] = [
   {
@@ -138,7 +138,7 @@ export const printProducts: PrintProduct[] = [
         alt: "Mockup of the wall chart in a frame on a wall. The frame is not included. A mockup, not a photograph.",
         width: 1600,
         height: 1200,
-        caption: "A mockup, not a photograph. The frame is for illustration only and is not included.",
+        caption: "Artwork and mockup: Robin & Radish. A mockup, not a photograph. The frame is for illustration only and is not included.",
       },
       {
         file: "shop/chart-rows.webp",

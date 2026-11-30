@@ -110,7 +110,7 @@ export default function SowingChartPage() {
             unoptimized
             className="h-auto w-full"
           />
-          <figcaption className="px-4 py-3 text-sm text-muted-foreground">The free digital wall chart, trimmed to A3.</figcaption>
+          <figcaption className="px-4 py-3 text-sm text-muted-foreground">Artwork: Robin & Radish. The free digital wall chart, trimmed to A3. A drawing, not a photograph.</figcaption>
         </figure>
       </section>
       <OtherPrintLink product={calendar} />

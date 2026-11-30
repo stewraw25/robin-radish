@@ -375,6 +375,10 @@ export const birds: Bird[] = [
         a: "Usually none. They hunt insects in cover. A garden with leaf litter and a hedge is more useful than a seed mix. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk.",
       },
       {
+        q: "What should I feed wrens in winter?",
+        a: "They still live on insects and spiders in hedges, leaf litter and log piles, even in winter. They rarely eat seed. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk. Do not expect them to become feeder birds.",
+      },
+      {
         q: "Something tiny is singing very loudly in the hedge. Is it a wren?",
         a: "Very likely. The song is long and powerful for a bird that is barely the size of a ping-pong ball, and the tail is cocked when it pops out.",
       },
@@ -399,6 +403,18 @@ export const birds: Bird[] = [
       {
         q: "Is a dunnock a female sparrow?",
         a: "No. A female house sparrow has a thicker beak and a pale stripe behind the eye, and she is usually with other sparrows. A dunnock has a fine bill and a grey throat, and it shuffles on the ground.",
+      },
+      {
+        q: "Is it a dunnock or a wren?",
+        a: "A wren is much smaller, warm brown with a cocked tail and a very loud song, and it creeps through hedges like a mouse. A dunnock is about sparrow-sized, with a grey head and breast, a streaked brown back and a fine bill. It shuffles on the ground, often under a feeder.",
+      },
+      {
+        q: "Do dunnocks eat mealworms?",
+        a: "Yes. A few soaked mealworms on the ground, cleared by dusk, suit them better than a hanging tube they will not cling to. They also take insects and small seeds, including broken sunflower hearts under a feeder. The RSPB's current advice is not to use a ground tray.",
+      },
+      {
+        q: "What do hedge sparrows eat?",
+        a: "Hedge sparrow is another name people use for the dunnock. It is not a sparrow. It eats insects and small seeds on the ground, and may take soaked mealworms or broken sunflower hearts under a feeder.",
       },
       {
         q: "Where should I put food for dunnocks?",
@@ -1167,6 +1183,12 @@ export function birdSearchTitle(bird: Bird): string {
       return "What do bullfinches eat in the UK";
     case "wren":
       return "What do wrens eat in the UK";
+    case "dunnock":
+      return "What do dunnocks eat in the UK";
+    case "song-thrush":
+      return "What do song thrushes eat";
+    case "siskin":
+      return "What do siskins eat in the UK";
     case "house-sparrow":
       return "What do house sparrows eat";
     default:
@@ -1181,7 +1203,9 @@ export function birdSearchDescription(bird: Bird): string {
     case "bullfinch":
       return "Bullfinches in a UK garden take sunflower hearts, seeds, buds and fruit stones. How to recognise one, what to feed, and what to do if they eat fruit buds.";
     case "wren":
-      return "Wrens in a UK garden live on insects and spiders in hedges and leaf litter. They rarely use a seed feeder. How to recognise one and how to help it.";
+      return "Wrens in a UK garden live on insects and spiders in hedges and leaf litter, including in winter. They rarely use a seed feeder. How to recognise one.";
+    case "dunnock":
+      return "Dunnocks, also called hedge sparrows, take insects, small seeds and a few soaked mealworms on the ground. How to tell one from a wren or a house sparrow.";
     case "house-sparrow":
       return "House sparrows in a UK garden take sunflower hearts and mixed seed, in hanging feeders. How to recognise one and where it nests.";
     default:

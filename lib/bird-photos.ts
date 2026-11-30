@@ -291,7 +291,7 @@ export const birdPhotos: Record<BirdSlug, BirdPhoto> = {
     author: "David Croad",
     license: "CC BY 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
-    filePageUrl: "https://commons.wikimedia.org/wiki/File:Pied_Wagtail_(''_Motacilla_alba_yarrellii_'').jpg",
+    filePageUrl: "https://commons.wikimedia.org/wiki/File:Pied_Wagtail_(%27%27Motacilla_alba_yarrellii%27%27).jpg",
   },
   "goldcrest": {
     src: "images/birds/goldcrest.webp",
