@@ -196,7 +196,7 @@ const care: Record<string, CropCare> = {
   shallots: {
     position: "Sun and well-drained soil. Wet winter ground rots the sets.",
     spacing: "About 15 to 20 cm apart, in rows about 30 cm apart, with the tip just showing. They need more room than onion sets, because each one splits into a cluster.",
-    care: "Plant sets sold for planting, not shallots from a food shop. Firm the soil around each set, and net the bed until they have rooted, or birds tug them out. Keep the bed weeded. Lift when the leaves yellow, and dry the clusters as you would onions.",
+    care: "Plant sets sold for planting, not shallots from a food shop, with the tip just showing. Autumn and winter planting is only for well-drained soil; wet ground rots the sets. In the north, February or March is the usual start. Firm the soil around each set, and net the bed until they have rooted, or birds tug them out. Keep the bed weeded. Lift when the leaves yellow, and dry the clusters as you would onions.",
     problems: [
       "Birds pull newly planted sets.",
       "White rot, and rotting in wet or poorly drained soil.",
@@ -417,6 +417,16 @@ const care: Record<string, CropCare> = {
       "Nothing worse than bees on the flowers, which is a reason to leave some of them.",
     ],
   },
+  rhubarb: {
+    position: "Sun or light shade, in soil that holds moisture but is not waterlogged. Leave room; a crown sits for years.",
+    spacing: "About 75 to 90 cm apart, with the tip of the crown just above the soil.",
+    care: "Plant bare-root crowns from November to March if the ground is workable, not frozen or sodden. Firm the soil, water in, and mulch, keeping the mulch off the crown itself. Do not harvest in the first year. In later years, pull stems rather than cutting them, stop in midsummer, and always leave some stems on the plant.",
+    problems: [
+      "Rotting if the crown sits in wet, compacted soil, or if it is planted too deep.",
+      "A weak plant the following year if you harvest in the first season, or if you strip every stem.",
+      "Slugs grazing young leaves in a damp spring.",
+    ],
+  },
 };
 
 for (const crop of crops) {
@@ -435,6 +445,7 @@ const GROUPS: string[][] = [
   ["lettuce", "spinach", "chard", "rocket", "kale"],
   ["kale", "summer-cabbage", "brussels-sprouts", "calabrese", "purple-sprouting-broccoli", "turnips", "swede"],
   ["leeks", "onions", "onion-sets", "garlic", "shallots", "spring-onions"],
+  ["rhubarb"],
   ["early-potatoes", "maincrop-potatoes"],
   ["tomatoes", "courgettes", "cucumbers", "sweetcorn", "chillies"],
   ["parsley", "coriander", "basil", "chives", "mint", "rosemary", "thyme"],
@@ -557,7 +568,9 @@ export function guidesForCrop(crop: Crop): string[] {
   }
   if (["broad-beans", "chillies", "runner-beans", "french-beans"].includes(crop.slug)) slugs.unshift("aphids-without-sprays");
   if (["garlic", "shallots", "broad-beans"].includes(crop.slug)) slugs.unshift("garlic-and-broad-beans-over-winter");
-  if (["garlic", "shallots", "broad-beans", "onion-sets", "peas"].includes(crop.slug)) {
+  if (crop.slug === "rhubarb") slugs.unshift("what-to-sow-in-winter");
+  if (["leeks"].includes(crop.slug)) slugs.unshift("seed-starting-calendar");
+  if (["garlic", "shallots", "broad-beans", "onion-sets", "peas", "rhubarb"].includes(crop.slug)) {
     slugs.unshift("winter-sowing");
   }
   if (crop.sowIndoors.south.length > 0 || crop.sowIndoors.north.length > 0) {
@@ -642,6 +655,30 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
     faqs.unshift({
       q: "When is the best time to plant garlic in the UK?",
       a: "Autumn is the usual start: October and November in both regions. In the south, planting can continue through December, January and February if the soil is workable. In the north, January is not in this list; February and March still work if autumn passed you by. Use cloves sold for planting, point up, and do not plant into frozen or waterlogged ground.",
+    });
+  }
+  if (crop.slug === "shallots") {
+    faqs.unshift({
+      q: "Can I plant shallot sets in autumn in the UK?",
+      a: "Yes, on well-drained soil, especially in milder southern gardens, from November. Wet winter ground rots the sets. In the north, wait until February or March in this list. Plant sets sold for planting, with the tip just showing, about 15 to 20 cm apart, in rows about 30 cm apart, and net the bed until they have rooted.",
+    });
+  }
+  if (crop.slug === "leeks") {
+    faqs.unshift({
+      q: "When do I sow and transplant leeks in the UK?",
+      a: "Sow indoors from January in the south, or February in the north, or outdoors in March and April in both regions. Transplant from May, or June in the north, when the seedlings are about pencil thick, into holes watered in rather than firmed hard. Harvest from September through to March.",
+    });
+  }
+  if (crop.slug === "broad-beans") {
+    faqs.unshift({
+      q: "When should I sow broad beans in autumn in the UK?",
+      a: "In the south, October and November, using a hardy type, if the soil is workable. In the north, October is the autumn outdoor month in this list; November is not. If the ground is sodden, wait for the spring window rather than sowing into mud. The garlic and broad beans over winter guide sets out the same months.",
+    });
+  }
+  if (crop.slug === "rhubarb") {
+    faqs.unshift({
+      q: "When can I harvest rhubarb I have just planted?",
+      a: "Not in the first year. Leave the stems so the plant can establish. Plant bare-root crowns from November to March, with the tip just above the soil, 75 to 90 cm apart, only where the ground is workable. In later years, pull stems from spring into early summer and always leave some on the plant.",
     });
   }
   return faqs;

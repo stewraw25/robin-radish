@@ -104,6 +104,32 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         <h2 className="font-heading text-2xl">Nesting</h2>
         <p className="leading-relaxed">{bird.nesting}</p>
       </section>
+      <section className="mt-8 space-y-3">
+        <h2 className="font-heading text-2xl">How to attract one</h2>
+        <p className="leading-relaxed">{bird.attract}</p>
+        <p className="text-sm">
+          <Link href="/guides/feeding-birds-spring-summer" className="font-medium underline decoration-soil/60 underline-offset-2">
+            Spring and summer feeding
+          </Link>
+          <span className="text-muted-foreground">, </span>
+          <Link href="/guides/bird-food-for-winter" className="font-medium underline decoration-soil/60 underline-offset-2">
+            winter food
+          </Link>
+          <span className="text-muted-foreground">, </span>
+          <Link href="/guides/nest-boxes" className="font-medium underline decoration-soil/60 underline-offset-2">
+            nest boxes
+          </Link>
+          <span className="text-muted-foreground"> and </span>
+          <Link href="/guides/feeder-hygiene" className="font-medium underline decoration-soil/60 underline-offset-2">
+            cleaning feeders
+          </Link>
+          <span className="text-muted-foreground"> sit with the species notes. More garden birds are on the </span>
+          <Link href="/birds" className="font-medium underline decoration-soil/60 underline-offset-2">
+            birds hub
+          </Link>
+          <span className="text-muted-foreground">.</span>
+        </p>
+      </section>
 
       {bird.feeder ? (
         <section className="mt-10 print:hidden">
@@ -190,6 +216,19 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
           </>
         ) : null}
       </p>
+
+      <section className="mt-10 space-y-3">
+        <h2 className="font-heading text-2xl">Sources</h2>
+        <ul className="list-disc space-y-1 pl-5 text-sm">
+          {bird.sources.map((source) => (
+            <li key={source.href}>
+              <a href={source.href} className="font-medium underline decoration-soil/60 underline-offset-2" rel="noreferrer">
+                {source.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <FaqList faqs={faqs} />
       <JsonLd

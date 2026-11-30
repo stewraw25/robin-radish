@@ -23,6 +23,18 @@ export const birdSlugs = [
   "brambling",
   "blackcap",
   "collared-dove",
+  "magpie",
+  "jay",
+  "jackdaw",
+  "pied-wagtail",
+  "goldcrest",
+  "treecreeper",
+  "mistle-thrush",
+  "green-woodpecker",
+  "tree-sparrow",
+  "ring-necked-parakeet",
+  "sparrowhawk",
+  "house-martin",
 ] as const;
 
 export type BirdSlug = (typeof birdSlugs)[number];
@@ -36,6 +48,9 @@ export type Bird = {
   nesting: string;
   /** Feeder food is part of the page, so a shop link is relevant. */
   feeder: boolean;
+  /** Short, practical notes on food, cover and nest sites, drawn from the same sources as the diet and nesting text. */
+  attract: string;
+  sources: { label: string; href: string }[];
   related: BirdSlug[];
   faqs: { q: string; a: string }[];
 };
@@ -51,6 +66,10 @@ export const birds: Bird[] = [
     nesting:
       "Robins nest low, in a hollow, thick ivy, a shed, or an open-fronted nest box hidden in a shrub. The nest is a cup of leaves and moss. They can raise more than one brood from spring into summer. Put a box up in autumn or winter, face it out of the wettest wind, and then leave it alone.",
     feeder: true,
+    attract: "Offer soaked mealworms in a hanging feeder rather than on a flat table. Sunflower hearts and suet can be added from 1 November to 30 April; from 1 May to 31 October keep to small amounts of mealworms or suet. An open-fronted nest box, low and hidden in a shrub, can go up in autumn or winter.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/robin" },
+    ],
     related: ["blackbird", "dunnock", "wren"],
     faqs: [
       {
@@ -81,6 +100,10 @@ export const birds: Bird[] = [
     nesting:
       "A hole nester. A nest box with a hole about 25 mm across suits blue tits and keeps larger birds out. Site it around two metres up, facing somewhere between north and east if you can, and out of full sun. Clean the box out in autumn, not while birds are using it. They line the nest with moss, grass and feathers.",
     feeder: true,
+    attract: "Put sunflower hearts in a hanging feeder, and suet in cold weather. Peanuts belong in a rigid mesh feeder. A nest box with a hole about 25 mm, sited around two metres up and facing between north and east if you can, suits them.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blue-tit" },
+    ],
     related: ["great-tit", "coal-tit", "long-tailed-tit"],
     faqs: [
       {
@@ -103,6 +126,10 @@ export const birds: Bird[] = [
     nesting:
       "A hole or a nest box. A hole around 28 mm lets great tits in. Blue tits can still use a box that size, so if you want to favour blue tits, use the smaller hole on a second box. The nest is moss and hair. They usually raise one brood, sometimes two.",
     feeder: true,
+    attract: "Offer sunflower hearts and suet on a hanging feeder, and peanuts in a mesh feeder. A nest box with a hole around 28 mm lets great tits in.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/great-tit" },
+    ],
     related: ["blue-tit", "coal-tit", "starling"],
     faqs: [
       {
@@ -125,6 +152,10 @@ export const birds: Bird[] = [
     nesting:
       "A hole nester, often low, including holes in banks and stumps as well as nest boxes. A 25 mm hole is suitable. The nest is moss and hair. Leave established ivy and dead wood if you want those natural sites.",
     feeder: true,
+    attract: "Hang sunflower hearts and suet, especially if you have conifers nearby. A 25 mm nest-box hole is suitable, and they also use low holes in banks and stumps.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/coal-tit" },
+    ],
     related: ["blue-tit", "great-tit", "long-tailed-tit"],
     faqs: [
       {
@@ -147,6 +178,10 @@ export const birds: Bird[] = [
     nesting:
       "A remarkable domed nest of moss, lichen and spider silk, usually in a fork of a shrub such as gorse, bramble or a garden bush. They do not use a standard hole-fronted tit box. Leave dense shrubs uncut through spring. Parties in winter often include young birds from more than one nest, and birds roost huddled together.",
     feeder: true,
+    attract: "In winter, offer suet or fat balls in a cage; they often arrive as a group. They do not use a standard hole-fronted tit box. Leave dense shrubs uncut through spring so they can build their moss and lichen nest.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/long-tailed-tit" },
+    ],
     related: ["blue-tit", "coal-tit", "goldfinch"],
     faqs: [
       {
@@ -169,7 +204,11 @@ export const birds: Bird[] = [
     nesting:
       "A cup of grass and mud in a hedge, a climber, a shed or a dense shrub, often not very high. They can raise several broods from early spring into summer. Leave hedges uncut while birds are nesting. The male may sing from the same perch each morning.",
     feeder: true,
-    related: ["robin", "dunnock", "wood-pigeon"],
+    attract: "Mealworms and windfall apples, offered on a tray or the ground rather than in a hanging tube, are the usual garden foods. An undisturbed lawn for worms, a hedge or a dense shrub for the cup nest, and fruit left on the tree or the grass will do more than mixed seed.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackbird" },
+    ],
+    related: ["robin", "dunnock", "mistle-thrush"],
     faqs: [
       {
         q: "A brown bird is following the black one. Is that a different species?",
@@ -191,7 +230,11 @@ export const birds: Bird[] = [
     nesting:
       "A hole in a building, a nest box, or a dense climber such as ivy. They nest in loose colonies, so a row of boxes or a terrace of sparrow boxes is sometimes used where a single box is ignored. The nest is an untidy mass of grass and feathers. Leave ivy on a wall if sparrows are using it.",
     feeder: true,
-    related: ["dunnock", "starling", "chaffinch"],
+    attract: "Offer sunflower hearts, or a mixed seed that contains sunflower and millet, on a hanging feeder and on the ground. A hole-fronted nest box, or a row of boxes, and a dense climber such as ivy, give them somewhere to nest in loose colonies.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/house-sparrow" },
+    ],
+    related: ["dunnock", "starling", "tree-sparrow"],
     faqs: [
       {
         q: "How do I tell a house sparrow from a dunnock?",
@@ -213,6 +256,10 @@ export const birds: Bird[] = [
     nesting:
       "A neat cup of grass, moss and lichen, often towards the end of a branch or in a garden tree or shrub. They nest later than tits, commonly from late spring, and may have two broods. Leave hedges until the nesting season is over.",
     feeder: true,
+    attract: "Nyjer in a feeder with very small holes, and sunflower hearts in an ordinary hanging feeder, are the foods they take most readily. Leave teasels, thistles and other seed heads standing if you can.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/goldfinch" },
+    ],
     related: ["greenfinch", "chaffinch", "blue-tit"],
     faqs: [
       {
@@ -235,6 +282,10 @@ export const birds: Bird[] = [
     nesting:
       "A cup of twigs, grass and moss in a dense shrub or a conifer. They often nest in loose groups. Leave evergreen cover untrimmed through spring and summer. The cleaning guide explains when to take feeders down if birds look fluffed and listless.",
     feeder: true,
+    attract: "Sunflower hearts on a hanging feeder or a table are the straightforward offer. Leave a dense shrub or a conifer uncut through spring for the nest.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/greenfinch" },
+    ],
     related: ["goldfinch", "chaffinch", "house-sparrow"],
     faqs: [
       {
@@ -257,6 +308,10 @@ export const birds: Bird[] = [
     nesting:
       "A neat cup of moss and lichen in a fork of a tree or a shrub. They are territorial in the breeding season, so you may see one pair rather than a flock. Winter flocks, sometimes with other finches, use fields and larger gardens.",
     feeder: true,
+    attract: "Sunflower hearts and mixed seed on a tray or the ground suit them, including seed other birds drop under a hanging feeder. A fork in a tree or a shrub is the usual nest site; they do not need a hole-fronted box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/chaffinch" },
+    ],
     related: ["goldfinch", "greenfinch", "dunnock"],
     faqs: [
       {
@@ -279,6 +334,10 @@ export const birds: Bird[] = [
     nesting:
       "A hole in a building, a tree or a nest box with a hole about 45 mm. They are colonial and noisy around the nest. The nest is an untidy lining of grass and feathers. Leave the box alone once birds are going in and out.",
     feeder: true,
+    attract: "Suet is the feeder food they clear first, often as a noisy group. A nest box with a hole about 45 mm, or a hole in a building, is the nest site they use.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/starling" },
+    ],
     related: ["house-sparrow", "blackbird", "great-spotted-woodpecker"],
     faqs: [
       {
@@ -301,7 +360,11 @@ export const birds: Bird[] = [
     nesting:
       "A domed nest of moss and leaves tucked into a hollow, a nest box used on its side, ivy, or a shed. The male may build several nests. The female lines the one she uses. Leave piles of brush and thick climbers through the spring.",
     feeder: false,
-    related: ["robin", "dunnock", "blue-tit"],
+    attract: "A messy corner of leaf litter, a log pile and a dense hedge feed them, because their diet is insects and spiders. They rarely eat seed. A domed nest may go in ivy, a hollow, or a nest box used on its side.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/wren" },
+    ],
+    related: ["robin", "dunnock", "goldcrest"],
     faqs: [
       {
         q: "What food brings wrens to a feeder?",
@@ -323,6 +386,10 @@ export const birds: Bird[] = [
     nesting:
       "A neat cup low in a hedge or a dense shrub. Dunnocks have a complicated breeding life, with more than one male or female sometimes involved at one nest. For the gardener the practical point is the same as for robins: do not cut the hedge in spring, and keep a bit of cover near the ground.",
     feeder: true,
+    attract: "They feed on the ground, taking insects and small seeds, including broken sunflower hearts under a feeder. A low, dense hedge or shrub is the nest site. A hanging tube is a poor fit for them.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/dunnock" },
+    ],
     related: ["robin", "house-sparrow", "wren"],
     faqs: [
       {
@@ -345,6 +412,10 @@ export const birds: Bird[] = [
     nesting:
       "A thin platform of sticks in a tree or a tall shrub, used from spring well into autumn. You may find the nest surprisingly flimsy. The eggs are white. In a garden the practical response to damaged brassicas is to net the crop.",
     feeder: false,
+    attract: "They find a lot of their own food on lawns and in vegetable plots. If they empty a feeder, a caged feeder lets smaller birds in, and netting protects brassicas. They are not a bird most people are trying to attract.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/wood-pigeon" },
+    ],
     related: ["collared-dove", "blackbird", "chaffinch"],
     faqs: [
       {
@@ -367,7 +438,11 @@ export const birds: Bird[] = [
     nesting:
       "They excavate a hole in a tree, often a dead trunk or a soft deciduous tree, and do not use a standard nest box. If you have a dead tree that is safe to leave, it is more useful than a box. They usually raise one brood. Starlings sometimes take over a woodpecker hole.",
     feeder: true,
-    related: ["starling", "great-tit", "blue-tit"],
+    attract: "Suet, and peanuts in a mesh feeder they can cling to, are the usual garden foods. They excavate a nest hole in a tree and do not use a standard nest box. Leave a dead or soft trunk if it is safe.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker" },
+    ],
+    related: ["green-woodpecker", "great-tit", "blue-tit"],
     faqs: [
       {
         q: "Something is drumming on the tree in spring. Is it feeding?",
@@ -389,7 +464,11 @@ export const birds: Bird[] = [
     nesting:
       "A cup nest in a hedge, shrub or climber, lined with a smooth mud cup. They often raise more than one brood. Leave dense cover, and do not tidy the ivy off a wall in the nesting season. A standard hole-fronted nest box is not what they use.",
     feeder: true,
-    related: ["blackbird", "robin", "dunnock"],
+    attract: "An undisturbed lawn and beds for worms, snails and insects, plus fallen fruit, are the useful offers. They are not seed-feeder birds. Leave a dense hedge or climber for the mud-lined cup nest.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/song-thrush" },
+    ],
+    related: ["blackbird", "robin", "mistle-thrush"],
     faqs: [
       {
         q: "What should I feed a song thrush?",
@@ -411,7 +490,11 @@ export const birds: Bird[] = [
     nesting:
       "A hole in a tree. They plaster mud around the entrance until it fits them, which keeps larger birds out. They do not use an open-fronted box. A hole-fronted box is sometimes taken if the hole is the right size, and they may mud it. Leaving old trees with holes is the more reliable help.",
     feeder: true,
-    related: ["great-tit", "great-spotted-woodpecker", "blue-tit"],
+    attract: "Sunflower hearts and peanuts in a mesh feeder, or a suet cake on a trunk, suit them. They nest in a tree hole and plaster mud around the entrance; they do not use a standard tit box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/nuthatch" },
+    ],
+    related: ["great-tit", "great-spotted-woodpecker", "treecreeper"],
     faqs: [
       {
         q: "What should I feed a nuthatch?",
@@ -433,6 +516,10 @@ export const birds: Bird[] = [
     nesting:
       "A twig cup in a dense hedge or thick shrub. They like cover more than an open lawn. A hole-fronted nest box is not their nest. Keep a thick hedge, and do not cut it in the nesting season.",
     feeder: true,
+    attract: "Sunflower hearts in a hanging feeder, and dense hedge cover, are the usual offers. A hole-fronted nest box is not their nest. In spring they may eat flower buds on fruit trees; netting is the usual protection if that is a problem.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/bullfinch" },
+    ],
     related: ["chaffinch", "goldfinch", "greenfinch"],
     faqs: [
       {
@@ -455,6 +542,10 @@ export const birds: Bird[] = [
     nesting:
       "High in a conifer, not in a garden nest box. Most gardens will not host a nest. Feeding them in winter does not mean they should be nesting in the hedge. Leave the nest boxes for the tits and sparrows.",
     feeder: true,
+    attract: "Nyjer and sunflower hearts in a hanging feeder are the usual way people see them, especially in winter. They nest high in a conifer, not in a garden nest box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/siskin" },
+    ],
     related: ["goldfinch", "greenfinch", "chaffinch"],
     faqs: [
       {
@@ -477,6 +568,10 @@ export const birds: Bird[] = [
     nesting:
       "Most redwings in a UK garden are winter visitors. They arrive in autumn and leave in spring. A few nest in the north of Scotland. A garden in England, Wales or most of Scotland is a feeding place, not a nest site, and they do not use a nest box. Leave berry shrubs uncut until the fruit has been taken.",
     feeder: false,
+    attract: "Halved windfall apples on the lawn, and berries left on hawthorn or holly, are the garden foods they use. Most birds in a UK garden are winter visitors and will not use a nest box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/redwing" },
+    ],
     related: ["fieldfare", "song-thrush", "blackbird"],
     faqs: [
       {
@@ -499,6 +594,10 @@ export const birds: Bird[] = [
     nesting:
       "Fieldfares are winter visitors in almost every UK garden. They very rarely nest in Britain, and a bird eating apples in December is not choosing a nest site. They do not use a nest box. The useful thing is fruit and an undisturbed lawn while the flock is there.",
     feeder: false,
+    attract: "Halved apples on the lawn, and berries, are the useful offer, often alongside redwings. They are winter visitors in almost every UK garden and very rarely nest here.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/fieldfare" },
+    ],
     related: ["redwing", "blackbird", "song-thrush"],
     faqs: [
       {
@@ -521,6 +620,10 @@ export const birds: Bird[] = [
     nesting:
       "Bramblings breed in northern forests, not in a UK garden. A winter flock does not mean you should put up a box for them. Leave the nest boxes for tits and sparrows. Most birds leave in spring.",
     feeder: true,
+    attract: "Sunflower hearts and mixed seed on the ground under a feeder, often beside chaffinches, are what they take in a garden. They breed in northern forests, not in a UK nest box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/brambling" },
+    ],
     related: ["chaffinch", "goldfinch", "siskin"],
     faqs: [
       {
@@ -543,6 +646,10 @@ export const birds: Bird[] = [
     nesting:
       "A cup low in a shrub, built by the birds that breed here in spring and summer. They do not use a hole-fronted nest box. Leave dense shrubs uncut while birds are nesting. A wintering blackcap is feeding, not building.",
     feeder: true,
+    attract: "In winter, halved apples and suet or fat from a table or a cage are the garden foods they take. Leave dense shrubs uncut for the birds that nest here in summer. They do not use a hole-fronted box.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/blackcap" },
+    ],
     related: ["blackbird", "robin", "blue-tit"],
     faqs: [
       {
@@ -565,6 +672,10 @@ export const birds: Bird[] = [
     nesting:
       "A thin platform of twigs in a tree, a climber or on a ledge, used from spring into autumn and sometimes more than once. The nest can look unfinished. They do not use a tit box. A dove on the lawn in December is feeding, not nesting.",
     feeder: true,
+    attract: "Spilled sunflower hearts and mixed seed on the ground, or on a bird table, suit them better than a hanging tube with short perches. They nest on a thin platform of twigs in a tree, a climber or on a ledge.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/collared-dove" },
+    ],
     related: ["wood-pigeon", "chaffinch", "house-sparrow"],
     faqs: [
       {
@@ -574,6 +685,329 @@ export const birds: Bird[] = [
       {
         q: "Collared doves have eaten all the seed. What should I change?",
         a: "Offer a smaller amount, more often, and use a caged feeder if you want the seed kept for tits and finches. Sweep up what is left at the end of the day. Nyjer is less useful to doves because the holes are too small for their bills.",
+      },
+    ],
+  },
+  {
+    slug: "magpie",
+    name: "Magpie",
+    summary: "A bold black-and-white crow with a long tail, common in UK gardens and often seen on lawns and roofs.",
+    recognise:
+      "Black head, breast and back, with a white belly and white patches on the wings. The tail is long and often shows a green or purple sheen in good light. It walks or hops on the ground, and the flight is a mix of flaps and glides. It is larger than a jackdaw and more pied than a carrion crow.",
+    food: "Magpies are opportunistic. The RSPB describes a diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds. In gardens they may take leftover food and visit a feeder for scraps or fat. They are not a reason to stop feeding other birds. A hanging feeder, kept clean, still suits tits and finches.",
+    nesting:
+      "They build a large, domed nest of sticks, often high in a tree or a tall hedge, from March to June. They do not use a tit box. Leave a tall tree or a thick hedge if you have one. A magpie on the lawn in winter is feeding, not nesting.",
+    feeder: true,
+    attract: "A mixed garden with lawn, shrubs and a tree already suits them; they find a lot of their own food. They may take scraps or fat at a feeder. Cover such as a hedge gives smaller birds a way out if a magpie is hunting nearby.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/magpie" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/magpie" },
+    ],
+    related: ["jackdaw", "jay", "blackbird"],
+    faqs: [
+      {
+        q: "Do magpies kill all the songbirds in a garden?",
+        a: "The RSPB notes that magpies take eggs and nestlings as part of a mixed diet. They are one of several nest predators, alongside cats and other birds. A garden with dense shrubs and hedges gives small birds more cover. Taking other food down does not stop a magpie using the garden.",
+      },
+      {
+        q: "Will a magpie use a bird feeder?",
+        a: "They may take scraps or fat, usually from a table or the ground, and they often visit only briefly. Tits and finches still use hanging feeders. Keep feeders clean, as you would for any visitor.",
+      },
+    ],
+  },
+  {
+    slug: "jay",
+    name: "Jay",
+    summary: "A colourful crow of woodland and large gardens, with a pink-brown body and a bright blue patch on the wing.",
+    recognise:
+      "Pinkish-brown body, a black moustache, a white throat, and a bright blue and black barred patch on the wing. In flight a white rump is obvious. It is about the size of a jackdaw, and shyer than a magpie. The call is a loud, harsh screech.",
+    food: "Acorns are the famous wild food; jays collect and bury them in autumn. In gardens the RSPB notes that they take peanuts, and they may also take scraps and other seeds from a feeder. They also eat invertebrates and, at times, eggs or nestlings. Offer peanuts in a rigid mesh feeder from 1 November to 30 April, then pause seeds and peanuts until 1 November.",
+    nesting:
+      "A hidden cup of twigs in a tree or a tall shrub, used in spring and early summer. They do not use a hole-fronted nest box. A jay burying acorns in autumn is storing food, not nesting.",
+    feeder: true,
+    attract: "If you have an oak nearby, jays may already be using the garden to cache acorns. Peanuts in a mesh feeder, offered from 1 November to 30 April, are the food they are most likely to take in a garden.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/jay" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/jay" },
+    ],
+    related: ["magpie", "jackdaw", "nuthatch"],
+    faqs: [
+      {
+        q: "Why does a jay bury acorns in the lawn?",
+        a: "It is storing food for winter. Some acorns are never recovered and may grow. The RSPB treats this caching as a normal part of the diet, not a sign that the bird is nesting.",
+      },
+      {
+        q: "Will jays come to a bird feeder?",
+        a: "They can, especially for peanuts in a mesh feeder, though they are often shy and may visit early or late in the day. They are less regular than a tit or a sparrow.",
+      },
+    ],
+  },
+  {
+    slug: "jackdaw",
+    name: "Jackdaw",
+    summary: "A small, sociable crow with a grey nape and a pale eye, often in pairs or small groups around roofs and chimneys.",
+    recognise:
+      "Smaller than a carrion crow, with a short bill, a pale grey eye, and a grey nape and back of the head. The rest of the plumage is black. They walk on lawns and roofs, and they often call with a short, sharp sound. Pairs stay close.",
+    food: "Invertebrates, grain, fruit and scraps. The RSPB notes that they visit garden feeders, often only briefly. They may take fat, scraps or seed from a table or the ground. A hanging feeder of sunflower hearts still suits smaller birds. Follow the same seasonal rule as for other seed-eaters: seeds and peanuts from 1 November to 30 April.",
+    nesting:
+      "They nest in cavities: chimneys, holes in trees, and large nest boxes. A small tit box is the wrong size. If you want to offer a box, it needs to be a large cavity box, and only if you are content to have a noisy family on the building. They nest in spring and early summer.",
+    feeder: true,
+    attract: "They already use roofs, chimneys and lawns in many towns. A large cavity, or a chimney they can enter, is a nest site; a hanging feeder is only an occasional stop. Leave tall trees and old holes if you have them.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/jackdaw" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/jackdaw" },
+    ],
+    related: ["magpie", "jay", "starling"],
+    faqs: [
+      {
+        q: "Why are jackdaws in my chimney?",
+        a: "A chimney is a cavity, which is their natural nest site. A cap or a bird guard on an unused pot is the usual way to stop them if you do not want a nest there, fitted outside the nesting season.",
+      },
+      {
+        q: "Do jackdaws use ordinary bird feeders?",
+        a: "They may drop in for fat or scraps, often in a pair, and they usually do not stay long. They are more often on the lawn or the roof than clinging to a seed tube.",
+      },
+    ],
+  },
+  {
+    slug: "pied-wagtail",
+    name: "Pied wagtail",
+    summary: "A black-and-white bird with a long tail that wags constantly, often on pavements, roofs and the edges of puddles.",
+    recognise:
+      "The usual UK bird is the pied wagtail, with a black or very dark back, a white face, a black bib, and a long, narrow black-and-white tail that wags up and down. It runs in short bursts, then pauses. It is slimmer than a sparrow and spends most of its time on the ground or a roof, not in a tree.",
+    food: "Insects and other small invertebrates are the main diet, taken from the ground, from roofs, and from the edges of water. In winter the RSPB notes that they also take seeds and scraps. In a garden they may take small amounts of mealworms or crumbs of fat, usually from the ground rather than a hanging tube.",
+    nesting:
+      "A cup in a cavity, a hole in a wall, a bank, or under a roof, used from April to July. They can raise more than one brood. They do not use a small tit box in the usual way, though a hole or an open crevice in a building may be used. Leave gaps in walls and outbuildings if you can.",
+    feeder: true,
+    attract: "Open ground, a shallow puddle or a dripping gutter, and a few insects will do more than a seed feeder. In winter, a few mealworms on a clean, raised tray, brought in if they are left, is a more useful offer than mixed seed.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/pied-wagtail" },
+    ],
+    related: ["dunnock", "robin", "wren"],
+    faqs: [
+      {
+        q: "Why does it wag its tail?",
+        a: "The constant wag is how you recognise the bird. The RSPB treats it as a normal part of the way the bird moves, not a sign of distress.",
+      },
+      {
+        q: "Will a pied wagtail use a bird table?",
+        a: "Sometimes, especially in winter for scraps or mealworms, but most of their food is insects they find themselves on roofs, car parks and lawns.",
+      },
+    ],
+  },
+  {
+    slug: "goldcrest",
+    name: "Goldcrest",
+    summary: "Britain's smallest bird: a tiny, restless insect-eater with a yellow or orange stripe on the crown.",
+    recognise:
+      "Tiny, even smaller than a wren, with olive-green upper parts, a pale belly, two pale wing bars, and a black-bordered yellow crown stripe that is orange in the centre on males. It flits through conifers and shrubs, often hovering briefly at the end of a twig. The call is a very high, thin note.",
+    food: "The RSPB describes the diet as invertebrates: insects, spiders and their eggs, taken from foliage and twigs. They do not routinely use a seed feeder. A garden with conifers, ivy and dense shrubs gives them more of the insects they need than a bag of seed does.",
+    nesting:
+      "A hammock-like nest of moss, lichen and spider silk, usually hung in a conifer or a dense shrub, used in spring and summer. They do not use a hole-fronted nest box. Leave conifers and dense evergreen cover uncut while they are nesting. Some goldcrests stay all year; others arrive for winter.",
+    feeder: false,
+    attract: "Plant or keep conifers, ivy and dense shrubs, and leave leaf litter and spiders alone as much as you can. Do not expect them at a sunflower feeder. A quiet corner with evergreens is the useful offer.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/goldcrest" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/goldcrest" },
+    ],
+    related: ["wren", "long-tailed-tit", "treecreeper"],
+    faqs: [
+      {
+        q: "Will a goldcrest use a bird feeder?",
+        a: "Almost never for seed. The RSPB diet is invertebrates. If you see a tiny bird on suet it is more often a long-tailed tit or a coal tit; a goldcrest is usually in the foliage.",
+      },
+      {
+        q: "How do I tell a goldcrest from a wren?",
+        a: "A wren is dumpy, brown, with a short cocked tail and a loud song. A goldcrest is tinier, olive-green, with a yellow crown stripe, and it works through the needles of a conifer.",
+      },
+    ],
+  },
+  {
+    slug: "treecreeper",
+    name: "Treecreeper",
+    summary: "A small, mouse-like bird that climbs tree trunks in short spirals, picking insects from the bark.",
+    recognise:
+      "Brown, streaked upper parts, a white belly, a white stripe over the eye, a thin down-curved bill, and a stiff tail that it uses as a prop against the trunk. It climbs up a trunk or a large branch, then flies to the base of the next tree. It is slimmer than a nuthatch, which can also come down a trunk head first.",
+    food: "Insects and spiders, taken from bark. The RSPB does not list seed or peanuts as a regular food. They rarely visit a bird feeder. Old trees with rough bark, and a few dead branches left in place, are more use than a bag of food.",
+    nesting:
+      "Behind loose bark, in a crevice, or in a crack in a trunk or a wall, in spring and summer. They do not use a standard tit box. Leave peeling bark and standing dead wood if it is safe to do so.",
+    feeder: false,
+    attract: "Keep mature trees, leave loose bark and a little dead wood, and avoid stripping ivy from every trunk. A feeder will not usually bring one in.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/treecreeper" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/treecreeper" },
+    ],
+    related: ["nuthatch", "goldcrest", "great-spotted-woodpecker"],
+    faqs: [
+      {
+        q: "Is a treecreeper the same as a nuthatch?",
+        a: "No. A nuthatch is stockier, blue-grey above and orange-buff below, and it can hop down a trunk head first. A treecreeper is brown and streaked, with a curved bill, and it typically climbs up, then flies down to the next tree.",
+      },
+      {
+        q: "Will it come to peanuts?",
+        a: "Not as a regular habit. Its food is insects and spiders in bark. Peanuts in a mesh feeder are for tits, nuthatches and woodpeckers.",
+      },
+    ],
+  },
+  {
+    slug: "mistle-thrush",
+    name: "Mistle thrush",
+    summary: "A large, upright thrush, paler and greyer than a song thrush, often seen high in a tree and fiercely defensive of a berry tree in winter.",
+    recognise:
+      "Larger and paler than a song thrush, with a grey-brown back, a pale breast covered in round spots, and a white underwing that shows in flight. It stands upright on a lawn or a rooftop, and it often sits in the top of a tall tree. The flight call is a dry rattle. A song thrush is warmer brown, with arrow-shaped spots, and usually stays lower.",
+    food: "Worms and insects on the ground in the breeding season, and berries in autumn and winter. The RSPB notes that a mistle thrush will defend a holly, rowan or other berry tree against other birds. In gardens they may take fallen fruit or berries; they are less likely to cling to a seed feeder.",
+    nesting:
+      "A cup of grass, moss and earth, usually high in a tree, used from early spring, sometimes with more than one brood. They do not use a nest box. Leave tall trees and do not strip every berry bush. The mistle thrush has been on the UK Red List since 2015, according to the RSPB, which is a reason to keep berry trees standing.",
+    feeder: true,
+    attract: "A tall tree, a holly, rowan or hawthorn with berries left on, and an undisturbed lawn for worms, will do more than a feeder. In winter, fallen apples can be left on the grass, as you would for blackbirds and fieldfares.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/mistle-thrush" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/mistle-thrush" },
+    ],
+    related: ["song-thrush", "blackbird", "fieldfare"],
+    faqs: [
+      {
+        q: "How do I tell a mistle thrush from a song thrush?",
+        a: "A mistle thrush is larger, paler and greyer, with rounder spots and a white underwing in flight. It often sits high in a tree. A song thrush is smaller and warmer brown, with arrow-shaped spots, and it more often feeds low or on the lawn.",
+      },
+      {
+        q: "Why is it chasing other birds off a holly tree?",
+        a: "It is defending a winter food supply. The RSPB describes this behaviour as typical. Leave the berries; that tree is feeding more than one species over the winter even if one bird tries to keep it.",
+      },
+    ],
+  },
+  {
+    slug: "green-woodpecker",
+    name: "Green woodpecker",
+    summary: "A large green woodpecker, more often on a lawn than on a tree trunk, hunting ants and giving a loud, laughing call.",
+    recognise:
+      "Green upper parts, a yellowish rump that is obvious in flight, a red crown, and a dark moustache: the male has a red centre to that moustache, the female does not. It is larger than a great spotted woodpecker, and it does not have the great spotted's black-and-white wings and red under the tail. The flight is deeply undulating. The call is a ringing laugh, often called a yaffle.",
+    food: "Ants and their larvae are the main food, taken on lawns and in short grass with a long tongue. The RSPB does not treat this species as a regular visitor to a seed or peanut feeder. A short, untreated lawn, or a patch of grass you do not dose with ant killer, is the useful habitat.",
+    nesting:
+      "A hole excavated in a tree, used in spring. They do not use a standard nest box. Leave a mature tree with soft or decaying wood if it is safe. A green woodpecker on the lawn in autumn is feeding, not nesting.",
+    feeder: false,
+    attract: "Let a patch of lawn hold ants, and leave those ants alone if you can. They are not a bird you stock a feeder for. A great spotted woodpecker is the one more likely to use a suet cage or a peanut mesh.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/green-woodpecker" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/green-woodpecker" },
+    ],
+    related: ["great-spotted-woodpecker", "starling", "blackbird"],
+    faqs: [
+      {
+        q: "Why is a green woodpecker on my lawn, not on a tree?",
+        a: "It is looking for ants. The RSPB describes ants as the main food. The bird often feeds on the ground, then flies up into a tree if it is disturbed.",
+      },
+      {
+        q: "Will it use a peanut feeder?",
+        a: "Rarely. Peanuts and suet are much more likely to attract a great spotted woodpecker. A green woodpecker is an ant-eater first.",
+      },
+    ],
+  },
+  {
+    slug: "tree-sparrow",
+    name: "Tree sparrow",
+    summary: "A countryside sparrow with a chestnut cap and a black spot on a white cheek; males and females look alike.",
+    recognise:
+      "Smaller than a house sparrow, with a rich chestnut cap, a white cheek with a neat black spot, a black bib, and a brown, streaked back. Both sexes look the same, which is the quick difference from the house sparrow, where only the male has a grey cap and a large black bib, and the female is plainer brown. Tree sparrows are more often in farmland and the edges of villages than in the middle of a city.",
+    food: "Seeds and grain, and insects in the breeding season, especially for the young. In rural gardens they will use a hanging feeder or take seed from the ground, including sunflower hearts and mixed seed, in the RSPB's 1 November to 30 April window. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms or suet if you offer anything.",
+    nesting:
+      "A hole nester: a tree hole, a farm building, or a hole-fronted nest box in a quiet rural garden. They sometimes nest in small colonies. They can raise more than one brood in spring and summer. The tree sparrow is on the UK Red List, according to the RSPB, so a box and a nearby hedge are worth leaving in place. A hole-fronted box of the sort sold for sparrows is the usual offer.",
+    feeder: true,
+    attract: "In a rural or village garden, a hanging seed feeder in winter, a hole-fronted nest box, and a hedge or a thick shrub are the usual offers. They are less likely in a dense city terrace than house sparrows are.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/tree-sparrow" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/tree-sparrow" },
+    ],
+    related: ["house-sparrow", "dunnock", "chaffinch"],
+    faqs: [
+      {
+        q: "How do I tell a tree sparrow from a house sparrow?",
+        a: "Look at the cap and the cheek. A tree sparrow has a chestnut cap and a black spot on a white cheek, and the sexes look alike. A male house sparrow has a grey cap and no cheek spot; a female house sparrow is plainer, without the chestnut cap.",
+      },
+      {
+        q: "Will tree sparrows use a nest box?",
+        a: "Yes, a hole-fronted box in a quiet garden, especially in farmland or a village, can be used. Put it up in autumn or winter and then leave it alone in the breeding season. Clean it out in autumn.",
+      },
+    ],
+  },
+  {
+    slug: "ring-necked-parakeet",
+    name: "Ring-necked parakeet",
+    summary: "A bright green parrot with a long tail, now a regular garden bird in parts of England, especially in and around London and the south-east.",
+    recognise:
+      "Vivid green, with a long, pointed tail, a red bill, and a narrow rose-pink and black ring on the neck that is clearer on adult males. The flight is fast and direct, and the call is a loud, shrill screech, often the first clue. It is far brighter than any native UK garden bird of a similar size, and there is no similar native species to confuse it with.",
+    food: "Seeds, nuts, fruit and fat cakes, according to the BTO. They visit garden feeders, with numbers often highest in November and December. Sunflower hearts, peanuts in a mesh feeder, and suet can be taken. Follow the same seasonal rule as for other seed-eaters: seeds and peanuts from 1 November to 30 April; from 1 May to 31 October pause those foods and keep only to small amounts of suet if you offer anything. They can empty a feeder quickly; put out less at a time.",
+    nesting:
+      "A hole in a tree, often an old woodpecker hole or a cavity in a park or garden tree, used in spring. They do not use a small tit box. They are an introduced species now established in parts of the UK. A bird at the feeder in winter is feeding, not choosing a nest in that moment.",
+    feeder: true,
+    attract: "If you already live in an area they use, a hanging feeder of sunflower hearts or peanuts, in the winter months, will often bring them in. You do not need a special food. In much of the north and west they are still scarce or absent, and a feeder will not create a flock that is not in the area.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/ring-necked-parakeet" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/ring-necked-parakeet" },
+    ],
+    related: ["starling", "jackdaw", "wood-pigeon"],
+    faqs: [
+      {
+        q: "Are ring-necked parakeets native to the UK?",
+        a: "No. They are an introduced species that has become established, especially in the south-east of England. The BTO and the RSPB both treat them as a regular garden visitor in those areas.",
+      },
+      {
+        q: "Will they drive other birds off the feeder?",
+        a: "They can dominate a feeder while they are on it, because they are large and noisy, then leave. Putting out less food at a time, in more than one hanging feeder, gives smaller birds a chance to feed as well.",
+      },
+    ],
+  },
+  {
+    slug: "sparrowhawk",
+    name: "Sparrowhawk",
+    summary: "A small, fast hawk that hunts birds in gardens, often noticed when it makes a sudden dash at a feeder.",
+    recognise:
+      "Short, rounded wings, a long tail, and a yellow eye. The male is smaller, blue-grey above, with a rusty-barred chest, and typically takes smaller birds such as finches and sparrows. The female is larger, browner above, and can take starlings, blackbirds and pigeons. Both have barred underparts. It is not a buzzard, which soars on long wings, and not a kestrel, which hovers over open ground.",
+    food: "Small birds, caught in flight or snatched from cover or from the area around a feeder. The RSPB treats sparrowhawks as natural predators in a garden. Males take finches and sparrows; females can take larger birds such as starlings, blackbirds and pigeons. They do not eat seed or peanuts.",
+    nesting:
+      "A nest of sticks in a tree, often in woodland or a large garden, used in spring and summer. They do not use a nest box. A sparrowhawk at a feeder in winter is hunting, not nesting.",
+    feeder: false,
+    attract: "You do not put food out for a sparrowhawk. If one hunts in your garden, it is because prey birds already come there. Dense shrubs, a hedge, and some space between a feeder and a window give small birds cover and a safer flight line. The RSPB does not ask you to take feeders down because a hawk has visited.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/sparrowhawk" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/sparrowhawk" },
+    ],
+    related: ["house-sparrow", "starling", "wood-pigeon"],
+    faqs: [
+      {
+        q: "Should I take my feeders down if a sparrowhawk is hunting in the garden?",
+        a: "The RSPB treats sparrowhawks as a natural part of a garden's wildlife. Cover, such as a hedge or a shrub, helps prey birds escape. Taking the feeder down is not the usual advice, and it does not remove the hawk from the area.",
+      },
+      {
+        q: "Why is there a pile of feathers under the feeder?",
+        a: "That can be the remains of a kill, often by a sparrowhawk or a cat. It is how these predators live. If cats are the problem, a high feeder and denser planting under it are the usual steps; a hawk is using the same hunting opportunity.",
+      },
+    ],
+  },
+  {
+    slug: "house-martin",
+    name: "House martin",
+    summary: "A summer visitor that catches insects in the air and builds a mud cup under the eaves of houses.",
+    recognise:
+      "Blue-black upper parts, a bright white rump, white underparts, short legs with white feathers, and a shallowly forked tail. It is smaller than a swallow. A swallow has long tail streamers and a red throat, and it is darker below; a swift is larger, all dark, with a longer, scythe-shaped wing, and it almost never perches on a building. House martins often fly in small groups around roofs.",
+    food: "Flying insects, taken on the wing. They do not use a bird feeder. A garden that avoids insecticides, and that has some damp mud nearby in late spring, is more use than any bag of seed.",
+    nesting:
+      "A cup of mud pellets, stuck under the eaves or on a similar overhang, built from May, with birds arriving in April and leaving in September or October. The RSPB notes that old nests are often reused, and that the cups cause no damage to the building. They can raise more than one brood. It is illegal to intentionally damage or destroy the nest of a wild bird while it is in use or being built. The house martin is on the UK Red List, according to the RSPB, so an old cup left in place is worth more than a tidy fascia.",
+    feeder: false,
+    attract: "Leave old mud cups in place, avoid blocking the eaves they use, and avoid insecticides on summer evenings if you can. A shallow patch of wet mud in a dry spring can help them build. Seed feeders will not bring them in. Some people fix an artificial nest cup under the eaves; it is an offer, not a guarantee, and it does not replace an old mud cup that is already there.",
+    sources: [
+      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/house-martin" },
+      { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/house-martin" },
+    ],
+    related: ["house-sparrow", "starling", "pied-wagtail"],
+    faqs: [
+      {
+        q: "When do house martins arrive and leave the UK?",
+        a: "They typically arrive in April and leave in September or October, according to the RSPB. They feed on flying insects, so a cold, insect-poor spell can make them scarce even after they have arrived.",
+      },
+      {
+        q: "Can I take the mud nest off my wall?",
+        a: "Not while it is in use: it is illegal to intentionally damage or destroy the nest of a wild bird while it is in use or being built. The RSPB says the cups cause no damage and are often reused the next year. Leaving the nest in place is the better default. If you are sure it is abandoned, wait until winter, when the birds have left the country, before you think about removal.",
       },
     ],
   },

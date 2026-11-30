@@ -276,6 +276,142 @@ function shape(slug: BirdSlug) {
           <rect x="98" y="70" width="3" height="14" rx="1" />
         </>
       );
+
+    case "magpie":
+      return (
+        <>
+          <polygon points="72,50 28,22 38,58 70,58" />
+          <ellipse cx="92" cy="56" rx="26" ry="14" />
+          <circle cx="116" cy="46" r="10" />
+          <polygon points="124,44 142,46 124,50" />
+          <rect x="84" y="68" width="3" height="14" rx="1" />
+          <rect x="102" y="68" width="3" height="14" rx="1" />
+        </>
+      );
+    case "jay":
+      return (
+        <>
+          <polygon points="68,52 36,40 42,66 70,62" />
+          <ellipse cx="90" cy="58" rx="22" ry="15" />
+          <circle cx="110" cy="46" r="11" />
+          <polygon points="108,36 114,28 118,38" />
+          <polygon points="118,44 136,48 118,52" />
+          <rect x="80" y="70" width="3" height="14" rx="1" />
+          <rect x="98" y="70" width="3" height="14" rx="1" />
+        </>
+      );
+    case "jackdaw":
+      return (
+        <>
+          <polygon points="64,54 34,44 40,68 66,64" />
+          <ellipse cx="88" cy="58" rx="24" ry="16" />
+          <circle cx="110" cy="48" r="11" />
+          <polygon points="118,47 132,52 118,54" />
+          <rect x="78" y="72" width="3" height="14" rx="1" />
+          <rect x="96" y="72" width="3" height="14" rx="1" />
+        </>
+      );
+    case "pied-wagtail":
+      return (
+        <>
+          <polygon points="70,60 24,66 28,76 72,66" />
+          <ellipse cx="92" cy="62" rx="20" ry="10" />
+          <circle cx="110" cy="54" r="8" />
+          <polygon points="116,53 132,54 116,58" />
+          <rect x="84" y="70" width="2" height="12" rx="1" />
+          <rect x="98" y="70" width="2" height="12" rx="1" />
+        </>
+      );
+    case "goldcrest":
+      return (
+        <>
+          <polygon points="82,60 68,58 70,66" />
+          <ellipse cx="96" cy="62" rx="14" ry="10" />
+          <circle cx="108" cy="54" r="8" />
+          <polygon points="114,53 124,54 114,57" />
+          <rect x="90" y="70" width="2" height="10" rx="1" />
+          <rect x="100" y="70" width="2" height="10" rx="1" />
+        </>
+      );
+    case "treecreeper":
+      return (
+        <>
+          <polygon points="70,36 58,22 54,40" />
+          <ellipse cx="88" cy="52" rx="12" ry="22" />
+          <circle cx="96" cy="30" r="8" />
+          <polygon points="100,26 118,20 102,32" />
+          <rect x="80" y="72" width="2" height="12" rx="1" />
+          <rect x="90" y="74" width="2" height="12" rx="1" />
+        </>
+      );
+    case "mistle-thrush":
+      return (
+        <>
+          <polygon points="60,52 28,40 34,68 62,64" />
+          <ellipse cx="86" cy="58" rx="26" ry="16" />
+          <circle cx="110" cy="46" r="11" />
+          <polygon points="118,44 136,48 118,52" />
+          <rect x="76" y="72" width="3" height="14" rx="1" />
+          <rect x="96" y="72" width="3" height="14" rx="1" />
+        </>
+      );
+    case "green-woodpecker":
+      return (
+        <>
+          <polygon points="62,48 30,30 36,62 64,58" />
+          <ellipse cx="90" cy="56" rx="26" ry="14" />
+          <circle cx="116" cy="42" r="10" />
+          <polygon points="124,40 146,36 126,48" />
+          <rect x="80" y="68" width="3" height="16" rx="1" />
+          <rect x="100" y="68" width="3" height="16" rx="1" />
+        </>
+      );
+    case "tree-sparrow":
+      return (
+        <>
+          <polygon points="70,56 48,50 52,66 72,64" />
+          <ellipse cx="90" cy="60" rx="20" ry="14" />
+          <circle cx="108" cy="50" r="10" />
+          <polygon points="116,49 128,54 116,55" />
+          <rect x="82" y="72" width="3" height="12" rx="1" />
+          <rect x="98" y="72" width="3" height="12" rx="1" />
+        </>
+      );
+    case "ring-necked-parakeet":
+      return (
+        <>
+          <polygon points="78,52 30,78 40,88 80,62" />
+          <ellipse cx="96" cy="52" rx="18" ry="14" />
+          <circle cx="112" cy="40" r="9" />
+          <polygon points="118,38 136,32 120,44" />
+          <rect x="88" y="64" width="2" height="16" rx="1" />
+          <rect x="102" y="64" width="2" height="16" rx="1" />
+        </>
+      );
+    case "sparrowhawk":
+      return (
+        <>
+          <polygon points="70,48 22,36 32,58 68,56" />
+          <ellipse cx="92" cy="54" rx="24" ry="12" />
+          <circle cx="114" cy="44" r="9" />
+          <polygon points="120,42 138,40 122,48" />
+          <polygon points="84,44 48,18 58,22 92,44" />
+          <rect x="84" y="64" width="3" height="16" rx="1" />
+          <rect x="100" y="64" width="3" height="16" rx="1" />
+        </>
+      );
+    case "house-martin":
+      return (
+        <>
+          <polygon points="80,58 48,46 36,50 50,62 80,64" />
+          <ellipse cx="98" cy="58" rx="16" ry="10" />
+          <circle cx="112" cy="52" r="7" />
+          <polygon points="116,51 126,52 116,55" />
+          <polygon points="86,62 70,82 80,78 92,64" />
+          <polygon points="100,62 118,82 110,78 104,64" />
+        </>
+      );
+
     default: {
       const exhaustive: never = slug;
       return exhaustive;

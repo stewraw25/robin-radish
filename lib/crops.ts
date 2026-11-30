@@ -454,6 +454,16 @@ export const crops: Crop[] = [
     harvest: same(5, 6, 7, 8, 9, 10),
     note: "Needs sun and drainage. Pick sprigs through the growing season. An established plant is evergreen, so a light winter pick is fine.",
   },
+  {
+    slug: "rhubarb",
+    name: "Rhubarb",
+    kind: "vegetable",
+    sowIndoors: none,
+    sowOutdoors: none,
+    plant: same(11, 12, 1, 2, 3),
+    harvest: same(4, 5, 6, 7),
+    note: "Plant bare-root crowns from November to March, with the tip just above the soil, only where the ground is workable. Do not harvest in the first year. In later years, pick stems from spring into early summer and leave some on the plant.",
+  },
 ];
 
 function assertWindow(name: string, window: SeasonWindow) {
