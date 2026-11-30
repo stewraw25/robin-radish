@@ -30,6 +30,7 @@
 
 ## Guides
 - [A UK seed-starting calendar](https://robinandradish.co.uk/guides/seed-starting-calendar/): When to start vegetable and herb seeds in a UK garden, month by month, for the south and the north. The same ranges as the sowing planner, not a forecast.
+- [A wildlife-friendly garden at Christmas](https://robinandradish.co.uk/guides/christmas-wildlife-friendly-garden/): A short UK Christmas garden guide: usual winter bird feeding, no roast fat, and leave hedgehog nests alone. No product list.
 - [Aphids without a spray](https://robinandradish.co.uk/guides/aphids-without-sprays/): What to do about aphids on UK beans, chillies and soft growth, using your fingers, water and the insects that eat them.
 - [Big Garden Birdwatch 2027](https://robinandradish.co.uk/guides/big-garden-birdwatch/): The RSPB Big Garden Birdwatch 2027 is on 29 to 31 January. How to count for one hour, and how to prepare a UK garden, from official RSPB guidance.
 - [Bird feeder buying guide](https://robinandradish.co.uk/guides/bird-feeder-buying-guide/): How to choose a hanging feeder, a nyjer feeder or a suet cage for a UK garden, following the RSPB's current advice against bird tables. No prices or rankings.
@@ -42,6 +43,7 @@
 - [Composting in a UK winter](https://robinandradish.co.uk/guides/composting-in-winter/): How to keep a compost heap going in a UK winter, when to spread finished compost, and why wet soil should be left undug. The heap slows down, which is normal.
 - [Crop rotation for a small plot](https://robinandradish.co.uk/guides/crop-rotation/): A practical crop rotation for a UK bed that is too small for a textbook four-year plan, using the plant families on this site.
 - [December jobs in a UK garden](https://robinandradish.co.uk/guides/december-gardening-jobs/): December jobs in a UK garden: harvest winter crops, plant garlic if the soil allows, protect brassicas, plan 2027, and feed the birds. Outdoor sowing can wait.
+- [February jobs in a UK garden](https://robinandradish.co.uk/guides/february-gardening-jobs/): February jobs in a UK garden: chit early potatoes, sow under cover, plant garlic if the soil allows, and put nest boxes up.
 - [Feeding birds in spring and summer](https://robinandradish.co.uk/guides/feeding-birds-spring-summer/): The RSPB's current advice is to pause seeds and peanuts from 1 May to 31 October. Small amounts of mealworms, fat balls or suet can still go out, in hanging feeders that you clean weekly.
 - [Feeding garden birds in the UK](https://robinandradish.co.uk/guides/feeding-garden-birds/): When to put out seed, what hanging feeders to use, and how to keep them clean, following current RSPB advice. No scores or product claims.
 - [First frost dates in a UK garden](https://robinandradish.co.uk/guides/first-frost-dates/): How to judge first and last frost in a UK garden, and how to protect plants, without treating a published date as a promise.
@@ -49,10 +51,12 @@
 - [Garlic and broad beans over winter](https://robinandradish.co.uk/guides/garlic-and-broad-beans-over-winter/): How to plant garlic and hardy broad beans for a UK winter, by region, and when to leave the bed alone.
 - [Growing vegetables in containers](https://robinandradish.co.uk/guides/growing-in-containers/): Which vegetables and herbs are worth growing in pots in the UK, how deep the pot needs to be, and why watering matters more than the compost brand.
 - [Hardening off seedlings](https://robinandradish.co.uk/guides/hardening-off/): How to move UK seedlings from a windowsill or greenhouse outside without losing them to wind or a cold night.
+- [Hedgehogs in a UK winter garden](https://robinandradish.co.uk/guides/hedgehog-hibernation/): How to help hedgehogs hibernate in a UK garden, from official BHPS and People's Trust for Endangered Species advice.
 - [Herbs for a small space](https://robinandradish.co.uk/guides/herbs-small-space/): A short list of herbs that earn a UK windowsill or a metre of bed, and which ones need a pot of their own.
 - [How to attract robins to a UK garden](https://robinandradish.co.uk/guides/attracting-robins/): Attract robins to a UK garden with mealworms in a hanging feeder, some cover, and an open-fronted nest box hidden low in a shrub.
 - [How to chit seed potatoes](https://robinandradish.co.uk/guides/chitting-potatoes/): When to buy seed potatoes in the UK, how to chit them in a frost-free place, and when to plant early and maincrop types.
 - [January jobs in a UK garden](https://robinandradish.co.uk/guides/january-gardening-jobs/): January jobs in a UK garden: harvest winter crops, plant garlic if the soil allows, start leeks and onions under cover, and get ready for Big Garden Birdwatch.
+- [March jobs in a UK garden](https://robinandradish.co.uk/guides/march-gardening-jobs/): March jobs in a UK garden: sow hardy crops if the soil is fit, plant onion sets, and keep tender seed under cover.
 - [National Nest Box Week](https://robinandradish.co.uk/guides/national-nest-box-week/): National Nest Box Week runs from 14 to 21 February each year. Hole sizes, siting and cleaning, from BTO and RSPB advice, before birds start to nest.
 - [Nest boxes for garden birds](https://robinandradish.co.uk/guides/nest-boxes/): Which UK garden birds use a hole box, which need an open front, and where to put a box so it has a chance of being used.
 - [Netting fruit without trapping birds](https://robinandradish.co.uk/guides/netting-soft-fruit/): How to net fruit and brassicas in a UK garden so pigeons and bullfinches stay off the crop and birds are not caught in the mesh.
@@ -69,6 +73,7 @@
 - [The hungry gap](https://robinandradish.co.uk/guides/hungry-gap/): What is still edible in a UK garden from April into early June, and what to sow so the gap is shorter next year.
 - [Water for garden birds](https://robinandradish.co.uk/guides/water-for-garden-birds/): How to offer drinking and bathing water to UK garden birds in a freeze and in a dry spell, and what not to add to it.
 - [What to sow in winter](https://robinandradish.co.uk/guides/what-to-sow-in-winter/): What to sow or plant in a UK winter: garlic and hardy beans when the soil allows, a few windowsill trays, and what to leave until spring.
+- [What to sow when in a UK garden](https://robinandradish.co.uk/guides/what-to-sow-when/): A month-by-month hub for what to sow when in a UK garden, linking the crop guides already on this site.
 - [Winter pruning of fruit bushes](https://robinandradish.co.uk/guides/winter-pruning-fruit-bushes/): How to prune currants, gooseberries, raspberries, apples and pears in a UK winter, and which fruit to leave until summer.
 - [Winter sowing in a UK garden](https://robinandradish.co.uk/guides/winter-sowing/): How to sow and plant in a UK winter: garlic and hardy beans when the soil allows, a few trays under cover, and hardy seed in pots left outdoors. Tender crops can wait.
 
