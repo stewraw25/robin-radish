@@ -14,6 +14,7 @@ import { comparesForBird } from "@/lib/bird-compare";
 import { birdSearchDescription, birdSearchTitle, birds, getBird, relatedBirds } from "@/lib/birds";
 import { monthLabel, monthSlug } from "@/lib/crops";
 import { monthsFeaturingBird } from "@/lib/month-notes";
+import { QuickAnswer, LastReviewed } from "@/components/quick-answer";
 import { articleJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { EVERGREEN_DATE } from "@/lib/site";
@@ -69,8 +70,15 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
             <PrintGuideButton className="mt-0.5 shrink-0" />
           </div>
           <p className="mt-3 text-lg text-muted-foreground">{bird.summary}</p>
+          {bird.lastReviewed ? <LastReviewed date={bird.lastReviewed} /> : null}
         </div>
       </header>
+
+      {bird.quickAnswer ? (
+        <QuickAnswer>
+          <p>{bird.quickAnswer}</p>
+        </QuickAnswer>
+      ) : null}
 
       <section className="mt-8 space-y-3">
         <h2 className="font-heading text-2xl">How to recognise one</h2>
@@ -124,6 +132,16 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         <h2 className="font-heading text-2xl">Nesting</h2>
         <p className="leading-relaxed">{bird.nesting}</p>
       </section>
+      {bird.sections?.map((section) => (
+        <section key={section.heading} className="mt-8 space-y-3">
+          <h2 className="font-heading text-2xl">{section.heading}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph} className="leading-relaxed">
+              {paragraph}
+            </p>
+          ))}
+        </section>
+      ))}
       <section className="mt-8 space-y-3">
         <h2 className="font-heading text-2xl">How to attract one</h2>
         <p className="leading-relaxed">{bird.attract}</p>
@@ -265,6 +283,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
           description: bird.summary,
           path,
           datePublished: EVERGREEN_DATE,
+          dateModified: bird.lastReviewed,
         })}
       />
     </article>

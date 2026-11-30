@@ -57,40 +57,99 @@ export type Bird = {
   sources: { label: string; href: string }[];
   related: BirdSlug[];
   faqs: { q: string; a: string }[];
+  /** Short answer shown in a box at the top of the species page. */
+  quickAnswer?: string;
+  /** ISO date shown as "Last reviewed", and used as dateModified. */
+  lastReviewed?: string;
+  /** Extra sourced sections, such as winter song or territory. */
+  sections?: { heading: string; paragraphs: string[] }[];
 };
 
 export const birds: Bird[] = [
   {
     slug: "robin",
     name: "Robin",
-    summary: "A small, upright bird with an orange-red breast that feeds on the ground. In a UK garden, mealworms in a hanging feeder are the food robins take most readily.",
+    summary: "A small, upright bird with an orange-red breast that feeds on the ground. In a UK garden, mealworms in a hanging feeder are the food robins take most readily. They hold a territory through the winter and keep singing when many other birds have gone quiet.",
     recognise:
-      "Smaller than a blackbird, with an orange-red face and breast, brown upper parts and a pale belly. The beak is thin. It hops, stops, and often flicks its wings. Males and females look alike. A robin defends a patch of garden and will chase another robin off.",
-    food: "Mealworms are the food robins take most readily. Soak dried mealworms first. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface, so a hanging mealworm or suet feeder is the offer. A small amount of mealworms scattered on the ground, cleared away by dusk, is the one ground food that guidance allows. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. Robins also turn leaf litter for beetles and worms.",
+      "Smaller than a blackbird, with an orange-red face and breast, brown upper parts and a pale belly. The beak is thin. It hops, stops, and often flicks its wings. The RSPB says males and females look identical. Young birds have no red breast: they are mottled or spotted with golden brown, which is why a spotted brown youngster on the lawn is often a robin, not a different species. A robin defends a patch of garden and will chase another robin off. The UK conservation status is Green, as listed by the RSPB and the BTO.",
+    food: "The RSPB says robins eat insects, worms, spiders and other small invertebrates, as well as berries and fruit, and will visit gardens for mealworms and suet. In a UK garden, soaked mealworms are the food they take most readily. Offer them in a hanging feeder. The RSPB's current 'Feed Seasonally, Feed Safely' advice, dated 30 October 2026, is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface. A small amount of mealworms scattered on the ground, cleared away by dusk, is the one ground food that guidance allows. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. The RSPB also lists fruit such as raisins or pieces of apple without the pips. Robins will follow a gardener and take worms and grubs from freshly turned soil, and they turn leaf litter for beetles and worms. Leave some cover and a messy corner; that natural food matters as much as the feeder.",
     nesting:
-      "Robins nest low, in a hollow, thick ivy, a shed, or an open-fronted nest box hidden in a shrub. The nest is a cup of leaves and moss. They can raise more than one brood from spring into summer. Put a box up in autumn or winter, face it out of the wettest wind, and then leave it alone.",
+      "The RSPB says robins usually start nesting in March, though breeding can begin earlier in mild weather, and that they nest in sheltered places close to the ground: holes, sheds, banks, dense vegetation and nest boxes. They do not use a standard hole box. An open-fronted box, with the front cut away rather than a small entrance hole, should sit low and hidden in a shrub or in ivy. The nest is a cup of leaves and moss. The RSPB says they lay around four or five eggs and can raise two or three broods through spring and summer; the BTO's typical figure is two broods, sometimes three, with a clutch of four or five eggs. Nests also turn up in plant pots and other odd, sheltered spots around a shed or yard. Put a box up in autumn or winter, face it out of the wettest wind, and then leave it alone once a bird is using it. The nest-box guide has the same open-front advice.",
     feeder: true,
-    attract: "Offer soaked mealworms in a hanging feeder, or a small amount on the ground cleared away by dusk, not on a bird table. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts; from 1 May to 31 October keep to small amounts of mealworms or suet. An open-fronted nest box, low and hidden in a shrub, can go up in autumn or winter.",
+    attract: "Offer soaked mealworms in a hanging feeder, or a small amount on the ground cleared away by dusk, not on a bird table. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts; from 1 May to 31 October keep to small amounts of mealworms or suet. Leave leaf litter, a bit of cover, and an uncut shrub. An open-fronted nest box, low and hidden, can go up in autumn or winter. You will usually have one robin, or a pair in the breeding season, because they defend a territory. The attracting robins guide sets out the same offers.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/robin" },
+      { label: "RSPB: Robin", href: "https://www.rspb.org.uk/birds-and-wildlife/robin" },
+      { label: "BTO: Robin", href: "https://www.bto.org/understanding-birds/birdfacts/robin" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
+      { label: "RSPB: common garden birds, including what robins sound like in winter", href: "https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/most-common-garden-birds-uk" },
     ],
     related: ["blackbird", "dunnock", "wren"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Mealworms are the food robins take most readily in a UK garden. Soak dried ones and offer them in a hanging feeder, not on a bird table; a small amount may be scattered on the ground if it is cleared by dusk. They also eat insects, worms, spiders, berries and fruit. Robins hold a territory through the winter and keep singing then, often first in the morning and last at night, to keep rivals away. Nesting usually starts in March, in a low, sheltered spot or an open-fronted box.",
+    sections: [
+      {
+        heading: "Song in winter",
+        paragraphs: [
+          "The RSPB lists the robin as one of only a few UK birds that sing throughout the year. The song is a tuneful, high-pitched mix of short phrases, twitters and trills, with pauses between them. They often sing from a perch: a fence post, a branch, or a tool handle in a border.",
+          "In winter you will often hear a robin first in the morning and last at night. They defend a territory through the winter, and the song is how they warn rivals off. The alarm call is a sharp, urgent ticking. There is a quieter spell in July and August, when they are moulting after the breeding season.",
+          "Robins also sing at night, especially near street lights. If you hear a single bird in a lit garden or a street tree after dark in winter, a robin is a likely source. That night singing is in the RSPB's robin notes, not a sign that the bird is lost or in trouble.",
+        ],
+      },
+      {
+        heading: "Territorial behaviour",
+        paragraphs: [
+          "A robin looks friendly when it hops after a spade, but it is sharply territorial. The RSPB says they are quick to drive intruders away, and that this is more obvious around the breeding season. Male robins in particular will defend a patch hard. In a small garden you usually see one bird, or a pair once nesting has started, not a flock at the feeder.",
+          "If 'your' robin vanishes, another bird may have moved it on, or it may be keeping out of sight while it moults. The BTO notes that most UK robins stay all year, and that some birds from northern and eastern Europe also arrive for the winter, so a new face in autumn is not unusual. In very cold weather the BTO has recorded several robins at the same food source, still trying to defend it. Follow current RSPB feeder advice anyway: use a hanging feeder, not a table, and do not put out more food than will be eaten.",
+        ],
+      },
+      {
+        heading: "Do UK robins stay all year?",
+        paragraphs: [
+          "Most UK robins are resident and do not migrate. The RSPB and the BTO both say that extra robins from continental Europe may arrive in autumn and winter and leave again in spring. Robins are common and widespread, from gardens and parks to woodland, and are listed as Green. This page does not quote population counts, which go out of date.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "What do robins eat in the UK?",
-        a: "Insects and worms, found on the ground and in leaf litter. At a feeder they take mealworms most readily. Soak dried mealworms first, and offer them in a hanging feeder rather than on a flat bird table. Sunflower hearts can be added from 1 November to 30 April, and suet can be offered all year in small amounts. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet.",
+        a: "The RSPB says insects, worms, spiders and other small invertebrates, plus berries and fruit. At a feeder they take mealworms most readily, and they will also take suet. Soak dried mealworms and offer them in a hanging feeder rather than on a flat bird table. Sunflower hearts can be added from 1 November to 30 April. From 1 May to 31 October, pause seeds and peanuts and keep to small amounts of mealworms, fat balls or suet. Raisins or apple pieces without pips are also listed by the RSPB as garden food.",
       },
       {
         q: "Are robins ground feeders, and do they use bird feeders?",
-        a: "Both. Robins hop on the ground and turn leaves for food, and they will use a hanging mealworm or suet feeder. They are less likely to cling to a tube of seed the way a tit does. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface.",
+        a: "Both. Robins hop on the ground and turn leaves for food, and they will use a hanging mealworm or suet feeder. They are less likely to cling to a tube of seed the way a tit does. The RSPB's current advice is not to use bird tables or other flat feeders, because disease spreads more easily on a flat surface. A small amount of mealworms on the ground is allowed if anything left is cleared by dusk.",
+      },
+      {
+        q: "What do robins sound like in winter?",
+        a: "They keep singing. The RSPB says a robin is often the first bird you hear in the morning and the last at night in winter. The song is a tuneful, high-pitched run of short phrases. They use it to hold a winter territory. The alarm call is a sharp ticking sound.",
+      },
+      {
+        q: "Do robins sing at night?",
+        a: "Yes. The RSPB says they will sing at night next to street lights, and that artificial light has made this more common. A single clear song from a lit tree or garden after dark in winter is often a robin.",
+      },
+      {
+        q: "Why do robins chase each other?",
+        a: "They are defending a territory. The RSPB describes them as aggressively territorial and quick to drive intruders away, especially in the breeding season. In a small garden that is why you usually see one robin, not a group.",
+      },
+      {
+        q: "When do robins nest in the UK?",
+        a: "The RSPB says they usually start in March, earlier if the weather is mild, and can raise two or three broods through spring and summer. They nest low, in a sheltered hole, shed, bank, dense shrub or an open-fronted box, not a tit box with a small hole.",
+      },
+      {
+        q: "Do UK robins migrate?",
+        a: "Most stay all year. Some robins from northern and eastern Europe visit the UK in autumn and winter and leave in spring. The RSPB and the BTO both describe that pattern. A new bird in your garden in November may be a winter visitor, or a neighbour that has taken the territory.",
       },
       {
         q: "Why has the robin in my garden disappeared?",
-        a: "Robins hide while they moult, and they move around a territory. A second robin may have driven the first one off. Check that the feeder is clean, that the food is fresh, and that a cat is not sitting under it.",
+        a: "Robins hide while they moult, especially in July and August when they also sing less, and they move around a territory. A second robin may have driven the first one off. Check that the feeder is clean, that the food is fresh, and that a cat is not sitting under it.",
       },
       {
         q: "Will a robin use a nest box with a small hole?",
-        a: "That box is aimed at tits. Robins use an open front, sited low and tucked into cover. Many boxes are never used. Shrubs and ivy are nest sites with no box at all.",
+        a: "That box is aimed at tits. The RSPB says robins use an open-fronted box, sited low and tucked into cover. Many boxes are never used. Shrubs and ivy are nest sites with no box at all.",
+      },
+      {
+        q: "What does a young robin look like?",
+        a: "The RSPB says young birds have no red breast and are spotted with golden brown. They can be mistaken for a different species until the orange-red face and breast come through.",
       },
     ],
   },
@@ -357,30 +416,57 @@ export const birds: Bird[] = [
   {
     slug: "wren",
     name: "Wren",
-    summary: "A tiny brown bird with a cocked tail and a very loud song.",
+    summary: "A tiny brown bird with a cocked tail and a very loud song. It lives on insects in hedges and leaf litter, and it is easy to hear long before you see it.",
     recognise:
-      "One of the smallest birds in a UK garden. Warm brown, finely barred, with a thin beak and a short tail held upright. It creeps through hedges and woodpiles like a mouse. The song is a long, loud trill, surprising for the size of the bird. It is not a treecreeper, which is longer-billed and works up a trunk.",
-    food: "Insects and spiders. Wrens rarely eat seed, and they are not a reason to buy a particular mix. A messy corner of leaf litter, a log pile and a dense hedge feed them. If they take anything put out, it is usually a few soaked mealworms on the ground in hard weather, cleared away by dusk. Do not expect them to become feeder birds.",
+      "One of the smallest birds in a UK garden, though the RSPB notes that a goldcrest is slimmer and even smaller. A wren is almost round, warm brown, with paler underparts, faintly barred darker wings, a fine pointed bill, quite long legs, very short round wings, a pale eyebrow stripe, and a short tail often held upright. Males and females look the same. It creeps through hedges, woodpiles and low cover like a mouse. The song is a remarkably loud run of high-pitched whistles ending in a trill; the call is a sharp tic-tic-tic. It is not a treecreeper, which is longer-billed and works up a trunk, and it is not a dunnock, which is sparrow-sized with a grey head. The UK conservation status is Amber, as listed by the RSPB, which also notes that numbers can fall after long, severe winters.",
+    food: "The RSPB says wrens mainly eat insects and spiders, including beetles, caterpillars and flies. A messy corner of leaf litter, a log pile and a dense hedge feed them. In winter, when insects are harder to find, the RSPB says they also eat seeds and berries, and may take crumbs that have fallen from a feeder. That is still not a reason to buy a particular seed mix, and they are unlikely to cling to a hanging tube the way a tit does. If they take anything you put out, it is usually a few soaked mealworms on the ground in hard weather, cleared away by dusk. Do not expect them to become regular feeder birds.",
     nesting:
-      "A domed nest of moss and leaves tucked into a hollow, a nest box used on its side, ivy, or a shed. The male may build several nests. The female lines the one she uses. Leave piles of brush and thick climbers through the spring.",
+      "The RSPB says wrens nest in dense vegetation, holes, banks, sheds and nest boxes, often in a sheltered spot, usually from April to July, and that they can raise more than one brood. The male may build several nests in nooks in trees, climbers, walls and banks. The female inspects them, chooses one and lines it, including with feathers. The RSPB says she usually lays five or six eggs. A box used on its side and well hidden can be used; a tit box on a pole is a poor fit. Leave piles of brush, a dead hedge or thick climbers through the spring.",
     feeder: false,
-    attract: "A messy corner of leaf litter, a log pile and a dense hedge feed them, because their diet is insects and spiders. They rarely eat seed. A domed nest may go in ivy, a hollow, or a nest box used on its side.",
+    attract: "A messy corner of leaf litter, a log pile, a dead hedge and dense shrubs feed them, because their diet is mainly insects and spiders. In winter they may also take seeds, berries and fallen crumbs. They rarely become feeder birds. A domed nest may go in ivy, a hollow, a bank, or a nest box used on its side.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/wren" },
+      { label: "RSPB: Wren", href: "https://www.rspb.org.uk/birds-and-wildlife/wren" },
+      { label: "BTO: Wren", href: "https://www.bto.org/understanding-birds/birdfacts/wren" },
     ],
     related: ["robin", "dunnock", "goldcrest"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Wrens mainly eat insects and spiders in hedges, leaf litter and log piles. In winter they also take seeds and berries, and may pick up crumbs under a feeder, but they are not a reason to buy a special mix. The song is very loud for such a small bird: a run of high-pitched whistles ending in a trill. They usually nest from April to July. The male may build several nests; the female chooses one and lines it.",
+    sections: [
+      {
+        heading: "Song and how to find one",
+        paragraphs: [
+          "You will often hear a wren before you see it. The RSPB describes the song as a succession of high-pitched whistles ending with a trill, and the call as a loud tic-tic-tic. They can be heard all year, from dawn to dusk, and are most obvious in the breeding season, from March to May, when a bird sings from a slightly raised perch. The rest of the time they stay low in cover.",
+          "If you are trying to tell a wren from a dunnock, the wren is much smaller, with a cocked tail and that carrying song. The goldcrest-or-wren comparison covers the other tiny bird that is often confused with it.",
+        ],
+      },
+      {
+        heading: "Cold winters",
+        paragraphs: [
+          "The RSPB says wrens are common and widespread, from gardens and farmland to woodland, and that most UK birds stay all year, though some from colder parts of Europe move south in winter. They are listed as Amber, and the species can decline after a long, severe winter. A messy, sheltered garden — leaf litter, a woodpile, a dense hedge — gives them more of a chance than a bare, tidy one. This page does not quote population counts, which go out of date.",
+        ],
+      },
+    ],
     faqs: [
       {
+        q: "What do wrens eat?",
+        a: "The RSPB says they mainly eat insects and spiders, including beetles, caterpillars and flies. In winter they also eat seeds and berries, and may take crumbs that have fallen from a feeder. A hedge and a messy corner of leaf litter are more useful than a bought seed mix.",
+      },
+      {
         q: "What food brings wrens to a feeder?",
-        a: "Usually none. They hunt insects in cover. A garden with leaf litter and a hedge is more useful than a seed mix. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk.",
+        a: "Usually none, or only leftovers. They hunt in cover. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk, or crumbs under a hanging feeder. Do not expect them to become regular feeder birds.",
       },
       {
         q: "What should I feed wrens in winter?",
-        a: "They still live on insects and spiders in hedges, leaf litter and log piles, even in winter. They rarely eat seed. In a hard freeze they may take a few soaked mealworms scattered on the ground, cleared away by dusk. Do not expect them to become feeder birds.",
+        a: "Keep the insect habitat: hedges, leaf litter and log piles. The RSPB says they also eat seeds and berries in winter when insects are scarce, and may take fallen crumbs. Soaked mealworms on the ground, cleared by dusk, are the one food worth offering in a hard freeze.",
       },
       {
         q: "Something tiny is singing very loudly in the hedge. Is it a wren?",
-        a: "Very likely. The song is long and powerful for a bird that is barely the size of a ping-pong ball, and the tail is cocked when it pops out.",
+        a: "Very likely. The song is a long, loud run of high-pitched whistles ending in a trill, surprising for a bird that is barely the size of a ping-pong ball, and the tail is cocked when it pops out.",
+      },
+      {
+        q: "When do wrens nest?",
+        a: "The RSPB says usually from April to July, and that they can raise more than one brood. The male may build several nests; the female chooses one and lines it. They nest in dense vegetation, holes, banks, sheds or a well-hidden box, not a tit box on a pole.",
       },
     ],
   },
@@ -529,26 +615,58 @@ export const birds: Bird[] = [
   {
     slug: "bullfinch",
     name: "Bullfinch",
-    summary: "A plump finch with a black cap and a short, heavy bill. The male has a rose-pink breast. In a garden they take sunflower hearts, and in spring they also eat fruit-tree buds.",
+    summary: "A plump, shy finch with a black cap and a short, heavy bill. The male has a rose-pink breast. In a garden they take sunflower hearts, and in spring they also eat fruit-tree buds.",
     recognise:
-      "Both sexes have a black cap, black wings with a pale bar, a white rump and a short thick bill. The male’s breast is pink. The female is grey-brown underneath. They are quiet for finches, with a soft piping call, and they often stay in a pair. A chaffinch has a longer bill and no black cap.",
-    food: "Buds, seeds and fruit stones. In gardens they take sunflower hearts. They are not nyjer specialists in the way a goldfinch or a siskin is. In spring they eat flower buds on fruit trees. That is normal feeding, not a reason to trap them. Netting a small tree is the practical answer if you need the fruit. Peg the net so birds cannot get under it, and check it.",
+      "The RSPB says they are about the size of a house sparrow, with a large head, a thick neck and a short, heavy black bill. Both sexes have a black cap, black wings and tail, and a bright white rump that flashes in flight. The male's breast and cheeks are rose-pink, with a grey back. The female is pinkish-grey below. Juveniles look like the female but browner, and they lack the black cap. The first sign is often the white rump or a soft, piping, slightly mournful call, because they are shy and sit in cover. A chaffinch is a similar size but the male has a blue-grey head and a longer bill, not a black cap. The UK conservation status is Amber, as listed by the RSPB.",
+    food: "The RSPB says they mainly eat seeds, fruits and buds, and that they feed insects to their young. In gardens they take sunflower hearts in a hanging feeder. They are not nyjer specialists in the way a goldfinch or a siskin is. From 1 November to 30 April, sunflower hearts fit the RSPB's current seasonal feeding advice; from 1 May to 31 October, pause seeds and peanuts. In spring they feed heavily on the buds of trees, including fruit trees. That is normal feeding, and they were once treated as a pest of fruit crops. Netting a small tree is the practical answer if you need the fruit. Peg the net so birds cannot get under it, and check it. The netting soft fruit guide covers the same method.",
     nesting:
-      "A twig cup in a dense hedge or thick shrub. They like cover more than an open lawn. A hole-fronted nest box is not their nest. Keep a thick hedge, and do not cut it in the nesting season.",
+      "The RSPB says they typically nest one to two metres up in a bush or shrub, often at a woodland edge, and also in gardens and hedgerows, from April to July. They can have two or three broods, and some breeding continues into September. The nest is a twig cup in dense cover, not a hole-fronted nest box. Keep a thick hedge, and do not cut it in the nesting season.",
     feeder: true,
-    attract: "Sunflower hearts in a hanging feeder, and dense hedge cover, are the usual offers. A hole-fronted nest box is not their nest. In spring they may eat flower buds on fruit trees; netting is the usual protection if that is a problem.",
+    attract: "Sunflower hearts in a hanging feeder, from 1 November to 30 April, and a dense hedge or shrub, are the usual offers. They are shy and easily spooked, so a quiet, covered corner helps more than an open lawn. A hole-fronted nest box is not their nest. In spring they may eat flower buds on fruit trees; netting is the usual protection if that is a problem.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/bullfinch" },
+      { label: "RSPB: Bullfinch", href: "https://www.rspb.org.uk/birds-and-wildlife/bullfinch" },
+      { label: "BTO: Bullfinch", href: "https://www.bto.org/understanding-birds/birdfacts/bullfinch" },
+      { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
     related: ["chaffinch", "goldfinch", "greenfinch"],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Bullfinches mainly eat seeds, fruits and buds, and they feed insects to their young. In a UK garden, sunflower hearts in a hanging feeder are the usual offer from 1 November to 30 April. In spring they eat flower buds on fruit trees; that is normal feeding, and netting is the practical protection if you need the crop. They nest one to two metres up in a dense bush or hedge, not in a hole box, from April to July.",
+    sections: [
+      {
+        heading: "Buds on fruit trees",
+        paragraphs: [
+          "The RSPB says bullfinches feed heavily on the buds of various trees in spring and were once considered a pest of fruit crops. If you need the fruit, net the tree while the buds are swelling, peg the net so a bird cannot crawl under it, and take the net off once the fruit has set if you can. Check it for trapped birds. Do not use a loose net that sags onto the branches.",
+          "Putting sunflower hearts out does not stop them taking buds. The two foods are part of the same diet. A feeder may only make the pair easier to see.",
+        ],
+      },
+      {
+        heading: "Are bullfinches rare?",
+        paragraphs: [
+          "The RSPB says they are not rare: they are widespread in Britain and Ireland, though not in the north of Scotland. They are listed as Amber, and the RSPB notes that the population is under pressure from loss of habitat and natural food. This page does not quote headcounts, which go out of date. Most UK birds stay all year; the RSPB says only small numbers from Fennoscandia turn up on the Northern Isles in spring and autumn.",
+        ],
+      },
+    ],
     faqs: [
       {
+        q: "What do bullfinches eat?",
+        a: "The RSPB says they mainly eat seeds, fruits and buds, and that they feed insects to their young. In a garden, sunflower hearts in a hanging feeder are the usual offer from 1 November to 30 April. Nyjer is optional. They will still take buds on a fruit tree in spring whether or not you feed them.",
+      },
+      {
         q: "What should I feed a bullfinch?",
-        a: "Sunflower hearts in a hanging feeder. They also take seed from the ground under the feeder. Nyjer is optional. They will still come for the buds on a fruit tree in spring whether or not you feed them.",
+        a: "Sunflower hearts in a hanging feeder, in the months when seeds are part of the RSPB's current advice, from 1 November to 30 April. They may also pick up seed under the feeder. From 1 May to 31 October, pause seeds and peanuts.",
       },
       {
         q: "Bullfinches are eating the buds on my fruit tree. What helps?",
-        a: "Net the tree while the buds are swelling, and take the net off once the fruit has set if you can, so it is not there for the whole summer. Check the net for trapped birds. Do not use a loose net that sags onto the branches.",
+        a: "Net the tree while the buds are swelling, and take the net off once the fruit has set if you can, so it is not there for the whole summer. Check the net for trapped birds. Do not use a loose net that sags onto the branches. This is normal spring feeding, not a reason to trap them.",
+      },
+      {
+        q: "Do bullfinches use a nest box?",
+        a: "A standard hole box is not their nest. The RSPB says they typically nest one to two metres up in a bush or shrub, including in gardens and hedgerows, from April to July.",
+      },
+      {
+        q: "How do I know a bullfinch is in the garden if I cannot see it?",
+        a: "The RSPB says the white rump in flight and a soft, piping, slightly mournful call are usually the first signs. They are shy and often stay in cover, often in a pair.",
       },
     ],
   },

@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { QuickAnswer, LastReviewed } from "@/components/quick-answer";
 import { birds, getBird, type Bird, type BirdSlug } from "@/lib/birds";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "UK garden birds and what they eat",
   description:
-    "UK garden birds, including robins, and what they eat. A photograph of each species, with winter feeding notes, and no scores or product claims.",
+    "UK garden birds, including robins, wrens and dunnocks, and what they eat. Start with the identifier if you have seen a brown garden bird, then use the species notes. No scores or product claims.",
   path: "/birds",
 });
 
@@ -89,6 +90,32 @@ export default function BirdsIndex() {
         <p className="mt-3 text-lg text-muted-foreground">
           {birds.length} species that turn up at feeders, on lawns, or in hedges, including robins and winter thrushes. Each page covers how to recognise the bird, what it eats, where it nests, and how to attract one, with no scores and no product claims.
         </p>
+        <LastReviewed date="2026-11-30" />
+        <QuickAnswer>
+          <p>
+            If you have seen a small brown bird in a UK garden and are not sure which it is, start with the{" "}
+            <Link href="/birds/identify" className="font-medium underline decoration-soil/60 underline-offset-2">
+              identifier
+            </Link>
+            . The usual lookalikes are the{" "}
+            <Link href="/birds/wren" className="font-medium underline decoration-soil/60 underline-offset-2">
+              wren
+            </Link>{" "}
+            (tiny, cocked tail, a very loud song), the{" "}
+            <Link href="/birds/dunnock" className="font-medium underline decoration-soil/60 underline-offset-2">
+              dunnock
+            </Link>{" "}
+            (sparrow-sized, grey head, shuffles on the ground; people also call it a hedge sparrow), and a female or young{" "}
+            <Link href="/birds/house-sparrow" className="font-medium underline decoration-soil/60 underline-offset-2">
+              house sparrow
+            </Link>{" "}
+            (thicker beak, often in a flock). A{" "}
+            <Link href="/birds/robin" className="font-medium underline decoration-soil/60 underline-offset-2">
+              robin
+            </Link>{" "}
+            is brown above with an orange-red face and breast; a young robin is mottled brown and has no red breast yet.
+          </p>
+        </QuickAnswer>
         <p className="mt-3 text-sm">
           <Link href="/birds/identify" className="font-medium underline decoration-soil/60 underline-offset-2">
             What bird is in my garden?

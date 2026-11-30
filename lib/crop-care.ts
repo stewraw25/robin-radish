@@ -13,6 +13,10 @@ export type CropCare = {
   /** Optional extra section, used when a crop needs a direct "how often to water" answer. */
   watering?: string[];
   problems: string[];
+  quickAnswer?: string;
+  lastReviewed?: string;
+  sections?: { heading: string; paragraphs: string[] }[];
+  sources?: { label: string; href: string }[];
 };
 
 const care: Record<string, CropCare> = {
@@ -178,23 +182,74 @@ const care: Record<string, CropCare> = {
     ],
   },
   "onion-sets": {
-    position: "Sun, in the same sort of firm, drained soil you would use for onions from seed.",
-    spacing: "About 10 cm apart, in rows about 25 cm apart, with the tip just showing.",
-    care: "Net the bed until the sets have rooted, or birds tug them out. Overwintering sets are the autumn planting, and they suit milder gardens.",
+    position: "Sun, in the same sort of firm, drained soil you would use for onions from seed. The RHS wants a warm, sunny, free-draining site, and says onions also grow in a large container, at least 45 cm wide and deep, if the ground is too damp.",
+    spacing: "About 10 cm apart, in rows about 25 cm apart, with the tip just showing. The RHS range is 10 to 15 cm in the row, 20 to 30 cm between rows; wider spacing gives larger bulbs.",
+    care: "Plant sets sold for planting, with the pointed tip just showing, about 2 cm deep, and water them in. Net the bed, or use biodegradable fleece, until the sets have rooted, or birds tug them out. Overwintering or Japanese sets are the autumn planting, and they suit milder, well-drained gardens. Heat-treated sets, sold for spring, greatly reduce the risk of bolting. Keep the row weeded by hand so you do not nick the bulbs. If a flower stem appears, pinch it out; a bolted bulb will not store well.",
+    watering: [
+      "The RHS says to water in a long dry spell, especially early on while the roots are forming, and to stop once the bulbs have swollen in mid-summer. Watering a spring-planted crop after mid-summer can mean the bulbs store less well. Try not to wet the leaves, which can encourage fungal disease.",
+    ],
     problems: [
       "Birds pull newly planted sets.",
-      "White rot and downy mildew, as with onions from seed.",
-      "Bolting, especially after a check to growth.",
+      "White rot and downy mildew, as with onions from seed, especially in damp ground or poor store conditions.",
+      "Bolting, especially after a check to growth or a cold spell in spring. Heat-treated sets reduce the risk.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant spring onion sets in March or April. In milder southern gardens, overwintering or Japanese sets go in during September and October, for an earlier crop in June or July. Push each set in so the tip just shows, about 10 cm apart, and net the bed until they root. Avoid autumn planting on heavy, wet soil, or the sets can rot. Northern planting in this list is spring only.",
+    sections: [
+      {
+        heading: "Autumn or spring?",
+        paragraphs: [
+          "The RHS grows onions from sets in spring, and sometimes in autumn. The autumn planting is a limited range, usually sold as overwintering or Japanese onions, for an earlier crop. In this site's list, those sets go in during September and October in milder gardens in the south. Northern planting is spring only: March and April, the same window as spring sets in the south.",
+          "The RHS says to avoid autumn planting if the soil is heavy and stays wet in winter, because the sets are likely to rot. In that case you can start sets in modules in a cool, bright place and plant them out in spring, which still gives them a head start. A large container, at least 45 cm wide and deep, in a sunny spot, is another option on damp ground.",
+        ],
+      },
+      {
+        heading: "Harvest and storage",
+        paragraphs: [
+          "The RHS says autumn-planted sets are ready in June and July, and spring-planted sets from July to October. Yellowing, toppling foliage is the sign they are maturing. Harvest before the leaves die down completely, and lift carefully so the bulbs are not bruised. The RHS no longer recommends bending the tops over or lifting the bulbs to break the roots.",
+          "Dry them for about two weeks in sun on a rack, or in a greenhouse or shed if the weather is damp, until the skins are papery. Store in a single layer in trays or nets, or plaited and hung, in a light, cool, dry, airy place — not in the dark, which encourages sprouting. The RHS says autumn-planted onions will keep until early winter; spring-planted or seed-raised onions can last until well into the following spring.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow onions", href: "https://www.rhs.org.uk/vegetables/onions/grow-your-own" },
     ],
   },
   garlic: {
-    position: "Sun and well-drained soil. Wet winter ground rots the cloves.",
-    spacing: "About 15 cm apart, in rows about 30 cm apart. Cover the clove with about 2 to 3 cm of soil, point upwards.",
-    care: "Plant cloves sold for planting, not bulbs from a food shop, which may be a poor type for the UK climate or carry disease. Keep the bed weeded. Lift when the leaves yellow, and dry the bulbs.",
+    position: "Sun and well-drained soil. Wet winter ground rots the cloves and can bring disease. If the ground stays heavy and wet, the RHS says to start cloves in modules in autumn and plant them out in spring, or to grow them in a pot at least 25 cm deep.",
+    spacing: "About 15 cm apart, in rows about 30 cm apart. Cover the clove with about 2.5 cm of soil, point upwards, flat end down.",
+    care: "Plant cloves sold for planting, not bulbs from a food shop, which the RHS says may be a poor type for the UK climate or carry disease. Most varieties need a cold spell of about one to two months at 0–10°C to form a good bulb, which is why autumn is the usual start. Split the bulb into cloves only when you are ready to plant. Net the row if birds pull the cloves. Keep the bed weeded by hand, water in a dry spell in spring and early summer, and snip off any flower stem. Lift when the leaves yellow, and dry the bulbs.",
+    watering: [
+      "The RHS says to water in dry spells in spring and early summer to help the bulbs size up, and to stop once the bulbs are large and well formed, because extra water then can lead to rotting. Yellowing leaves are the sign they have reached that stage. Try not to wet the foliage.",
+    ],
     problems: [
       "White rot and rust.",
-      "Cloves rotting in wet soil.",
-      "Small bulbs if they went in late or spent the winter in deep shade.",
+      "Cloves rotting in wet soil, especially after an autumn planting on heavy ground.",
+      "Small bulbs, or bulbs that do not divide into cloves, if they missed a proper cold spell or went in late.",
+      "Split bulbs if they are lifted late, and green cloves if they were planted too shallow.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Autumn is the usual time to plant garlic in the UK, from October, using cloves sold for planting, point up, in workable, well-drained soil. Planting can continue through winter where the ground is not frozen or waterlogged. In the north, January is not in this list; February and March still work if autumn passed you by. Lift when the leaves turn yellow, and dry the bulbs before you store them.",
+    sections: [
+      {
+        heading: "Hardneck or softneck, and supermarket bulbs",
+        paragraphs: [
+          "The RHS describes two main types. Hardneck varieties have fewer, larger cloves and a stronger flavour, store for about four to six months, and are more likely to send up a flower stem. Softneck varieties have smaller, tighter cloves, store for longer, and are less likely to bolt except in poor conditions. The RHS says an autumn-planted softneck can keep well into the following winter, and a spring-planted one until the middle of the following spring.",
+          "Use named cloves sold for planting. The RHS does not recommend planting garlic from a supermarket, because it may be a poor match for the British climate and can introduce disease. Elephant garlic is often sold with garlic, but the RHS says it is more closely related to leeks, with a milder flavour, and is best planted in October.",
+        ],
+      },
+      {
+        heading: "Harvest and storage",
+        paragraphs: [
+          "The RHS says to lift garlic when the leaves have turned yellow, and not to delay, because late-lifted bulbs tend to open and store for less time. Autumn-planted garlic is ready from late spring to early summer; spring-planted garlic from mid-summer to early autumn. Ease the bulbs out with a fork and handle them gently.",
+          "Dry them in a single layer in the sun, or in a well-ventilated greenhouse or shed, for two to four weeks, until the foliage is dry and rustling. Then store in a cool, dry place. The RHS says garlic can usually be stored for several months: hardneck types for about four to six months, softneck types for longer, sometimes up to a year.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow garlic", href: "https://www.rhs.org.uk/vegetables/garlic/grow-your-own" },
     ],
   },
   shallots: {
@@ -208,13 +263,34 @@ const care: Record<string, CropCare> = {
     ],
   },
   "early-potatoes": {
-    position: "Sun, in soil you can draw up around the stems.",
+    position: "Sun, in soil you can draw up around the stems. Earthing up protects early shoots from frost and keeps developing tubers in the dark, so they do not turn green.",
     spacing: "About 30 cm apart, in rows about 60 cm apart, in a trench about 15 cm deep.",
-    care: "Stand the tubers in a light, frost-free place to chit before planting. Cover young shoots if a frost is forecast, and earth up the stems as they grow. Lift once the plants flower if you want small new potatoes.",
+    care: "Buy tubers sold as seed potatoes, not a leftover bag from the kitchen. Stand them in a light, frost-free place to chit before planting. The RHS says chitting is worthwhile with early varieties, to get an earlier crop, and takes four to six weeks. Cover young shoots if a frost is forecast, and earth up the stems as they grow. Lift once the plants flower if you want small new potatoes.",
     problems: [
       "Frost blackens the shoots.",
       "Slugs hole the tubers.",
       "Blight is less often a problem than on maincrops, because earlies are usually up before it spreads, but a wet early summer can still bring it.",
+    ],
+    lastReviewed: "2026-11-30",
+    quickAnswer:
+      "Plant early potatoes in March or April in the UK, later in the north, after chitting the tubers in a light, frost-free place. In this list the south window is March and April; the north starts in April. The RHS says chitting is worthwhile for earlies and takes four to six weeks. Earth up the stems, cover shoots if frost is forecast, and lift when the plants flower if you want small new potatoes.",
+    sections: [
+      {
+        heading: "Chitting and when to plant",
+        paragraphs: [
+          "Earlies are divided into first and second earlies, which are the new-potato types, as opposed to maincrops. The chitting potatoes guide follows the RHS: start first and second earlies in late January in milder areas, and up to early March in colder spots, then plant into workable ground. In this site's list, early potatoes go in during March and April in the south, and in April in the north. Wait if the soil is still frozen or sodden.",
+          "Chitting is not compulsory, but the RHS says it is worthwhile for earlies. Stand seed potatoes rose-end up in a light, frost-free place until the sprouts are about two to three centimetres long. The same guide explains why there is no real advantage to chitting maincrops.",
+        ],
+      },
+      {
+        heading: "Harvest",
+        paragraphs: [
+          "In this list the harvest window is June and July in the south, and July and August in the north. Lift once the plants flower if you want small new potatoes, taking a few from the side of the ridge if you want the plant to keep growing. Cover any tubers that have worked to the surface, because light turns them green.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "RHS: How to grow potatoes", href: "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own" },
     ],
   },
   "maincrop-potatoes": {
@@ -686,13 +762,37 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
   if (crop.slug === "onion-sets") {
     faqs.unshift({
       q: "When should I plant onion sets in autumn in the UK?",
-      a: "In milder gardens in the south, overwintering sets go in during September and October. That autumn planting is left out of the northern months in this list. If the autumn window has passed, wait and plant spring sets from March. Use sets sold for planting, with the tip just showing, and net the bed until they have rooted, or birds tug them out.",
+      a: "In milder gardens in the south, overwintering or Japanese sets go in during September and October, for an earlier crop in June or July. That autumn planting is left out of the northern months in this list. If the autumn window has passed, or the soil is heavy and wet, wait and plant spring sets from March. Use sets sold for planting, with the tip just showing, and net the bed until they have rooted, or birds tug them out.",
+    });
+    faqs.push({
+      q: "What is the difference between autumn and spring onion sets?",
+      a: "Autumn, or overwintering, sets are a limited range, often sold as Japanese onions, and they give an earlier harvest in June and July. The RHS says they store only until early winter. Spring sets go in during March or April and are ready from July to October; those bulbs can last until well into the following spring if they are dried and stored in a light, airy place.",
+    });
+    faqs.push({
+      q: "Should I buy heat-treated onion sets?",
+      a: "Sets are more prone to bolting than onions from seed. The RHS says using heat-treated sets, which are sold for spring planting, greatly reduces that risk. If a flower stem still appears, pinch it out so the plant's energy stays in the bulb.",
+    });
+    faqs.push({
+      q: "When do I harvest onion sets, and how do I store them?",
+      a: "The RHS says to lift when the foliage yellows and starts to topple, before it dies down completely, and no longer recommends bending the tops over. Dry the bulbs for about two weeks, then store them in a single layer in a light, cool, dry place, not in the dark.",
     });
   }
   if (crop.slug === "garlic") {
     faqs.unshift({
       q: "When is the best time to plant garlic in the UK?",
       a: "Autumn is the usual start: October and November in both regions. In the south, planting can continue through December, January and February if the soil is workable. In the north, January is not in this list; February and March still work if autumn passed you by. Use cloves sold for planting, point up, and do not plant into frozen or waterlogged ground.",
+    });
+    faqs.push({
+      q: "Can I plant supermarket garlic?",
+      a: "The RHS does not recommend it. Cloves from a food shop may be a poor type for the UK climate and can introduce disease. Use named cloves sold for planting.",
+    });
+    faqs.push({
+      q: "When do I harvest garlic, and how do I store it?",
+      a: "Lift when the leaves have turned yellow. The RHS says autumn-planted garlic is ready from late spring to early summer, and spring-planted garlic from mid-summer to early autumn. Dry the bulbs for two to four weeks, then store them in a cool, dry place. Hardneck types keep for about four to six months; softneck types can keep longer.",
+    });
+    faqs.push({
+      q: "What if my soil is heavy and wet in winter?",
+      a: "Do not plant cloves into waterlogged ground. The RHS says to start them in modules in autumn, keep them somewhere cool and sheltered, and plant them out in spring, or to grow them in a pot at least 25 cm deep.",
     });
   }
   if (crop.slug === "shallots") {
@@ -711,6 +811,20 @@ export function cropFaqs(crop: Crop): { q: string; a: string }[] {
     faqs.unshift({
       q: "When should I sow broad beans in autumn in the UK?",
       a: "In the south, October and November, using a hardy type, if the soil is workable. In the north, October is the autumn outdoor month in this list; November is not. If the ground is sodden, wait for the spring window rather than sowing into mud. The garlic and broad beans over winter guide sets out the same months.",
+    });
+  }
+  if (crop.slug === "early-potatoes") {
+    faqs.unshift({
+      q: "When should I plant early potatoes in the UK?",
+      a: "In this list, March or April in the south, and April in the north, once the ground is workable. Chit the tubers first in a light, frost-free place. The RHS says chitting is worthwhile for earlies and takes four to six weeks. Cover the shoots if a late frost is forecast.",
+    });
+    faqs.push({
+      q: "Do I have to chit early potatoes?",
+      a: "It is not compulsory, but the RHS says it is worthwhile with early varieties, to get an earlier crop, and that there is no real advantage to chitting maincrops. The method is in the chitting potatoes guide.",
+    });
+    faqs.push({
+      q: "When can I lift new potatoes?",
+      a: "Lift once the plants flower if you want small new potatoes. In this list the harvest window is June and July in the south, and July and August in the north.",
     });
   }
   if (crop.slug === "rhubarb") {

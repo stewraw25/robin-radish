@@ -23,6 +23,7 @@ import {
 } from "@/lib/crops";
 import { getGuide } from "@/lib/guides";
 import { articleJsonLd } from "@/lib/schema";
+import { QuickAnswer, LastReviewed } from "@/components/quick-answer";
 import { pageMeta } from "@/lib/seo";
 import { EVERGREEN_DATE } from "@/lib/site";
 
@@ -88,7 +89,14 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           <PrintGuideButton className="mt-0.5 shrink-0" />
         </div>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{crop.note}</p>
+        {care.lastReviewed ? <LastReviewed date={care.lastReviewed} /> : null}
       </header>
+
+      {care.quickAnswer ? (
+        <QuickAnswer>
+          <p>{care.quickAnswer}</p>
+        </QuickAnswer>
+      ) : null}
 
       <section className="mt-8">
         <h2 className="font-heading text-2xl">{title}</h2>
@@ -150,6 +158,17 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
         <p className="leading-relaxed">{care.spacing}</p>
         <p className="leading-relaxed">{care.care}</p>
       </section>
+
+      {care.sections?.map((section) => (
+        <section key={section.heading} className="mt-10 space-y-3">
+          <h2 className="font-heading text-2xl">{section.heading}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph} className="leading-relaxed">
+              {paragraph}
+            </p>
+          ))}
+        </section>
+      ))}
 
       {care.watering && care.watering.length > 0 ? (
         <section className="mt-10 space-y-3">
@@ -251,6 +270,21 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
         </section>
       ) : null}
 
+      {care.sources && care.sources.length > 0 ? (
+        <section className="mt-10 space-y-3">
+          <h2 className="font-heading text-2xl">Sources</h2>
+          <ul className="list-disc space-y-1 pl-5 text-sm">
+            {care.sources.map((source) => (
+              <li key={source.href}>
+                <a href={source.href} className="font-medium underline decoration-soil/60 underline-offset-2" rel="noreferrer">
+                  {source.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
       <FaqList faqs={faqs} />
       <JsonLd
         data={articleJsonLd({
@@ -258,6 +292,7 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           description: crop.note,
           path,
           datePublished: EVERGREEN_DATE,
+          dateModified: care.lastReviewed,
         })}
       />
     </article>
