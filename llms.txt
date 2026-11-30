@@ -175,5 +175,6 @@
 
 ## Optional
 - [About](https://robinandradish.co.uk/about/)
+- [Editorial policy](https://robinandradish.co.uk/editorial-policy/): how guides are researched and which official sources are used
 - [Affiliate disclosure](https://robinandradish.co.uk/disclosure/)
 - [Contact](https://robinandradish.co.uk/contact/)

@@ -101,6 +101,13 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/editorial-policy/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/editorial-policy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/editorial-policy/" />
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/disclosure/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/disclosure/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/disclosure/" />
