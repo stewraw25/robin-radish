@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { BirdIdentifier } from "@/components/bird-identifier";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";

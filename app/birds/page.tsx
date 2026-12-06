@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { QuickAnswer, LastReviewed } from "@/components/quick-answer";

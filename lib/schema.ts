@@ -32,7 +32,6 @@ export function articleJsonLd({
   dateModified?: string;
   inLanguage?: "en-GB" | "en-IE";
 }) {
-  const site = getSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -44,12 +43,12 @@ export function articleJsonLd({
     author: {
       "@type": "Organization",
       name: SITE_NAME,
-      url: site,
+      url: absoluteUrl("/"),
     },
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,
-      url: site,
+      url: absoluteUrl("/"),
     },
     mainEntityOfPage: absoluteUrl(path),
   };
@@ -68,24 +67,22 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
 }
 
 export function organizationJsonLd() {
-  const site = getSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: SITE_NAME,
-    url: site,
+    url: absoluteUrl("/"),
     description:
       "A UK garden guide about growing food at home and feeding garden birds.",
   };
 }
 
 export function websiteJsonLd() {
-  const site = getSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: SITE_NAME,
-    url: site,
+    url: absoluteUrl("/"),
     description:
       "Grow-your-own food and garden bird feeding for UK gardens, with a weekly jobs note, a sowing planner, and plain guides.",
     inLanguage: "en-GB",
@@ -167,7 +164,7 @@ export function productJsonLd({
       seller: {
         "@type": "Organization",
         name: SITE_NAME,
-        url: site,
+        url: absoluteUrl("/"),
       },
     },
   };

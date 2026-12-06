@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CATEGORY_LABELS, getGuides, type GuideCategory } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";

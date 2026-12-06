@@ -1,7 +1,7 @@
 import { statSync } from "node:fs";
 import path from "node:path";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { Breadcrumbs } from "@/components/breadcrumbs";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { ShopLink } from "@/components/shop-link";
 import { affiliateUrl, isShopHref } from "@/lib/affiliates";
 import type { Block, Inline } from "@/lib/markdown";

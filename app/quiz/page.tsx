@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdQuiz } from "@/components/bird-quiz";
 import { Breadcrumbs } from "@/components/breadcrumbs";

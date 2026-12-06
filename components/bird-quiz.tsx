@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { useRef, useState } from "react";
 import { ShopLink } from "@/components/shop-link";
 import { Button } from "@/components/ui/button";

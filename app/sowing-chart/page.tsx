@@ -1,7 +1,7 @@
 import { statSync } from "node:fs";
 import path from "node:path";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { OtherPrintLink, PrintProductDetails } from "@/components/print-product-details";
 import { buttonVariants } from "@/components/ui/button";

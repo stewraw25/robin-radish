@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { buttonVariants } from "@/components/ui/button";
 import { pageMeta } from "@/lib/seo";
 import { cn } from "@/lib/utils";

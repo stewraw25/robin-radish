@@ -1,3 +1,5 @@
+import { pagePath } from "@/lib/site";
+
 export type Inline =
   | { type: "text"; text: string }
   | { type: "strong"; text: string }
@@ -21,7 +23,11 @@ export function parseInlines(source: string): Inline[] {
     const index = match.index ?? 0;
     if (index > cursor) inlines.push({ type: "text", text: source.slice(cursor, index) });
     if (match[2]) inlines.push({ type: "strong", text: match[2] });
-    else inlines.push({ type: "link", text: match[4], href: match[5] });
+    else {
+      const href = match[5];
+      const internal = href.startsWith("/") || href.startsWith("https://robinandradish.co.uk");
+      inlines.push({ type: "link", text: match[4], href: internal ? pagePath(href) : href });
+    }
     cursor = index + match[0].length;
   }
   if (cursor < source.length) inlines.push({ type: "text", text: source.slice(cursor) });

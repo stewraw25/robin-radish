@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Separator } from "@/components/ui/separator";
 
 const columns = [

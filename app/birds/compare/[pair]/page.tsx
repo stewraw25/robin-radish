@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";

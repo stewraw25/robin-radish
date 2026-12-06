@@ -3,7 +3,7 @@ import { Fraunces, Source_Sans_3 } from "next/font/google";
 import { JsonLd } from "@/components/json-ld";
 import { SiteChrome } from "@/components/site-chrome";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/schema";
-import { getMetadataBase, getSiteUrl, SITE_NAME } from "@/lib/site";
+import { absoluteUrl, getMetadataBase, SITE_NAME } from "@/lib/site";
 import "./globals.css";
 
 const sourceSans = Source_Sans_3({
@@ -18,8 +18,6 @@ const fraunces = Fraunces({
   weight: ["500", "600", "700"],
 });
 
-const siteUrl = getSiteUrl();
-
 export const metadata: Metadata = {
   metadataBase: getMetadataBase(),
   title: {
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
   description:
     "A UK garden guide for growing food at home and feeding garden birds, with a weekly jobs note, a sowing planner and plain starter guides.",
   applicationName: SITE_NAME,
-  authors: [{ name: SITE_NAME, url: siteUrl }],
+  authors: [{ name: SITE_NAME, url: absoluteUrl("/") }],
   creator: SITE_NAME,
   openGraph: {
     siteName: SITE_NAME,

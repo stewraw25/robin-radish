@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { EtsyBuyLink } from "@/components/etsy-buy-link";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";

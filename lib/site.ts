@@ -20,12 +20,45 @@ export function getSiteUrl(): string {
   return DEFAULT_SITE_URL;
 }
 
+/**
+ * Path or same-origin URL for a directory page, always with a trailing slash.
+ * File URLs such as .pdf, .xml and .png are left unchanged. External URLs
+ * are left unchanged. Use this for hrefs, breadcrumbs and other page links
+ * so a later content build cannot reintroduce the no-slash form.
+ */
+export function pagePath(path: string): string {
+  const raw = path.trim();
+  if (!raw) return "/";
+  if (/^(#|mailto:|tel:|javascript:|data:)/i.test(raw)) return raw;
+
+  if (/^https?:\/\//i.test(raw)) {
+    let url: URL;
+    try {
+      url = new URL(raw);
+    } catch {
+      return raw;
+    }
+    const origin = getSiteUrl();
+    if (url.origin !== origin) return raw;
+    const next = pagePath(`${url.pathname}${url.search}${url.hash}`);
+    return `${origin}${next}`;
+  }
+
+  const match = raw.match(/^([^?#]*)(\?[^#]*)?(#.*)?$/);
+  const pathname = match?.[1] ?? raw;
+  const search = match?.[2] ?? "";
+  const hash = match?.[3] ?? "";
+  const prefixed = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  if (prefixed !== "/" && /\.[a-z0-9]+$/i.test(prefixed)) {
+    return `${prefixed}${search}${hash}`;
+  }
+  const slashed = prefixed.endsWith("/") ? prefixed : `${prefixed}/`;
+  return `${slashed}${search}${hash}`;
+}
+
 export function absoluteUrl(path: string): string {
-  const site = getSiteUrl();
-  if (path === "/" || path === "") return `${site}/`;
-  const normalized = path.startsWith("/") ? path : `/${path}`;
-  if (/\.[a-z0-9]+$/i.test(normalized)) return `${site}${normalized}`;
-  return `${site}${normalized.endsWith("/") ? normalized : `${normalized}/`}`;
+  if (/^https?:\/\//i.test(path)) return pagePath(path);
+  return `${getSiteUrl()}${pagePath(path === "" ? "/" : path)}`;
 }
 
 /** Origin only, so Next can prefix basePath onto relative metadata URLs. */

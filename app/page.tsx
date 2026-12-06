@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { JsonLd } from "@/components/json-ld";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { crops, type Crop } from "@/lib/crops";
 import { pageMeta } from "@/lib/seo";

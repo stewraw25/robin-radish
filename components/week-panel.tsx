@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import type { GardenWeek, WeekTask } from "@/lib/weeks";
 import { weekRangeLabel } from "@/lib/dates";
 

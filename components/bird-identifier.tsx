@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { useMemo, useState } from "react";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Button } from "@/components/ui/button";

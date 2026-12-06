@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PrintGuideButton } from "@/components/print-guide-button";
 import { MONTHS, REGION_NOTE } from "@/lib/crops";

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { EtsyBuyLink } from "@/components/etsy-buy-link";
 import { buttonVariants } from "@/components/ui/button";
 import type { PrintProduct } from "@/lib/prints";

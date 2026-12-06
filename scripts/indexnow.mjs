@@ -12,6 +12,16 @@ const HOST = 'robinandradish.co.uk';
 const KEY = '74e089b9624a1531d2c804e482a0b70a';
 const SITE = `https://${HOST}`;
 
+function pageUrl(input) {
+  const raw = input.startsWith('http') ? input : `${SITE}${input.startsWith('/') ? input : '/' + input}`;
+  const url = new URL(raw);
+  if (url.origin === SITE && url.pathname !== '/' && !/\.[a-z0-9]+$/i.test(url.pathname) && !url.pathname.endsWith('/')) {
+    url.pathname = `${url.pathname}/`;
+  }
+  if (url.origin === SITE && url.pathname === '') url.pathname = '/';
+  return url.toString();
+}
+
 async function sitemapUrls() {
   const res = await fetch(`${SITE}/sitemap.xml`);
   if (!res.ok) throw new Error(`sitemap.xml returned ${res.status}`);
@@ -20,7 +30,7 @@ async function sitemapUrls() {
 }
 
 const args = process.argv.slice(2);
-const urlList = args.length ? args.map((p) => (p.startsWith('http') ? p : `${SITE}${p.startsWith('/') ? p : '/' + p}`)) : await sitemapUrls();
+const urlList = args.length ? args.map((p) => pageUrl(p)) : await sitemapUrls();
 
 const keyCheck = await fetch(`${SITE}/${KEY}.txt`);
 if (!keyCheck.ok || (await keyCheck.text()).trim() !== KEY) {
