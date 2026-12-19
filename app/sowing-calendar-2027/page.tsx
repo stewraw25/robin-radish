@@ -5,6 +5,7 @@ import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { EtsyBuyLink } from "@/components/etsy-buy-link";
 import { OtherPrintLink, PrintProductDetails } from "@/components/print-product-details";
 import { PrintGuideButton } from "@/components/print-guide-button";
 import { ShopList } from "@/components/shop-list";
@@ -44,7 +45,7 @@ function fileSize(file: string): string {
 export const metadata = pageMeta({
   title: "2027 UK vegetable sowing calendar",
   description:
-    "A 2027 UK vegetable growing and sowing calendar: A3 wire-bound, with moon phases and botanical prints. £24.99, free UK postage, made to order.",
+    "2027 UK gardening and vegetable seed sowing calendar: A3 wire-bound allotment calendar, plus a free printable PDF. £24.99 with free UK postage.",
   path: "/sowing-calendar-2027",
   imageFile: product.ogImage,
   imageAlt: product.cardImage.alt,
@@ -71,6 +72,14 @@ const faqs = [
     q: "Is this a 2027 growing calendar?",
     a: "Yes. It is a UK vegetable sowing calendar for 2027, which is also a growing calendar for those crops. It is not a farming calendar.",
   },
+  {
+    q: "Can I use it as a 2027 allotment calendar?",
+    a: "Yes. The sowing months, garden jobs and south and north lists are written for allotments as well as kitchen gardens, so it works as a 2027 allotment calendar or gardener's calendar. Dates are typical for a UK year, not a forecast for one plot.",
+  },
+  {
+    q: "Is there a printable seed sowing calendar for the UK?",
+    a: "Yes. The full A3 calendar PDF and the A4 March sample further down this page are free to download and print at home. They use the same artwork and sowing information as the printed A3 wire-bound calendar.",
+  },
 ];
 
 export default function SowingCalendarPage() {
@@ -92,7 +101,7 @@ export default function SowingCalendarPage() {
           <PrintGuideButton className="mt-0.5 shrink-0" />
         </div>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-          A 2027 sowing calendar for UK vegetable gardens and allotments. Each month has its own botanical drawing, and the date squares carry sowing dates, moon phases and garden jobs. Crop months follow the same south and north lists as the{" "}
+          A 2027 gardening and sowing calendar for UK vegetable gardens and allotments. Each month has its own botanical drawing, and the date squares carry sowing dates, moon phases and garden jobs. Crop months follow the same south and north lists as the{" "}
           <Link href="/planner" className="underline decoration-soil/60 underline-offset-2">
             sowing planner
           </Link>
@@ -160,6 +169,18 @@ export default function SowingCalendarPage() {
           />
           <figcaption className="px-4 py-3 text-sm text-muted-foreground">Artwork: Robin & Radish. Cover from the free digital calendar PDF. A drawing, not a photograph.</figcaption>
         </figure>
+      </section>
+
+      <section className="mt-10 rounded-xl border border-border bg-card p-5 print:hidden" aria-labelledby="calendar-buy-heading">
+        <h2 id="calendar-buy-heading" className="font-heading text-2xl">
+          Get the printed 2027 calendar
+        </h2>
+        <p className="mt-3 leading-relaxed text-muted-foreground">
+          The printed edition is the A3 wire-bound calendar on 250gsm silk, made to order and sold on Etsy for {product.priceLabel}, with {product.postage.toLowerCase()}.
+        </p>
+        <div className="mt-4">
+          <EtsyBuyLink product={product} />
+        </div>
       </section>
 
       <section className="mt-10 space-y-4 print:hidden">

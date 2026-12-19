@@ -36,6 +36,17 @@ export default function ThisWeekPage() {
         </div>
       )}
       <div className="mx-auto w-full max-w-5xl space-y-8 px-4 py-10 sm:px-6">
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          Planning the months ahead? The{" "}
+          <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            2027 sowing calendar
+          </Link>{" "}
+          sets out the sowing months for UK vegetable gardens and allotments, and the{" "}
+          <Link href="/planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            sowing planner
+          </Link>{" "}
+          lets you check a crop by month.
+        </p>
         {weeks.length > 1 ? (
           <section>
             <h2 className="font-heading text-2xl">Other weeks</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -54,6 +55,17 @@ export default async function WeekPage({ params }: { params: Promise<Params> }) 
       </div>
       <WeekPanel week={week} live={isWithinWeek(week.weekOf, londonToday())} heading="h1" />
       <div className="mx-auto w-full max-w-5xl space-y-4 px-4 py-10 sm:px-6 print:hidden">
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          Planning the months ahead? The{" "}
+          <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            2027 sowing calendar
+          </Link>{" "}
+          sets out the sowing months for UK vegetable gardens and allotments, and the{" "}
+          <Link href="/planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            sowing planner
+          </Link>{" "}
+          lets you check a crop by month.
+        </p>
         <h2 className="font-heading text-2xl">If you need to buy seed or food</h2>
         <AffiliateNotice />
         <AmazonSearchList ids={["vegetable-seeds", "sunflower-hearts"]} />
