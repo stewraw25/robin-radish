@@ -852,6 +852,22 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/this-week/2026-12-21/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/this-week/2026-12-21/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/this-week/2026-12-21/" />
+<lastmod>2026-12-21</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/this-week/2026-12-14/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/this-week/2026-12-14/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/this-week/2026-12-14/" />
+<lastmod>2026-12-14</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/this-week/2026-12-07/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/this-week/2026-12-07/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/this-week/2026-12-07/" />
@@ -1224,6 +1240,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/water-for-garden-birds/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/water-for-garden-birds/" />
 <lastmod>2026-11-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/" />
+<lastmod>2026-12-19</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
