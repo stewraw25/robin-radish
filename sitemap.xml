@@ -37,6 +37,13 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/free-sowing-checklist/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/free-sowing-checklist/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/free-sowing-checklist/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/this-week/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/this-week/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/this-week/" />
@@ -1256,6 +1263,46 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/hungry-gap/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/hungry-gap/" />
 <lastmod>2026-11-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/fruit-tree-and-soft-fruit-pruning/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/fruit-tree-and-soft-fruit-pruning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/fruit-tree-and-soft-fruit-pruning/" />
+<lastmod>2026-12-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/organic-allotment-pests-and-wildlife-garden/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/organic-allotment-pests-and-wildlife-garden/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/organic-allotment-pests-and-wildlife-garden/" />
+<lastmod>2026-12-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/patio-balcony-and-container-veg-uk/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/patio-balcony-and-container-veg-uk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/patio-balcony-and-container-veg-uk/" />
+<lastmod>2026-12-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/seed-starting-propagation-and-cuttings-uk/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/seed-starting-propagation-and-cuttings-uk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/seed-starting-propagation-and-cuttings-uk/" />
+<lastmod>2026-12-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/unheated-greenhouse-and-polytunnel-sowing/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/unheated-greenhouse-and-polytunnel-sowing/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/unheated-greenhouse-and-polytunnel-sowing/" />
+<lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
