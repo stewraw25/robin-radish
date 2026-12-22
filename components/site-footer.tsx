@@ -9,6 +9,7 @@ const columns = [
       { href: "/shop", label: "Shop: print calendar and wall chart" },
       { href: "/sowing-calendar-2027", label: "Sowing calendar 2027" },
       { href: "/sowing-chart", label: "Sowing wall chart" },
+      { href: "/free-sowing-checklist", label: "Free monthly sowing checklist (PDF)" },
       { href: "/this-week", label: "This week in the garden" },
       { href: "/what-to-sow", label: "What to sow by month" },
       { href: "/grow", label: "Vegetables and herbs" },
