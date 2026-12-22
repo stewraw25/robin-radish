@@ -2,7 +2,8 @@ import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { PrintProductGrid } from "@/components/print-product-card";
-import { printProducts } from "@/lib/prints";
+import { buttonVariants } from "@/components/ui/button";
+import { comingSoonPrints, ETSY_SHOP_URL, printProducts, withEtsyUtm } from "@/lib/prints";
 import { pageMeta } from "@/lib/seo";
 
 const description =
@@ -68,6 +69,77 @@ export default function ShopPage() {
       <div className="mt-10">
         <PrintProductGrid products={printProducts} />
       </div>
+            <section className="mt-14 border-t border-border pt-10" aria-labelledby="coming-soon-heading">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold text-robin">Next in the studio</p>
+          <h2 id="coming-soon-heading" className="mt-1 font-heading text-3xl">
+            Coming soon from Robin &amp; Radish
+          </h2>
+          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+            We are preparing three more UK gardening and kitchen prints for our Etsy shop. Prices and buy buttons will only go live once each print proof has been checked.
+          </p>
+        </div>
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
+          {comingSoonPrints.map((item) => (
+            <div
+              key={item.id}
+              className="flex flex-col justify-between rounded-xl border border-border bg-card p-5"
+            >
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wide text-robin">
+                  {item.format}
+                </p>
+                <h3 className="mt-2 font-heading text-xl leading-snug">{item.name}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {item.summary}
+                </p>
+                <ul className="mt-4 space-y-1.5 text-sm text-muted-foreground">
+                  {item.highlights.map((point) => (
+                    <li key={point} className="flex gap-2">
+                      <span aria-hidden="true" className="text-robin">·</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <p className="mt-5 inline-flex w-fit items-center rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground">
+                Coming soon — not yet listed
+              </p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-8 rounded-xl border border-border bg-muted/40 p-6">
+          <h3 className="font-heading text-xl">Get launch updates &amp; free printable sowing sheets</h3>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+            We do not run a separate mailing list yet. The quickest way to hear when the cut-flower calendar, dateless seasonal kitchen calendar and growing planner pack go live is to follow our Etsy shop directly — Etsy notifies followers when new prints are listed. In the meantime, you can download the free printable A3 PDFs from our{" "}
+            <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+              2027 sowing calendar
+            </Link>{" "}
+            and{" "}
+            <Link href="/sowing-chart" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+              evergreen wall chart
+            </Link>{" "}
+            pages.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <a
+              href={withEtsyUtm(ETSY_SHOP_URL, "shop-coming-soon-follow")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={buttonVariants({ size: "lg" })}
+            >
+              Follow RobinRadishPrints on Etsy
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            <Link
+              href="/sowing-calendar-2027"
+              className={buttonVariants({ size: "lg", variant: "outline" })}
+            >
+              See the 2027 calendar &amp; free PDF
+            </Link>
+          </div>
+        </div>
+      </section>
       <FaqList faqs={faqs} />
     </article>
   );

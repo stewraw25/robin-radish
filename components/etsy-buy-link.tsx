@@ -1,12 +1,14 @@
 import { buttonVariants } from "@/components/ui/button";
-import { isLiveEtsyUrl, type PrintProduct } from "@/lib/prints";
+import { isLiveEtsyUrl, withEtsyUtm, type PrintProduct } from "@/lib/prints";
 import { cn } from "@/lib/utils";
 
 export function EtsyBuyLink({
   product,
+  campaign,
   className,
 }: {
   product: PrintProduct;
+  campaign?: string;
   className?: string;
 }) {
   const live = isLiveEtsyUrl(product.etsyUrl);
@@ -29,7 +31,7 @@ export function EtsyBuyLink({
 
   return (
     <a
-      href={product.etsyUrl}
+      href={withEtsyUtm(product.etsyUrl, campaign ?? product.id)}
       className={cn(buttonVariants({ size: "lg" }), "h-11 px-5 text-base", className)}
       rel="noopener noreferrer"
       target="_blank"

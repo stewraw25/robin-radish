@@ -3,6 +3,7 @@
  * Buy links use the live listing URLs below.
  */
 
+export const ETSY_SHOP_URL = "https://www.etsy.com/uk/shop/RobinRadishPrints";
 export const ETSY_CALENDAR_URL =
   "https://www.etsy.com/uk/listing/4627843571/2027-uk-vegetable-sowing-calendar-a3";
 export const ETSY_CHART_URL =
@@ -35,6 +36,65 @@ export type PrintProduct = {
   summary: string;
   facts: string[];
 };
+
+export function withEtsyUtm(url: string, campaign: string): string {
+  try {
+    const parsed = new URL(url);
+    parsed.searchParams.set("utm_source", "robinandradish");
+    parsed.searchParams.set("utm_medium", "site");
+    parsed.searchParams.set("utm_campaign", campaign);
+    return parsed.toString();
+  } catch {
+    return url;
+  }
+}
+
+export type ComingSoonPrint = {
+  id: string;
+  name: string;
+  format: string;
+  summary: string;
+  highlights: string[];
+};
+
+export const comingSoonPrints: ComingSoonPrint[] = [
+  {
+    id: "cut-flower-calendar-2027",
+    name: "2027 UK Cut Flower & Flower Garden Sowing Calendar",
+    format: "A3 wall calendar · Coming soon",
+    summary:
+      "Month-by-month UK flower sowing, hardening off, pinching and cutting notes for borders, cutting patches and allotments.",
+    highlights: [
+      "Written for UK frost dates and seasons",
+      "Matches the botanical style of our vegetable calendar",
+      "Pricing and Etsy link will be added once the print proof is signed off",
+    ],
+  },
+  {
+    id: "seasonal-fruit-veg-kitchen-calendar",
+    name: "Dateless UK Seasonal Fruit & Veg Kitchen Calendar",
+    format: "Evergreen wall calendar · Coming soon",
+    summary:
+      "A reusable, undated month-by-month guide to what British fruit and vegetables are in season across the year — built to hang in the kitchen every year.",
+    highlights: [
+      "No year printed on the pages — reuse it every season",
+      "UK-grown seasonal produce month by month",
+      "Pricing and Etsy link will be added at launch",
+    ],
+  },
+  {
+    id: "uk-growing-planner-pack",
+    name: "UK Growing Planner Pack",
+    format: "Undated planner sheets · Coming soon",
+    summary:
+      "Non-dated planning sheets for allotment and kitchen-garden plots: bed layouts, seed inventory, sowing logs and harvest notes you can start in any month.",
+    highlights: [
+      "Undated layout so no pages are wasted",
+      "Built for UK crop rotation and succession sowing",
+      "Pricing and Etsy link will be added at launch",
+    ],
+  },
+];
 
 export function isLiveEtsyUrl(url: string): boolean {
   try {
