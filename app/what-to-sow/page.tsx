@@ -53,6 +53,10 @@ export default function WhatToSowIndex() {
           Sowing wall chart
         </Link>
         <span className="text-muted-foreground"> · </span>
+        <Link href="/free-sowing-checklist" className="font-medium underline decoration-soil/60 underline-offset-2">
+          Free A4 sowing checklist (PDF)
+        </Link>
+        <span className="text-muted-foreground"> · </span>
         <Link href="/shop" className="font-medium underline decoration-soil/60 underline-offset-2">
           Shop
         </Link>

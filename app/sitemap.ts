@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/shop", priority: 0.9, changeFrequency: "monthly" },
     { path: "/sowing-calendar-2027", priority: 0.9, changeFrequency: "monthly" },
     { path: "/sowing-chart", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/free-sowing-checklist", priority: 0.8, changeFrequency: "monthly" },
     { path: "/this-week", priority: 0.9, changeFrequency: "weekly" },
     { path: "/what-to-sow", priority: 0.8, changeFrequency: "monthly" },
     { path: "/grow", priority: 0.7, changeFrequency: "monthly" },
