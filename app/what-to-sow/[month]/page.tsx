@@ -244,6 +244,15 @@ function MonthReading({ month }: { month: number }) {
       { href: "/guides/feeder-hygiene", label: "Cleaning feeders" },
     );
   }
+  if ([1, 2, 3, 4, 5, 8, 9].includes(month)) {
+    links.push({ href: "/guides/unheated-greenhouse-and-polytunnel-sowing", label: "UK unheated greenhouse and polytunnel sowing guide" });
+  }
+  if ([6, 7, 8, 11, 12, 1, 2, 3].includes(month)) {
+    links.push({ href: "/guides/fruit-tree-and-soft-fruit-pruning", label: "UK fruit tree and soft fruit pruning guide" });
+  }
+  if ([3, 4, 5, 6, 7, 8, 9].includes(month)) {
+    links.push({ href: "/guides/organic-allotment-pests-and-wildlife-garden", label: "UK organic allotment pest and wildlife garden guide" });
+  }
   if (links.length === 0) return null;
   return (
     <p className="mt-4 max-w-3xl text-sm leading-relaxed">

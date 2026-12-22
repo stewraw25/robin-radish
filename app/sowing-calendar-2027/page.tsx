@@ -156,7 +156,11 @@ export default function SowingCalendarPage() {
           <Link href="/guides/successional-sowing" className="underline decoration-soil/60 underline-offset-2">
             sowing little and often
           </Link>
-          <span className="text-muted-foreground"> use the same months.</span>
+          <span className="text-muted-foreground"> use the same months. For sowing under glass, see the </span>
+          <Link href="/guides/unheated-greenhouse-and-polytunnel-sowing" className="underline decoration-soil/60 underline-offset-2">
+            unheated greenhouse and polytunnel sowing guide
+          </Link>
+          <span className="text-muted-foreground">.</span>
         </p>
         <figure className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
