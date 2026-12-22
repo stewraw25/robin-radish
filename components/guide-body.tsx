@@ -67,6 +67,46 @@ export function GuideBody({ blocks }: { blocks: Block[] }) {
             </ul>
           );
         }
+        if (block.type === "table") {
+          return (
+            <div
+              key={index}
+              className="overflow-x-auto rounded-xl border border-border focus-visible:outline-2 focus-visible:outline-offset-2"
+              tabIndex={0}
+              role="region"
+              aria-label="Table"
+            >
+              <table className="w-full min-w-[36rem] border-collapse text-left text-sm leading-relaxed">
+                <thead className="bg-muted/60">
+                  <tr>
+                    {block.header.map((cell, cellIndex) => (
+                      <th key={cellIndex} scope="col" className="border-b border-border px-3 py-2 align-bottom font-semibold text-foreground">
+                        <RichText inlines={cell} />
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, rowIndex) => (
+                    <tr key={rowIndex} className="border-b border-border last:border-b-0">
+                      {row.map((cell, cellIndex) =>
+                        cellIndex === 0 ? (
+                          <th key={cellIndex} scope="row" className="px-3 py-2 align-top font-semibold text-foreground">
+                            <RichText inlines={cell} />
+                          </th>
+                        ) : (
+                          <td key={cellIndex} className="px-3 py-2 align-top">
+                            <RichText inlines={cell} />
+                          </td>
+                        ),
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
         return (
           <ol key={index} className="list-decimal space-y-2 pl-5">
             {block.items.map((item, itemIndex) => (

@@ -160,6 +160,14 @@ export default function SowingCalendarPage() {
           <Link href="/guides/unheated-greenhouse-and-polytunnel-sowing" className="underline decoration-soil/60 underline-offset-2">
             unheated greenhouse and polytunnel sowing guide
           </Link>
+          <span className="text-muted-foreground">. For raising seedlings and cuttings, see the </span>
+          <Link href="/guides/seed-starting-propagation-and-cuttings-uk" className="underline decoration-soil/60 underline-offset-2">
+            UK seed starting, propagation and cuttings guide
+          </Link>
+          <span className="text-muted-foreground">, and for pots and balconies, the </span>
+          <Link href="/guides/patio-balcony-and-container-veg-uk" className="underline decoration-soil/60 underline-offset-2">
+            UK patio, balcony and container veg guide
+          </Link>
           <span className="text-muted-foreground">.</span>
         </p>
         <figure className="overflow-hidden rounded-xl border border-border bg-card">
