@@ -8,6 +8,7 @@ import { GuideBody } from "@/components/guide-body";
 import { JsonLd } from "@/components/json-ld";
 import { formatLongDate } from "@/lib/dates";
 import { getGuide, getGuides } from "@/lib/guides";
+import { ETSY_CALENDAR_URL, withEtsyUtm } from "@/lib/prints";
 import { articleJsonLd, faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE } from "@/lib/site";
@@ -63,6 +64,42 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </div>
       ) : null}
       <GuideBody blocks={guide.blocks} />
+            <aside className="mt-10 rounded-xl border border-border bg-muted/40 p-6" aria-label="Robin & Radish sowing prints">
+        <p className="text-xs font-semibold uppercase tracking-wide text-robin">Robin &amp; Radish prints</p>
+        <h2 className="mt-1 font-heading text-2xl">Keep UK sowing months on your wall</h2>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          See our{" "}
+          <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            2027 UK Vegetable Sowing Calendar
+          </Link>{" "}
+          (with a free printable A3 PDF) or browse the{" "}
+          <Link href="/sowing-chart" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            evergreen A3 sowing wall chart
+          </Link>{" "}
+          and upcoming prints in our{" "}
+          <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            print shop
+          </Link>
+          .
+        </p>
+        <div className="mt-4 flex flex-wrap gap-3 text-sm">
+          <a
+            href={withEtsyUtm(ETSY_CALENDAR_URL, "guide-" + guide.slug)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center rounded-md bg-primary px-4 py-2 font-medium text-primary-foreground hover:opacity-90"
+          >
+            Buy the 2027 calendar on Etsy · £24.99
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <Link
+            href="/shop"
+            className="inline-flex items-center rounded-md border border-border bg-background px-4 py-2 font-medium text-foreground hover:bg-muted"
+          >
+            View all prints &amp; coming soon
+          </Link>
+        </div>
+      </aside>
       {others.length > 0 ? (
         <aside className="mt-12 border-t border-border pt-6">
           <h2 className="font-heading text-xl">More guides</h2>
