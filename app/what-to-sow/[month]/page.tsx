@@ -253,6 +253,12 @@ function MonthReading({ month }: { month: number }) {
   if ([3, 4, 5, 6, 7, 8, 9].includes(month)) {
     links.push({ href: "/guides/organic-allotment-pests-and-wildlife-garden", label: "UK organic allotment pest and wildlife garden guide" });
   }
+  if ([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].includes(month)) {
+    links.push({ href: "/guides/seed-starting-propagation-and-cuttings-uk", label: "UK seed starting, propagation and cuttings guide" });
+  }
+  if ([3, 4, 5, 6, 7, 8, 9].includes(month)) {
+    links.push({ href: "/guides/patio-balcony-and-container-veg-uk", label: "UK patio, balcony and container veg guide" });
+  }
   if (links.length === 0) return null;
   return (
     <p className="mt-4 max-w-3xl text-sm leading-relaxed">

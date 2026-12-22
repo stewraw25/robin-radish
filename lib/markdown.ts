@@ -10,7 +10,8 @@ export type Block =
   | { type: "h3"; text: string }
   | { type: "p"; inlines: Inline[] }
   | { type: "ul"; items: Inline[][] }
-  | { type: "ol"; items: Inline[][] };
+  | { type: "ol"; items: Inline[][] }
+  | { type: "table"; header: Inline[][]; rows: Inline[][][] };
 
 export type Faq = { q: string; a: string };
 
@@ -51,6 +52,17 @@ export function splitFrontmatter(raw: string): { data: Record<string, string>; b
     data[line.slice(0, idx).trim()] = line.slice(idx + 1).trim();
   }
   return { data, body: text.slice(end + 5).trim() };
+}
+
+function splitRow(line: string): string[] {
+  const trimmed = line.trim().replace(/^\|/, "").replace(/\|$/, "");
+  return trimmed.split("|").map((cell) => cell.trim());
+}
+
+function isTableStart(lines: string[], index: number): boolean {
+  const line = lines[index]?.trim() ?? "";
+  const next = lines[index + 1]?.trim() ?? "";
+  return line.startsWith("|") && /^\|[\s:|-]+\|$/.test(next) && next.includes("-");
 }
 
 export function parseMarkdown(body: string): { blocks: Block[]; faqs: Faq[] } {
@@ -125,12 +137,27 @@ export function parseMarkdown(body: string): { blocks: Block[]; faqs: Faq[] } {
       continue;
     }
 
+    if (isTableStart(lines, index)) {
+      const header = splitRow(lines[index]).map((cell) => parseInlines(cell));
+      index += 2;
+      const rows: Inline[][][] = [];
+      while (index < lines.length && lines[index].trim().startsWith("|")) {
+        const cells = splitRow(lines[index]).map((cell) => parseInlines(cell));
+        while (cells.length < header.length) cells.push([]);
+        rows.push(cells.slice(0, header.length));
+        index += 1;
+      }
+      blocks.push({ type: "table", header, rows });
+      continue;
+    }
+
     const paragraph: string[] = [];
     while (
       index < lines.length &&
       lines[index].trim() &&
       !lines[index].trim().startsWith("#") &&
       !lines[index].trim().startsWith("- ") &&
+      !lines[index].trim().startsWith("|") &&
       !/^\d+\.\s+/.test(lines[index].trim())
     ) {
       paragraph.push(lines[index].trim());
@@ -145,7 +172,14 @@ export function parseMarkdown(body: string): { blocks: Block[]; faqs: Faq[] } {
 
 export function blockHasShopLink(blocks: Block[], isShop: (href: string) => boolean): boolean {
   for (const block of blocks) {
-    const groups = block.type === "p" ? [block.inlines] : block.type === "ul" || block.type === "ol" ? block.items : [];
+    const groups =
+      block.type === "p"
+        ? [block.inlines]
+        : block.type === "ul" || block.type === "ol"
+          ? block.items
+          : block.type === "table"
+            ? [block.header, ...block.rows].flat()
+            : [];
     for (const inlines of groups) {
       for (const inline of inlines) {
         if (inline.type === "link" && isShop(inline.href)) return true;
