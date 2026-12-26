@@ -113,9 +113,9 @@ export default function HomePage() {
 
       {upcoming.length > 0 ? (
         <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
-          <h2 className="font-heading text-2xl">Late November and early December</h2>
+          <h2 className="font-heading text-2xl">Coming weeks</h2>
           <p className="mt-2 max-w-3xl text-muted-foreground">
-            The note above is this week. These are the next ones, each on its own dates, for the turn into December.
+            The note above is this week. These are the next ones, each on its own dates.
           </p>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {upcoming.map((item) => (

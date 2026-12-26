@@ -33,15 +33,19 @@ export function formatLongDate(iso: string): string {
   }).format(parseISODate(iso));
 }
 
-/** Monday–Sunday label, for example "16–22 November 2026". */
+/** Monday–Sunday label, for example "16–22 November 2026", or "28 December 2026 – 3 January 2027" across a new year. */
 export function weekRangeLabel(weekOf: string): string {
   const start = parseISODate(weekOf);
   const end = parseISODate(addDays(weekOf, 6));
   const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", timeZone: "UTC" });
   const month = new Intl.DateTimeFormat("en-GB", { month: "long", timeZone: "UTC" });
   const year = start.getUTCFullYear();
+  const endYear = end.getUTCFullYear();
   if (start.getUTCMonth() === end.getUTCMonth()) {
     return `${day.format(start)}–${day.format(end)} ${month.format(start)} ${year}`;
+  }
+  if (year !== endYear) {
+    return `${day.format(start)} ${month.format(start)} ${year} – ${day.format(end)} ${month.format(end)} ${endYear}`;
   }
   return `${day.format(start)} ${month.format(start)} – ${day.format(end)} ${month.format(end)} ${year}`;
 }

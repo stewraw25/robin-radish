@@ -1,6 +1,6 @@
 import Link from "@/components/app-link";
 import type { GardenWeek, WeekTask } from "@/lib/weeks";
-import { weekRangeLabel } from "@/lib/dates";
+import { addDays, londonToday, weekRangeLabel } from "@/lib/dates";
 
 function TaskList({ tasks }: { tasks: WeekTask[] }) {
   return (
@@ -47,7 +47,7 @@ export function WeekPanel({
           </>
         )}
         <p className="mt-3 max-w-3xl text-base leading-relaxed text-primary-foreground/90">{week.intro}</p>
-        {live ? null : (
+        {live || londonToday() <= addDays(week.weekOf, 6) ? null : (
           <p className="mt-4 max-w-3xl rounded-lg bg-background/15 px-3 py-2 text-sm">
             This is the latest note on the site, and it covers an earlier week.
           </p>
