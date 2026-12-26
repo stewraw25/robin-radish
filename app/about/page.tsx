@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE } from "@/lib/site";
@@ -14,7 +15,8 @@ export default function AboutPage() {
     <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "About", path: "/about" }]} />
       <h1 className="font-heading text-4xl">About</h1>
-      <div className="mt-6 space-y-4 leading-relaxed">
+      <PageBanner kind="robin-blossom" />
+      <div className="mt-6 space-y-4 rounded-2xl border border-[#d5e8c4] bg-card p-5 leading-relaxed shadow-sm sm:p-7">
         <p>
           Robin & Radish is a UK garden guide with two subjects that usually live on different websites: growing food, and feeding garden birds. The weekly note covers both, because that is how a lot of gardens actually get used.
         </p>

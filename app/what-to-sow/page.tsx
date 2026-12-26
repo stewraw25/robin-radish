@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PrintGuideButton } from "@/components/print-guide-button";
@@ -30,6 +31,7 @@ export default function WhatToSowIndex() {
         </p>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{REGION_NOTE}</p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
       <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {MONTHS.map((month) => (
           <li key={month.slug}>

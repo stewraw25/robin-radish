@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
 
@@ -87,6 +88,7 @@ export default function StartHerePage() {
           Robin & Radish is a UK notebook for two jobs: growing food, and feeding garden birds. You do not need to read it from the top. Use the planner or the quiz, then open the page for the crop or the bird you actually have.
         </p>
       </header>
+      <PageBanner kind="robin-reeds" />
       <div className="mt-10 space-y-10">
         {groups.map((group) => (
           <section key={group.title}>

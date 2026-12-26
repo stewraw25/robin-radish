@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE, getContactEmail, SITE_NAME } from "@/lib/site";
@@ -15,6 +16,7 @@ export default function EditorialPolicyPage() {
     <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Editorial policy", path: "/editorial-policy" }]} />
       <h1 className="font-heading text-4xl">Editorial policy</h1>
+      <PageBanner kind="robin-blossom" />
       <p className="mt-3 text-sm text-muted-foreground">30 November 2026</p>
       <div className="mt-6 space-y-4 leading-relaxed">
         <p>

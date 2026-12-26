@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { QuickAnswer, LastReviewed } from "@/components/quick-answer";
@@ -146,6 +147,7 @@ export default function BirdsIndex() {
           </Link>
         </p>
       </header>
+      <PageBanner kind="robin-blossom" />
       {BIRD_GROUPS.map((group) => (
         <section key={group.title} className="mt-10">
           <h2 className="font-heading text-2xl">{group.title}</h2>

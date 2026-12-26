@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { PageBanner } from "@/components/page-banner";
 import path from "node:path";
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
@@ -114,6 +115,7 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         <h1 className="mt-1 font-heading text-4xl sm:text-5xl">{pair.title}</h1>
         <p className="mt-3 text-lg text-muted-foreground">{pair.intro}</p>
       </header>
+      <PageBanner kind="robin-blossom" />
 
       <div className={`mt-8 grid gap-3 ${pair.subjects.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
         {pair.subjects.map((subject, index) => (

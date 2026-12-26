@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { BirdIdentifier } from "@/components/bird-identifier";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
@@ -38,6 +39,7 @@ export default function IdentifyBirdPage() {
           .
         </p>
       </header>
+      <PageBanner kind="robin-blossom" />
       <BirdIdentifier />
       <noscript>
         <p className="mt-6 text-sm">

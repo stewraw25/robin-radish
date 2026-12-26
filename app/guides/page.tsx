@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CATEGORY_LABELS, getGuides, type GuideCategory } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";
@@ -22,6 +23,7 @@ export default function GuidesPage() {
           Short, evergreen notes for a UK garden. They stay put while the weekly jobs change. Written by Robin & Radish. No product scores.
         </p>
       </header>
+      <PageBanner kind="kale" />
       {order.map((category) => (
         <section key={category} className="mb-10">
           <h2 className="font-heading text-2xl">{CATEGORY_LABELS[category]}</h2>

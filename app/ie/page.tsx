@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PrintGuideButton } from "@/components/print-guide-button";
@@ -52,6 +53,7 @@ export default function IrelandPage() {
           This is the first country note outside Britain. The crop months on the rest of the site are UK ranges. Ireland does not have its own month for each crop here.
         </p>
       </header>
+      <PageBanner kind="robin-reeds" />
 
       <div className="mt-8 space-y-4 leading-relaxed">
         <p>{REGION_NOTE}</p>

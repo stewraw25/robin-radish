@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdQuiz } from "@/components/bird-quiz";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -71,6 +72,7 @@ export default function QuizPage() {
           </Link>.
         </p>
       </header>
+      <PageBanner kind="robin-blossom" />
       <div className="mb-6">
         <AffiliateNotice />
       </div>

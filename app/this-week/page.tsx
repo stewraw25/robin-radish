@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PrintGuideButton } from "@/components/print-guide-button";
@@ -35,6 +36,9 @@ export default function ThisWeekPage() {
           <p className="mt-3 text-muted-foreground">There is no weekly note yet.</p>
         </div>
       )}
+      <div className="mx-auto w-full max-w-5xl px-4 sm:px-6">
+        <PageBanner kind="robin-reeds" />
+      </div>
       <div className="mx-auto w-full max-w-5xl space-y-8 px-4 py-10 sm:px-6">
         <p className="text-sm leading-relaxed text-muted-foreground">
           Planning the months ahead? The{" "}

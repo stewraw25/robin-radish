@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -85,6 +86,7 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
         </div>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{note.intro}</p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
 
       <figure className="mt-6 max-w-3xl overflow-hidden rounded-xl border border-border bg-card">
         {/* A plain img so phones get the 768px plate; next/image cannot build a srcset for a static export. */}

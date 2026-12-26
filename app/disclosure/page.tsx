@@ -1,4 +1,5 @@
 import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { pageMeta } from "@/lib/seo";
 
@@ -13,6 +14,7 @@ export default function DisclosurePage() {
     <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Affiliate disclosure", path: "/disclosure" }]} />
       <h1 className="font-heading text-4xl">Affiliate disclosure</h1>
+      <PageBanner kind="robin-blossom" />
       <AffiliateDisclosure />
     </div>
   );
