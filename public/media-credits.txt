@@ -1,0 +1,57 @@
+Robin & Radish homepage hero video: media credits
+=================================================
+
+The homepage hero video (public/hero/hero-wildlife.mp4, hero-wildlife.webm and
+hero-poster.webp / hero-poster.jpg) is edited from real stock footage. No
+AI-generated footage is used and no text is burned into the video. The clips
+were trimmed, scaled to 1280x720, joined with short crossfades and re-encoded
+for the web, with the audio removed.
+
+Clips, in order of appearance:
+
+1. European robin singing in reeds
+   Source:  https://commons.wikimedia.org/wiki/File:European_robin_singing_in_reeds_01.webm
+   Author:  Alexis Lours
+   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+   Changes: trimmed, scaled, crossfaded, audio removed, re-encoded.
+
+2. European robin perched on a twig
+   Source:  https://pixabay.com/videos/robin-bird-nature-animal-wildlife-333808/
+   Author:  Jacko-007
+   Licence: Pixabay Content License
+            https://pixabay.com/service/license-summary/
+   Changes: trimmed, scaled, crossfaded, re-encoded.
+
+3. Blue tit feeding at a wooden bird feeder
+   Source:  https://pixabay.com/videos/blue-tit-bird-the-manger-nature-21790/
+   Author:  federicomaderno
+   Licence: Pixabay Content License
+            https://pixabay.com/service/license-summary/
+   Changes: trimmed, scaled, crossfaded, re-encoded.
+
+4. Blackbird eating an apple in an apple tree
+   Source:  https://pixabay.com/videos/bird-blackbird-branches-tree-240405/
+   Author:  Scapal
+   Licence: Pixabay Content License
+            https://pixabay.com/service/license-summary/
+   Changes: trimmed, scaled, crossfaded, re-encoded.
+
+5. Closeup of plants in a vegetable garden (romaine lettuce)
+   Source:  https://mixkit.co/free-stock-video/closeup-of-plants-in-a-vegetable-garden-999/
+   Author:  joshjanssen
+   Licence: Mixkit Stock Video Free License
+            https://mixkit.co/license/#videoFree
+   Changes: trimmed, scaled, crossfaded, re-encoded.
+
+6. Watering red and green lettuce in a vegetable bed
+   Source:  https://pixabay.com/videos/lettuce-garden-water-field-crop-227915/
+   Author:  santorihan
+   Licence: Pixabay Content License
+            https://pixabay.com/service/license-summary/
+   Changes: trimmed, scaled, crossfaded, re-encoded.
+
+Product videos (public/video/)
+------------------------------
+The product videos on the product pages and shop cards are Robin & Radish's
+own mockup videos, made from our own artwork and mockups.

@@ -2,6 +2,7 @@ import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { PrintProductGrid } from "@/components/print-product-card";
+import { ProductVideo, type ProductVideoId } from "@/components/product-video";
 import { buttonVariants } from "@/components/ui/button";
 import { comingSoonPrints, ETSY_SHOP_URL, printProducts, withEtsyUtm } from "@/lib/prints";
 import { pageMeta } from "@/lib/seo";
@@ -35,6 +36,13 @@ const faqs = [
     a: "No. The wall chart has no year on it, so it can be used in any season. The wire-bound calendar is the 2027 edition.",
   },
 ];
+
+/** Product videos for the prints that do not have their own page yet. */
+const comingSoonVideos: Record<string, ProductVideoId> = {
+  "cut-flower-calendar-2027": "cut-flower-calendar",
+  "seasonal-fruit-veg-kitchen-calendar": "perpetual-calendar",
+  "uk-growing-planner-pack": "growing-planner",
+};
 
 export default function ShopPage() {
   return (
@@ -102,6 +110,14 @@ export default function ShopPage() {
                   ))}
                 </ul>
               </div>
+              {comingSoonVideos[item.id] ? (
+                <ProductVideo
+                  id={comingSoonVideos[item.id]}
+                  headingLevel="h3"
+                  showHeading={false}
+                  className="mt-5"
+                />
+              ) : null}
               <p className="mt-5 inline-flex w-fit items-center rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground">
                 Coming soon — not yet listed
               </p>
