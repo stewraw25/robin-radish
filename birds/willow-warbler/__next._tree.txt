@@ -1,4 +1,4 @@
 :HL["/_next/static/media/692df4da22e71021-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ddcc54618477386d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/css/d2c791e1c310ab15.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"birds","param":null,"prefetchHints":0,"slots":{"children":{"name":"species","param":{"type":"d","key":"willow-warbler","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"rEyM-CCesnM6W1GFrEB8s"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"birds","param":null,"prefetchHints":0,"slots":{"children":{"name":"species","param":{"type":"d","key":"willow-warbler","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"EToU1NsGfoyj7wzJjfTIs"}
