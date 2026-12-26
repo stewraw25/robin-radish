@@ -1,12 +1,14 @@
+import Image from "next/image";
 import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
+import { FeaturedProductsSection } from "@/components/featured-products";
+import { HeroSection } from "@/components/hero-section";
 import { JsonLd } from "@/components/json-ld";
-import { FeederMark, RadishMark, RobinMark, TrayMark } from "@/components/marks";
 import { AmazonSearchList } from "@/components/amazon-search-list";
-import { PrintProductGrid } from "@/components/print-product-card";
 import { ShopList } from "@/components/shop-list";
-import { WeekPanel } from "@/components/week-panel";
+import { SowingCalendarFaq } from "@/components/sowing-calendar-faq";
+import { WeekPanelVisual } from "@/components/week-panel-visual";
 import { buttonVariants } from "@/components/ui/button";
 import { birds } from "@/lib/birds";
 import { MONTHS } from "@/lib/crops";
@@ -16,13 +18,14 @@ import { monthNotes } from "@/lib/month-notes";
 import { faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { printProducts } from "@/lib/prints";
+import { publicAsset } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
 
 export const metadata = pageMeta({
   title: "Robin & Radish | Grow food and feed garden birds",
   description:
-    "A UK garden guide for growing vegetables and herbs at home and feeding garden birds. Weekly jobs, a sowing planner and starter guides.",
+    "A UK garden guide for growing vegetables and herbs at home and feeding garden birds. Weekly jobs, a sowing planner, 2027 printed calendar and starter guides.",
   path: "/",
   absoluteTitle: true,
 });
@@ -54,55 +57,11 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="mx-auto grid w-full max-w-5xl items-center gap-8 px-4 py-12 sm:px-6 sm:py-16 md:grid-cols-[1.3fr_0.7fr]">
-        <div className="min-w-0">
-          <p className="text-sm font-semibold text-robin">UK gardens</p>
-          <h1 className="mt-2 font-heading text-4xl leading-tight sm:text-5xl">Grow food. Feed the birds.</h1>
-          <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Robin & Radish is one notebook for both jobs: what to sow and pick, and what to put in the feeder. Written for ordinary UK plots, not show gardens.
-          </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <Link href="/this-week" className={cn(buttonVariants({ size: "lg" }), "h-11 px-5 text-base")}>
-              This week in the garden
-            </Link>
-            <Link href="/planner" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
-              Open the sowing planner
-            </Link>
-            <Link href="/what-to-sow" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
-              What to sow by month
-            </Link>
-            <Link href="/sowing-calendar-2027" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
-              2027 sowing calendar
-            </Link>
-            <Link href="/shop" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-5 text-base")}>
-              Shop prints
-            </Link>
-          </div>
-          <p className="mt-4 text-sm">
-            <Link href="/start-here" className="font-medium underline decoration-soil/60 underline-offset-2">
-              Start here
-            </Link>
-            <span className="text-muted-foreground"> if you want the short path through the planner, the quiz and the first guides. The calendar and wall chart use the same months, and printed copies are in the shop.</span>
-          </p>
-          <aside className="mt-6 max-w-xl rounded-xl border border-border bg-card px-4 py-3 text-sm">
-            <p className="font-medium text-foreground">Gardening outside the UK?</p>
-            <p className="mt-1 leading-relaxed text-muted-foreground">
-              <Link href="/ie" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
-                Ireland
-              </Link>{" "}
-              is the first note: how the UK south and north ranges read from there. More countries are coming.
-            </p>
-          </aside>
-        </div>
-        <div className="flex flex-wrap items-end justify-center gap-2 rounded-3xl border border-border bg-card px-4 py-6 sm:px-6 sm:py-8" aria-hidden="true">
-          <TrayMark className="h-16 w-20 sm:h-24 sm:w-28" />
-          <RobinMark className="h-16 w-20 sm:h-24 sm:w-28" />
-          <RadishMark className="h-20 w-14 sm:h-28 sm:w-20" />
-          <FeederMark className="h-20 w-14 sm:h-28 sm:w-20" />
-        </div>
-      </section>
+      {/* Hero with video background and product showcase */}
+      <HeroSection />
 
-      {week ? <WeekPanel week={week} live={weekIsLive(week)} /> : (
+      {/* This week in the garden - visual panel */}
+      {week ? <WeekPanelVisual week={week} live={weekIsLive(week)} /> : (
         <section className="bg-primary px-4 py-12 text-primary-foreground">
           <div className="mx-auto max-w-5xl">
             <h2 className="font-heading text-3xl">This week in the garden</h2>
@@ -111,18 +70,19 @@ export default function HomePage() {
         </section>
       )}
 
+      {/* Upcoming weeks */}
       {upcoming.length > 0 ? (
-        <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+        <section className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6">
           <h2 className="font-heading text-2xl">Coming weeks</h2>
           <p className="mt-2 max-w-3xl text-muted-foreground">
             The note above is this week. These are the next ones, each on its own dates.
           </p>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2">
             {upcoming.map((item) => (
               <li key={item.weekOf}>
-                <Link href={`/this-week/${item.weekOf}`} className="block h-full rounded-xl border border-border bg-card p-4 hover:border-primary">
-                  <span className="font-heading text-lg">{weekRangeLabel(item.weekOf)}</span>
-                  <span className="mt-1 block text-sm text-muted-foreground">{item.title}. {item.intro}</span>
+                <Link href={`/this-week/${item.weekOf}`} className="group block h-full rounded-xl border border-border bg-card p-5 transition-shadow hover:shadow-md">
+                  <span className="font-heading text-lg group-hover:text-primary">{weekRangeLabel(item.weekOf)}</span>
+                  <span className="mt-2 block text-sm text-muted-foreground">{item.title}. {item.intro}</span>
                 </Link>
               </li>
             ))}
@@ -130,110 +90,137 @@ export default function HomePage() {
         </section>
       ) : null}
 
+      {/* Featured products - Calendar and Chart */}
+      <FeaturedProductsSection products={printProducts} />
+
+      {/* What to sow by month - visual grid */}
+      <section className="bg-muted/30 py-12">
+        <div className="mx-auto w-full max-w-5xl px-4 sm:px-6">
+          <div className="flex items-end justify-between gap-4">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-wide text-robin">Plan your plot</p>
+              <h2 className="mt-1 font-heading text-3xl">What to sow by month</h2>
+            </div>
+            <Link href="/what-to-sow" className="hidden text-sm font-medium underline decoration-soil/60 underline-offset-2 hover:decoration-soil sm:block">
+              All months
+            </Link>
+          </div>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            Sow indoors, sow outdoors, plant and harvest windows for common UK vegetables and herbs.
+          </p>
+          <ul className="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+            {MONTHS.map((month) => {
+              const current = month.value === monthNumber;
+              return (
+                <li key={month.slug}>
+                  <Link
+                    href={`/what-to-sow/${month.slug}`}
+                    className={cn(
+                      "group block h-full rounded-xl border bg-card p-3 text-center transition-all hover:shadow-md",
+                      current ? "border-primary ring-2 ring-primary/20" : "border-border hover:border-primary/50",
+                    )}
+                    aria-current={current ? "date" : undefined}
+                  >
+                    <span className="block font-heading text-lg group-hover:text-primary">{month.label.slice(0, 3)}</span>
+                    {current && <span className="mt-1 block text-xs font-semibold text-robin">Now</span>}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="mt-6 text-center sm:hidden">
+            <Link href="/what-to-sow" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
+              See all months
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* Two tools section - redesigned */}
       <section className="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6">
-        <h2 className="font-heading text-3xl">Two tools</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          <article className="rounded-xl border border-border bg-card p-5">
-            <h3 className="font-heading text-2xl">Sowing planner</h3>
-            <p className="mt-2 text-muted-foreground">
+        <h2 className="font-heading text-3xl">Two free tools</h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
+          Interactive planners to help you pick what to grow and what to feed.
+        </p>
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
+          <article className="relative overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-leaf/5 to-transparent p-6">
+            <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-leaf/10 blur-2xl" aria-hidden="true" />
+            <h3 className="relative font-heading text-2xl">Sowing planner</h3>
+            <p className="relative mt-2 text-muted-foreground">
               Pick a month, and the north or the south of the UK if you want. See what to sow indoors, sow outdoors, plant and harvest from a list of common vegetables and herbs.
             </p>
-            <Link href="/planner" className={cn(buttonVariants({ variant: "secondary" }), "mt-4 h-10 px-4")}>
+            <Link href="/planner" className={cn(buttonVariants({ variant: "secondary" }), "relative mt-5 h-10 px-5")}>
               Plan a month
             </Link>
           </article>
-          <article className="rounded-xl border border-border bg-card p-5">
-            <h3 className="font-heading text-2xl">Bird food quiz</h3>
-            <p className="mt-2 text-muted-foreground">
+          <article className="relative overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-robin/5 to-transparent p-6">
+            <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-robin/10 blur-2xl" aria-hidden="true" />
+            <h3 className="relative font-heading text-2xl">Bird food quiz</h3>
+            <p className="relative mt-2 text-muted-foreground">
               A few questions about the birds you see, your feeder, how many foods you want to keep, and whether squirrels visit. You get a short list with plain reasons.
             </p>
-            <Link href="/quiz" className={cn(buttonVariants({ variant: "secondary" }), "mt-4 h-10 px-4")}>
+            <Link href="/quiz" className={cn(buttonVariants({ variant: "secondary" }), "relative mt-5 h-10 px-5")}>
               Take the quiz
             </Link>
           </article>
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-5xl px-4 pb-8 sm:px-6">
-        <div className="flex items-end justify-between gap-4">
-          <h2 className="font-heading text-3xl">Print calendar and wall chart</h2>
-          <Link href="/shop" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
-            Shop
-          </Link>
-        </div>
-        <p className="mt-3 max-w-3xl text-muted-foreground">
-          A 2027 A3 wire-bound vegetable sowing calendar at £24.99, and an evergreen A3 sowing and growing wall chart at £18.99. Both have free UK postage and are made to order. Pictures are mockups, not photographs.
-        </p>
-        <div className="mt-6">
-          <PrintProductGrid products={printProducts} />
-        </div>
-      </section>
-
-      <section className="mx-auto w-full max-w-5xl px-4 pb-4 sm:px-6">
-        <div className="flex items-end justify-between gap-4">
-          <h2 className="font-heading text-3xl">What to sow by month</h2>
-          <Link href="/what-to-sow" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
-            All months
-          </Link>
-        </div>
-        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-          {MONTHS.map((month) => {
-            const current = month.value === monthNumber;
-            return (
-              <li key={month.slug}>
-                <Link
-                  href={`/what-to-sow/${month.slug}`}
-                  className={cn(
-                    "block h-full rounded-xl border bg-card p-3 hover:border-primary",
-                    current ? "border-primary" : "border-border",
-                  )}
-                  aria-current={current ? "date" : undefined}
-                >
-                  <span className="font-heading text-lg">{month.label}</span>
-                  {current ? <span className="mt-1 block text-xs font-semibold text-robin">This month</span> : null}
-                  <span className="mt-1 block text-sm text-muted-foreground">{monthNotes[month.value]?.hook}</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
+      {/* Garden birds with images */}
       <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
         <div className="flex items-end justify-between gap-4">
-          <h2 className="font-heading text-3xl">Garden birds</h2>
-          <Link href="/birds" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-wide text-robin">Wildlife</p>
+            <h2 className="mt-1 font-heading text-3xl">Garden birds</h2>
+          </div>
+          <Link href="/birds" className="text-sm font-medium underline decoration-soil/60 underline-offset-2 hover:decoration-soil">
             All {birds.length} birds
           </Link>
         </div>
-        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <p className="mt-2 max-w-2xl text-muted-foreground">
+          Common UK garden birds, what they eat, and how to identify them.
+        </p>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {featuredBirds.map((bird) => (
             <li key={bird.slug}>
-              <div className="h-full rounded-xl border border-border bg-card p-3 hover:border-primary">
+              <article className="group h-full overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-md">
                 <Link href={`/birds/${bird.slug}`} className="block">
-                  <BirdPhoto slug={bird.slug} imageOnly className="aspect-[4/3] w-full" />
-                  <span className="mt-2 block font-heading text-lg">{bird.name}</span>
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <BirdPhoto slug={bird.slug} imageOnly className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-heading text-lg group-hover:text-primary">{bird.name}</h3>
+                  </div>
                 </Link>
-                <BirdPhotoCredit slug={bird.slug} className="mt-1" />
-              </div>
+                <div className="border-t border-border px-4 py-2">
+                  <BirdPhotoCredit slug={bird.slug} className="text-xs" />
+                </div>
+              </article>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mx-auto w-full max-w-5xl px-4 pb-4 sm:px-6">
+      {/* Starter guides - visual cards */}
+      <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
         <div className="flex items-end justify-between gap-4">
-          <h2 className="font-heading text-3xl">Starter guides</h2>
-          <Link href="/guides" className="text-sm font-medium underline decoration-soil/60 underline-offset-2">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-wide text-robin">Learn</p>
+            <h2 className="mt-1 font-heading text-3xl">Starter guides</h2>
+          </div>
+          <Link href="/guides" className="text-sm font-medium underline decoration-soil/60 underline-offset-2 hover:decoration-soil">
             All guides
           </Link>
         </div>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
+          Plain guides for new gardeners and bird feeders. Each one answers one question without padding.
+        </p>
         <ul className="mt-6 grid gap-4 sm:grid-cols-2">
           {guides.map((guide) => (
             <li key={guide.slug}>
-              <Link href={`/guides/${guide.slug}`} className="block h-full rounded-xl border border-border bg-card p-5 hover:border-primary">
-                <p className="text-xs font-semibold uppercase tracking-wide text-soil">{CATEGORY_LABELS[guide.category]}</p>
-                <h3 className="mt-2 font-heading text-xl">{guide.title}</h3>
+              <Link href={`/guides/${guide.slug}`} className="group block h-full rounded-xl border border-border bg-card p-5 transition-shadow hover:shadow-md">
+                <p className="text-xs font-semibold uppercase tracking-wide text-robin">{CATEGORY_LABELS[guide.category]}</p>
+                <h3 className="mt-2 font-heading text-xl group-hover:text-primary">{guide.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{guide.description}</p>
               </Link>
             </li>
@@ -241,27 +228,67 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section className="mx-auto w-full max-w-5xl space-y-4 px-4 py-12 sm:px-6">
-        <h2 className="font-heading text-3xl">Shops</h2>
-        <p className="max-w-3xl text-muted-foreground">
-          Seed, plants and bird food, when you need to buy them. These are the shops this site links to. They are not a ranking.
-        </p>
-        <AffiliateNotice />
-        <AmazonSearchList ids={["vegetable-seeds", "sunflower-hearts", "hanging-feeder"]} />
-        <ShopList />
+      {/* Ireland note */}
+      <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+        <aside className="rounded-2xl border border-border bg-card p-6">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="font-medium text-foreground">Gardening outside the UK?</p>
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                <Link href="/ie" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2 hover:decoration-soil">
+                  Ireland
+                </Link>{" "}
+                is the first note: how the UK south and north ranges read from there. More countries are coming.
+              </p>
+            </div>
+            <Link href="/ie" className={cn(buttonVariants({ variant: "outline" }), "flex-shrink-0")}>
+              Read the Ireland note
+            </Link>
+          </div>
+        </aside>
       </section>
 
-      <section className="mx-auto w-full max-w-5xl px-4 pb-12 sm:px-6">
-        <h2 className="font-heading text-3xl">Common questions</h2>
+      {/* Sowing calendar FAQ for AI search */}
+      <SowingCalendarFaq />
+
+      {/* Shops section */}
+      <section className="bg-muted/30 py-12">
+        <div className="mx-auto w-full max-w-5xl space-y-4 px-4 sm:px-6">
+          <h2 className="font-heading text-3xl">Shops</h2>
+          <p className="max-w-3xl text-muted-foreground">
+            Seed, plants and bird food, when you need to buy them. These are the shops this site links to. They are not a ranking.
+          </p>
+          <AffiliateNotice />
+          <AmazonSearchList ids={["vegetable-seeds", "sunflower-hearts", "hanging-feeder"]} />
+          <ShopList />
+        </div>
+      </section>
+
+      {/* Original FAQ - kept for existing SEO */}
+      <section className="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6">
+        <h2 className="font-heading text-3xl">About Robin & Radish</h2>
         <div className="mt-4 space-y-3">
           {homeFaqs.map((faq) => (
-            <details key={faq.q} className="rounded-xl border border-border bg-card px-4 py-3">
+            <details key={faq.q} className="rounded-xl border border-border bg-card px-5 py-4">
               <summary className="cursor-pointer font-medium">{faq.q}</summary>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.a}</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{faq.a}</p>
             </details>
           ))}
         </div>
         <JsonLd data={faqJsonLd(homeFaqs)} />
+      </section>
+
+      {/* Start here CTA */}
+      <section className="mx-auto w-full max-w-5xl px-4 pb-12 sm:px-6">
+        <div className="rounded-2xl bg-primary p-6 text-primary-foreground sm:p-8">
+          <h2 className="font-heading text-2xl sm:text-3xl">New here?</h2>
+          <p className="mt-2 max-w-2xl text-primary-foreground/90">
+            Start with a quick path through the planner, the quiz and the first guides. The calendar and wall chart use the same months, and printed copies are in the shop.
+          </p>
+          <Link href="/start-here" className={cn(buttonVariants({ variant: "secondary", size: "lg" }), "mt-5 h-11 px-6 font-semibold")}>
+            Start here
+          </Link>
+        </div>
       </section>
     </>
   );
