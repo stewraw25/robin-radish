@@ -128,7 +128,9 @@
   }
   html {
     @apply font-sans;
-    color-scheme: light;
+    /* Keep the light brand palette even when the phone or browser is in dark mode. */
+    color-scheme: only light;
+    background-color: var(--background);
   }
   body {
     @apply bg-background text-foreground leading-relaxed;

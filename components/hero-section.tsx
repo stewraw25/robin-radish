@@ -51,22 +51,46 @@ export function HeroSection() {
 
   return (
     <section className="relative overflow-hidden">
-      {/* Warm gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-amber-50/80 via-background to-leaf/5" />
+      {/* Bright robin and blossom photo behind the hero, softened by a warm cream wash so the text stays readable */}
+      <div className="absolute inset-0" aria-hidden="true">
+        <picture>
+          <source
+            type="image/webp"
+            srcSet="/hero/hero-robin-blossom-800.webp 800w, /hero/hero-robin-blossom.webp 1600w"
+            sizes="100vw"
+          />
+          <img
+            src="/hero/hero-robin-blossom.webp"
+            alt=""
+            width={1600}
+            height={900}
+            fetchPriority="high"
+            decoding="async"
+            className="h-full w-full object-cover object-[70%_50%]"
+          />
+        </picture>
+        {/* Mobile: even cream wash. Desktop: stronger on the left where the text sits, lighter on the right. */}
+        <div className="absolute inset-0 bg-[#fff8e8]/[0.55] md:bg-transparent md:bg-gradient-to-r md:from-[#fff8e8]/[0.80] md:via-[#fff8e8]/[0.55] md:to-[#fff4dc]/[0.30]" />
+        <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-b from-transparent to-background/70" />
+      </div>
+      {/* Fresh colour accents */}
+      <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#7cc36a]/25 blur-3xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -bottom-28 right-[-4rem] h-80 w-80 rounded-full bg-[#f28aa6]/20 blur-3xl" aria-hidden="true" />
 
       {/* Content */}
       <div className="relative z-10 mx-auto w-full max-w-5xl px-4 py-12 sm:px-6 sm:py-16 md:py-20">
         <div className="grid gap-8 md:grid-cols-[1fr_1fr] md:items-center md:gap-12">
           {/* Text content - always visible for SEO */}
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-robin">
+          <div className="rounded-3xl bg-[#fffaf0]/[0.72] px-4 py-5 shadow-sm ring-1 ring-white/60 backdrop-blur-[2px] sm:p-6 md:px-7 md:bg-[#fffaf0]/[0.6]">
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#e8553a]/25 bg-white/75 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#9a2a16] sm:text-sm shadow-sm backdrop-blur-sm">
+              <span className="h-2 w-2 rounded-full bg-[#e8553a]" aria-hidden="true" />
               UK vegetable garden & allotment guide
             </p>
-            <h1 className="mt-3 font-heading text-4xl leading-[1.1] text-foreground sm:text-5xl lg:text-6xl">
+            <h1 className="mt-3 font-heading text-4xl leading-[1.1] text-[#23301f] sm:text-5xl lg:text-[3.4rem]">
               Grow food.
-              <span className="block text-leaf">Feed the birds.</span>
+              <span className="block text-[#2f8a3e]">Feed the birds.</span>
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-foreground/80">
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#2c3528]">
               Weekly jobs, sowing months and plain guides for UK plots. Plus a 2027 printed wall calendar to plan your whole year.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -74,7 +98,7 @@ export function HeroSection() {
                 href="/shop"
                 className={cn(
                   buttonVariants({ size: "lg" }),
-                  "h-12 px-6 text-base font-semibold shadow-md hover:shadow-lg transition-shadow"
+                  "h-12 bg-[#2f7d3a] px-6 text-base font-semibold text-white shadow-md transition-shadow hover:bg-[#276a31] hover:shadow-lg"
                 )}
               >
                 Shop the 2027 calendar
@@ -83,13 +107,13 @@ export function HeroSection() {
                 href="/free-sowing-checklist"
                 className={cn(
                   buttonVariants({ size: "lg", variant: "outline" }),
-                  "h-12 border-2 px-6 text-base font-semibold bg-background/90 backdrop-blur-sm"
+                  "h-12 border-2 border-[#e8553a]/60 bg-white/90 px-6 text-base font-semibold text-[#9e2c18] backdrop-blur-sm hover:bg-[#fff1ec] hover:text-[#8a2614]"
                 )}
               >
                 Get the free checklist
               </Link>
             </div>
-            <p className="mt-5 text-sm text-muted-foreground">
+            <p className="mt-5 text-sm text-[#3b4436]">
               Or browse{" "}
               <Link href="/this-week" className="font-medium text-foreground underline decoration-soil/50 underline-offset-2 hover:decoration-soil">
                 this week&apos;s jobs

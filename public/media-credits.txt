@@ -55,3 +55,14 @@ Product videos (public/video/)
 ------------------------------
 The product videos on the product pages and shop cards are Robin & Radish's
 own mockup videos, made from our own artwork and mockups.
+
+Homepage hero background photo (public/hero/hero-robin-blossom.webp and
+hero-robin-blossom-800.webp)
+---------------------------------------------------------------------
+A European robin perched among branches with pink blossom.
+Source:  https://commons.wikimedia.org/wiki/File:Robin_Singing_video.webm
+Author:  Gailhampshire, via Flickr (https://www.flickr.com/photos/gails_pictures/)
+Licence: Creative Commons Attribution 2.0 Generic (CC BY 2.0)
+         https://creativecommons.org/licenses/by/2.0/
+Changes: single frame taken from the video, cropped, colour adjusted,
+         scaled and converted to WebP.

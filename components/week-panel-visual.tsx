@@ -12,10 +12,10 @@ function TaskList({ tasks, maxItems = 3 }: { tasks: WeekTask[]; maxItems?: numbe
     <ul className="space-y-2">
       {displayTasks.map((task) => (
         <li key={task.name} className="flex gap-2">
-          <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-primary-foreground/60" aria-hidden="true" />
+          <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-leaf/70" aria-hidden="true" />
           <div>
-            <p className="font-medium text-primary-foreground">{task.name}</p>
-            <p className="text-sm leading-relaxed text-primary-foreground/80">{task.detail}</p>
+            <p className="font-medium text-card-foreground">{task.name}</p>
+            <p className="text-sm leading-relaxed text-card-foreground/85">{task.detail}</p>
           </div>
         </li>
       ))}
