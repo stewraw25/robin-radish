@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { PrintProductGrid } from "@/components/print-product-card";
@@ -74,6 +75,7 @@ export default function ShopPage() {
           pages, for a screen or a home printer.
         </p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
       <div className="mt-10">
         <PrintProductGrid products={printProducts} />
       </div>

@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { crops, type Crop } from "@/lib/crops";
 import { pageMeta } from "@/lib/seo";
@@ -24,6 +25,7 @@ export default function GrowIndex() {
           One page for each crop in the planner. Months come from the shared list. Spacing and problems are general UK garden practice, not a forecast for your soil.
         </p>
       </header>
+      <PageBanner kind="kale" />
       <CropGroup title="Vegetables" crops={vegetables} />
       <CropGroup title="Herbs" crops={herbs} />
       <p className="mt-8 text-sm">

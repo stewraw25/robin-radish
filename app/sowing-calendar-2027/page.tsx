@@ -1,4 +1,5 @@
 import { statSync } from "node:fs";
+import { PageBanner } from "@/components/page-banner";
 import path from "node:path";
 import Image from "next/image";
 import Link from "@/components/app-link";
@@ -113,6 +114,7 @@ export default function SowingCalendarPage() {
           before treating these months as local.
         </p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
       <PrintProductDetails product={product} faqs={faqs} />
 
       <ProductVideo id="veg-sowing-calendar-2027" className="mt-10" />

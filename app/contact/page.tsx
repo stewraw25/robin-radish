@@ -1,4 +1,5 @@
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { PageBanner } from "@/components/page-banner";
 import { pageMeta } from "@/lib/seo";
 import { getContactEmail } from "@/lib/site";
 
@@ -14,6 +15,7 @@ export default function ContactPage() {
     <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]} />
       <h1 className="font-heading text-4xl">Contact</h1>
+      <PageBanner kind="robin-blossom" />
       <div className="mt-6 space-y-4 leading-relaxed">
         {email ? (
           <p>

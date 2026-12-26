@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PrintGuideButton } from "@/components/print-guide-button";
@@ -53,6 +54,7 @@ export default function IrelandSowingPage() {
           How the UK south and north ranges on this site compare with a garden in Ireland. Ranges, not a forecast, and not a new month for each crop.
         </p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
 
       <div className="mt-8 space-y-4 leading-relaxed">
         <p>{REGION_NOTE}</p>

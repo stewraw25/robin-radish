@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -58,6 +59,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </p>
         <p className="mt-4 text-lg text-muted-foreground">{guide.description}</p>
       </header>
+      <PageBanner kind="kale" />
       {guide.hasShopLinks ? (
         <div className="mb-6">
           <AffiliateNotice />

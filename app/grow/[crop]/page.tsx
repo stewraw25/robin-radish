@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageBanner } from "@/components/page-banner";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -91,6 +92,7 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{crop.note}</p>
         {care.lastReviewed ? <LastReviewed date={care.lastReviewed} /> : null}
       </header>
+      <PageBanner kind="kale" />
 
       {care.quickAnswer ? (
         <QuickAnswer>

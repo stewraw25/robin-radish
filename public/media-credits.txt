@@ -66,3 +66,36 @@ Licence: Creative Commons Attribution 2.0 Generic (CC BY 2.0)
          https://creativecommons.org/licenses/by/2.0/
 Changes: single frame taken from the video, cropped, colour adjusted,
          scaled and converted to WebP.
+
+Page banner photos (public/images/banners/)
+------------------------------------------
+Bright photo strips near the top of the site's pages. Each is a single
+frame taken from licensed stock footage, cropped, scaled and saved as WebP.
+
+robin-blossom-1200.webp / robin-blossom-640.webp (about, contact, birds and policy pages)
+  A European robin perched among branches with pink blossom.
+  Source:  https://commons.wikimedia.org/wiki/File:Robin_Singing_video.webm
+  Author:  Gailhampshire, via Flickr (https://www.flickr.com/photos/gails_pictures/)
+  Licence: Creative Commons Attribution 2.0 Generic (CC BY 2.0)
+           https://creativecommons.org/licenses/by/2.0/
+
+robin-reeds-1200.webp / robin-reeds-640.webp (this-week pages, start here, gardening in Ireland)
+  A European robin singing in reeds.
+  Source:  https://commons.wikimedia.org/wiki/File:European_robin_singing_in_reeds_01.webm
+  Author:  Alexis Lours
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+           https://creativecommons.org/licenses/by/4.0/
+
+lettuce-leaves-1200.webp / lettuce-leaves-640.webp (shop, product pages, sow-by-month, planner, checklist)
+  Green and red lettuce leaves in a vegetable bed.
+  Source:  https://pixabay.com/videos/lettuce-garden-water-field-crop-227915/
+  Author:  santorihan
+  Licence: Pixabay Content License
+           https://pixabay.com/service/license-summary/
+
+kale-1200.webp / kale-640.webp (guides, crops)
+  Closeup of plants in a vegetable garden (kale).
+  Source:  https://mixkit.co/free-stock-video/closeup-of-plants-in-a-vegetable-garden-999/
+  Author:  joshjanssen
+  Licence: Mixkit Stock Video Free License
+           https://mixkit.co/license/#videoFree

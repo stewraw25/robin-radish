@@ -1,4 +1,5 @@
 import Link from "@/components/app-link";
+import { PageBanner } from "@/components/page-banner";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { AmazonSearchList } from "@/components/amazon-search-list";
@@ -43,6 +44,7 @@ export default function PlannerPage() {
           .
         </p>
       </header>
+      <PageBanner kind="lettuce-leaves" />
       <SowingPlanner initialMonth={month} />
       <section className="mt-12 space-y-4">
         <h2 className="font-heading text-2xl">Seed and plants</h2>

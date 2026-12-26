@@ -1,4 +1,5 @@
 import { statSync } from "node:fs";
+import { PageBanner } from "@/components/page-banner";
 import path from "node:path";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -67,6 +68,7 @@ export default function FreeSowingChecklistPage() {
           <h1 className="mt-2 font-heading text-4xl tracking-tight sm:text-5xl">
             UK Year-Round Sowing Quick-Check
           </h1>
+          <PageBanner kind="lettuce-leaves" />
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
             One clean A4 sheet for the potting shed door, kitchen noticeboard or allotment binder. It shows what to sow indoors under cover and outdoors in beds every month from January to December, tailored to British frost dates.
           </p>

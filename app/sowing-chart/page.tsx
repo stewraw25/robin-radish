@@ -1,4 +1,5 @@
 import { statSync } from "node:fs";
+import { PageBanner } from "@/components/page-banner";
 import path from "node:path";
 import Image from "next/image";
 import Link from "@/components/app-link";
@@ -73,6 +74,7 @@ export default function SowingChartPage() {
         <p className="text-sm font-semibold text-robin">A3 wall chart</p>
         <h1 className="mt-2 font-heading text-4xl sm:text-5xl">{product.name}</h1>
       </header>
+      <PageBanner kind="lettuce-leaves" />
       <PrintProductDetails product={product} faqs={faqs} />
 
       <ProductVideo id="sowing-chart" className="mt-10" />
