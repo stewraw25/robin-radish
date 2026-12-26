@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { EtsyBuyLink } from "@/components/etsy-buy-link";
 import { OtherPrintLink, PrintProductDetails } from "@/components/print-product-details";
 import { PrintGuideButton } from "@/components/print-guide-button";
+import { ProductVideo } from "@/components/product-video";
 import { ShopList } from "@/components/shop-list";
 import { buttonVariants } from "@/components/ui/button";
 import { getPrintProduct } from "@/lib/prints";
@@ -113,6 +114,8 @@ export default function SowingCalendarPage() {
         </p>
       </header>
       <PrintProductDetails product={product} faqs={faqs} />
+
+      <ProductVideo id="veg-sowing-calendar-2027" className="mt-10" />
       <OtherPrintLink product={chart} />
 
       <section className="mt-12 space-y-4">

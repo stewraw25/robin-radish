@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { OtherPrintLink, PrintProductDetails } from "@/components/print-product-details";
+import { ProductVideo } from "@/components/product-video";
 import { buttonVariants } from "@/components/ui/button";
 import { getPrintProduct } from "@/lib/prints";
 import { pageMeta } from "@/lib/seo";
@@ -73,6 +74,8 @@ export default function SowingChartPage() {
         <h1 className="mt-2 font-heading text-4xl sm:text-5xl">{product.name}</h1>
       </header>
       <PrintProductDetails product={product} faqs={faqs} />
+
+      <ProductVideo id="sowing-chart" className="mt-10" />
       <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
         The south and north lists match the{" "}
         <Link href="/planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
