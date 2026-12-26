@@ -1,5 +1,5 @@
 :HL["/_next/static/media/692df4da22e71021-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ddcc54618477386d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/d2c791e1c310ab15.css","style"]
+:HL["/_next/static/css/d631c5986b565b2f.css","style"]
 :HL["/plates/january-768.webp","image",{"imageSrcSet":"/plates/january-768.webp 768w, /plates/january.webp 1152w","imageSizes":"(max-width: 48rem) 100vw, 48rem"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"what-to-sow","param":null,"prefetchHints":0,"slots":{"children":{"name":"month","param":{"type":"d","key":"january","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"EToU1NsGfoyj7wzJjfTIs"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"what-to-sow","param":null,"prefetchHints":0,"slots":{"children":{"name":"month","param":{"type":"d","key":"january","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"Vaatf0CbYvwjONXDDzhXe"}
