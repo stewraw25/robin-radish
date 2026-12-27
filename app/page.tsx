@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
-import { FeaturedProductsSection } from "@/components/featured-products";
+import { PrintablePlannersSection, WallCalendarsSection } from "@/components/calendar-first-sections";
 import { HeroSection } from "@/components/hero-section";
 import { JsonLd } from "@/components/json-ld";
 import { AmazonSearchList } from "@/components/amazon-search-list";
@@ -17,7 +17,6 @@ import { CATEGORY_LABELS, getGuides } from "@/lib/guides";
 import { monthNotes } from "@/lib/month-notes";
 import { faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
-import { printProducts } from "@/lib/prints";
 import { publicAsset } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
@@ -60,6 +59,9 @@ export default function HomePage() {
       {/* Hero with video background and product showcase */}
       <HeroSection />
 
+      {/* Our wall calendars: the three printed £24 calendars */}
+      <WallCalendarsSection />
+
       {/* This week in the garden - visual panel */}
       {week ? <WeekPanelVisual week={week} live={weekIsLive(week)} /> : (
         <section className="bg-primary px-4 py-12 text-primary-foreground">
@@ -90,8 +92,8 @@ export default function HomePage() {
         </section>
       ) : null}
 
-      {/* Featured products - Calendar and Chart */}
-      <FeaturedProductsSection products={printProducts} />
+      {/* Printable planners and guides, as add-ons to the calendars */}
+      <PrintablePlannersSection />
 
       {/* What to sow by month - visual grid */}
       <section className="bg-muted/30 py-12">

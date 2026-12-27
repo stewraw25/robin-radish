@@ -49,52 +49,163 @@ export function withEtsyUtm(url: string, campaign: string): string {
   }
 }
 
-export type ComingSoonPrint = {
+export const ETSY_CUT_FLOWER_URL = "https://www.etsy.com/listing/4646615481";
+export const ETSY_PERPETUAL_URL = "https://www.etsy.com/listing/4646616795";
+export const ETSY_GROWING_PLANNER_URL = "https://www.etsy.com/listing/4646600350";
+
+/**
+ * A print or printable sold on our Etsy shop that does not have its own page on this site.
+ * These were shown as "Coming soon" until 27 Dec 2026; all are now listed on Etsy.
+ */
+export type ShopListing = {
   id: string;
   name: string;
-  format: string;
+  kind: string;
+  etsyUrl: string;
+  priceGbp: string;
+  priceLabel: string;
+  postage: string;
   summary: string;
   highlights: string[];
+  image: PrintImage;
+  videoId?: "cut-flower-calendar" | "perpetual-calendar" | "growing-planner";
 };
 
-export const comingSoonPrints: ComingSoonPrint[] = [
+const KITCHEN_MOCKUP_NOTE = "Artwork and mockup: Robin & Radish. A mockup, not a photograph.";
+
+/** The other two printed £24 wall calendars, alongside the 2027 vegetable sowing calendar. */
+export const moreWallCalendars: ShopListing[] = [
   {
     id: "cut-flower-calendar-2027",
     name: "2027 UK Cut Flower & Flower Garden Sowing Calendar",
-    format: "A3 wall calendar · Coming soon",
+    kind: "A3 wall calendar",
+    etsyUrl: ETSY_CUT_FLOWER_URL,
+    priceGbp: "24.00",
+    priceLabel: "£24",
+    postage: "Free UK postage",
     summary:
       "Month-by-month UK flower sowing, hardening off, pinching and cutting notes for borders, cutting patches and allotments.",
     highlights: [
       "Written for UK frost dates and seasons",
       "Matches the botanical style of our vegetable calendar",
-      "Pricing and Etsy link will be added once the print proof is signed off",
     ],
+    image: {
+      file: "shop/cut-flower-calendar-cover.webp",
+      alt: "Mockup of the Robin & Radish 2027 UK Cut Flower Calendar hanging on a kitchen wall. A mockup, not a photograph.",
+      width: 1200,
+      height: 900,
+      caption: KITCHEN_MOCKUP_NOTE,
+    },
+    videoId: "cut-flower-calendar",
   },
   {
     id: "seasonal-fruit-veg-kitchen-calendar",
     name: "Dateless UK Seasonal Fruit & Veg Kitchen Calendar",
-    format: "Evergreen wall calendar · Coming soon",
+    kind: "Perpetual wall calendar",
+    etsyUrl: ETSY_PERPETUAL_URL,
+    priceGbp: "24.00",
+    priceLabel: "£24",
+    postage: "Free UK postage",
     summary:
-      "A reusable, undated month-by-month guide to what British fruit and vegetables are in season across the year — built to hang in the kitchen every year.",
+      "A reusable, undated month-by-month guide to what British fruit and vegetables are in season across the year, built to hang in the kitchen every year.",
     highlights: [
-      "No year printed on the pages — reuse it every season",
+      "No year printed on the pages, so you can reuse it every season",
       "UK-grown seasonal produce month by month",
-      "Pricing and Etsy link will be added at launch",
     ],
-  },
-  {
-    id: "uk-growing-planner-pack",
-    name: "UK Growing Planner Pack",
-    format: "Undated planner sheets · Coming soon",
-    summary:
-      "Non-dated planning sheets for allotment and kitchen-garden plots: bed layouts, seed inventory, sowing logs and harvest notes you can start in any month.",
-    highlights: [
-      "Undated layout so no pages are wasted",
-      "Built for UK crop rotation and succession sowing",
-      "Pricing and Etsy link will be added at launch",
-    ],
+    image: {
+      file: "shop/perpetual-calendar-cover.webp",
+      alt: "Mockup of the Robin & Radish UK Seasonal Fruit & Veg perpetual kitchen calendar hanging on a wall. A mockup, not a photograph.",
+      width: 1200,
+      height: 900,
+      caption: KITCHEN_MOCKUP_NOTE,
+    },
+    videoId: "perpetual-calendar",
   },
 ];
+
+export type DigitalProduct = {
+  id: string;
+  name: string;
+  etsyUrl: string;
+  priceLabel: string;
+  note?: string;
+};
+
+/**
+ * Printable planners and guides (instant PDF downloads on Etsy), at the prices approved on 27 Dec 2026.
+ * Bundle "save" notes compare with buying the same packs separately at those prices.
+ */
+export const digitalProducts: DigitalProduct[] = [
+  {
+    id: "growing-planner",
+    name: "UK Growing Planner Pack",
+    etsyUrl: ETSY_GROWING_PLANNER_URL,
+    priceLabel: "£6.00",
+  },
+  {
+    id: "beginners-allotment-guide",
+    name: "Beginner's First-Year Allotment Guide",
+    etsyUrl: "https://www.etsy.com/listing/4646617542",
+    priceLabel: "£3.99",
+  },
+  {
+    id: "winter-jobs-planner",
+    name: "Winter & Early Spring Jobs Planner",
+    etsyUrl: "https://www.etsy.com/listing/4649038306",
+    priceLabel: "£3.99",
+  },
+  {
+    id: "companion-planting-guide",
+    name: "Companion Planting & Natural Pest Guide",
+    etsyUrl: "https://www.etsy.com/listing/4646620145",
+    priceLabel: "£3.99",
+  },
+  {
+    id: "three-pack-bundle",
+    name: "3-Pack Bundle",
+    etsyUrl: "https://www.etsy.com/listing/4646599564",
+    priceLabel: "£9.99",
+    note: "Growing Planner, Companion Planting and Kitchen Herb guides. £13.98 bought separately, so it saves £3.99.",
+  },
+  {
+    id: "six-pack-bundle",
+    name: "6-Pack Guides Bundle",
+    etsyUrl: "https://www.etsy.com/listing/4646599064",
+    priceLabel: "£12.99",
+    note: "Six guides. £23.94 bought separately, so it saves £10.95.",
+  },
+  {
+    id: "mega-bundle",
+    name: "Mega Bundle (7 packs)",
+    etsyUrl: "https://www.etsy.com/listing/4646606471",
+    priceLabel: "£16.99",
+    note: "Seven packs. £28.94 bought separately, so it saves £11.95.",
+  },
+];
+
+export const growingPlannerListing: ShopListing = {
+  id: "uk-growing-planner-pack",
+  name: "UK Growing Planner Pack",
+  kind: "Printable planner · instant PDF download",
+  etsyUrl: ETSY_GROWING_PLANNER_URL,
+  priceGbp: "6.00",
+  priceLabel: "£6.00",
+  postage: "Instant download",
+  summary:
+    "Non-dated planning sheets for allotment and kitchen-garden plots: bed layouts, seed inventory, sowing logs and harvest notes you can start in any month.",
+  highlights: [
+    "Undated layout so no pages are wasted",
+    "Built for UK crop rotation and succession sowing",
+    "Print at home in botanical colour or an ink-friendly edition",
+  ],
+  image: {
+    file: "shop/growing-planner-cover.webp",
+    alt: "Mockup of the Robin & Radish UK Growing Planner Pack pages laid out on a wooden table. A mockup, not a photograph.",
+    width: 1200,
+    height: 900,
+  },
+  videoId: "growing-planner",
+};
 
 export function isLiveEtsyUrl(url: string): boolean {
   try {
@@ -114,8 +225,8 @@ export const printProducts: PrintProduct[] = [
     shortName: "2027 sowing calendar",
     path: "/sowing-calendar-2027",
     etsyUrl: ETSY_CALENDAR_URL,
-    priceGbp: "24.99",
-    priceLabel: "£24.99",
+    priceGbp: "24.00",
+    priceLabel: "£24",
     postage: "Free UK postage",
     sku: "rr-calendar-2027-a3",
     ogImage: "shop/og-calendar.jpg",

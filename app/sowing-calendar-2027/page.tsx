@@ -47,7 +47,7 @@ function fileSize(file: string): string {
 export const metadata = pageMeta({
   title: "2027 UK vegetable sowing calendar",
   description:
-    "2027 UK gardening and vegetable seed sowing calendar: A3 wire-bound allotment calendar, plus a free printable PDF. £24.99 with free UK postage.",
+    "2027 UK gardening and vegetable seed sowing calendar: A3 wire-bound allotment calendar, plus a free printable PDF. £24 with free UK postage.",
   path: "/sowing-calendar-2027",
   imageFile: product.ogImage,
   imageAlt: product.cardImage.alt,

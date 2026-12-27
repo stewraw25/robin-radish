@@ -32,7 +32,7 @@ export function GET() {
   lines.push(`- [Start here](${absoluteUrl("/start-here")}): a short path through the sowing planner, bird food quiz, this month, and the first guides`);
   lines.push(`- [This week](${absoluteUrl("/this-week")}): the weekly note on what to sow, harvest, and put in the feeder`);
   lines.push(`- [What to sow by month](${absoluteUrl("/what-to-sow")}): month-by-month sowing and planting lists for the UK`);
-  lines.push(`- [Shop](${absoluteUrl("/shop")}): printed 2027 A3 sowing calendar (£24.99) and evergreen A3 wall chart (£18.99), free UK postage`);
+  lines.push(`- [Shop](${absoluteUrl("/shop")}): printed 2027 A3 sowing calendar (£24) and evergreen A3 wall chart (£18.99), free UK postage`);
   lines.push(`- [2027 sowing calendar](${absoluteUrl("/sowing-calendar-2027")}): the printed 2027 wire-bound calendar, plus a free digital A3 PDF of the same artwork`);
   lines.push(`- [Sowing wall chart](${absoluteUrl("/sowing-chart")}): evergreen A3 UK vegetable sowing and growing chart, plus a free digital A3 PDF of the same artwork`);
   lines.push(`- [Sowing planner](${absoluteUrl("/planner")}): pick crops and region to get sowing windows`);

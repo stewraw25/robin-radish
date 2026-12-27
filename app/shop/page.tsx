@@ -1,18 +1,27 @@
+import Image from "next/image";
 import Link from "@/components/app-link";
 import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { PrintProductGrid } from "@/components/print-product-card";
-import { ProductVideo, type ProductVideoId } from "@/components/product-video";
+import { ProductVideo } from "@/components/product-video";
 import { buttonVariants } from "@/components/ui/button";
-import { comingSoonPrints, ETSY_SHOP_URL, printProducts, withEtsyUtm } from "@/lib/prints";
+import {
+  digitalProducts,
+  ETSY_SHOP_URL,
+  growingPlannerListing,
+  moreWallCalendars,
+  printProducts,
+  withEtsyUtm,
+} from "@/lib/prints";
 import { pageMeta } from "@/lib/seo";
+import { publicAsset } from "@/lib/site";
 
 const description =
-  "Buy the 2027 UK vegetable sowing calendar and the A3 sowing wall chart. Calendar £24.99, chart £18.99, both with free UK postage.";
+  "Buy our printed A3 wall calendars: the 2027 UK vegetable sowing calendar, the 2027 cut flower calendar and the dateless seasonal fruit and veg calendar, each £24, plus the A3 sowing wall chart at £18.99. Free UK postage.";
 
 export const metadata = pageMeta({
-  title: "Print calendar and wall chart",
+  title: "Print calendars and wall chart",
   description,
   path: "/shop",
   imageFile: "shop/og-shop.jpg",
@@ -22,7 +31,7 @@ export const metadata = pageMeta({
 const faqs = [
   {
     q: "Do you post outside the United Kingdom?",
-    a: "At launch the printed calendar and wall chart are sold for UK delivery, with free UK postage. Other countries may be added later, once postage is set for each one.",
+    a: "The printed calendars and wall chart are sold for UK delivery, with free UK postage. Other countries may be added later, once postage is set for each one.",
   },
   {
     q: "Are the pictures photographs of the printed products?",
@@ -38,22 +47,18 @@ const faqs = [
   },
 ];
 
-/** Product videos for the prints that do not have their own page yet. */
-const comingSoonVideos: Record<string, ProductVideoId> = {
-  "cut-flower-calendar-2027": "cut-flower-calendar",
-  "seasonal-fruit-veg-kitchen-calendar": "perpetual-calendar",
-  "uk-growing-planner-pack": "growing-planner",
-};
-
 export default function ShopPage() {
+  const calendars = moreWallCalendars;
+  const planner = growingPlannerListing;
+
   return (
     <article className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Shop", path: "/shop" }]} />
       <header className="max-w-3xl">
         <p className="text-sm font-semibold text-robin">Prints</p>
-        <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Print calendar and wall chart</h1>
+        <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Print calendars and wall chart</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-          Two prints for a UK vegetable garden or allotment: a 2027 A3 wire-bound sowing calendar, and an evergreen A3 sowing and growing wall chart. Both are designed by Robin & Radish, made to order, and sold for UK delivery with free postage. Dates are typical for a UK year, not a forecast for one garden.
+          Printed A3 wall calendars for UK vegetable gardens, flower gardens and kitchens: the 2027 vegetable sowing calendar, the 2027 cut flower calendar and the dateless seasonal fruit and veg calendar, each £24. There is also an evergreen A3 sowing and growing wall chart at £18.99. All are designed by Robin &amp; Radish, made to order, and sold for UK delivery with free postage. Dates are typical for a UK year, not a forecast for one garden.
         </p>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The same months are on the{" "}
@@ -76,34 +81,34 @@ export default function ShopPage() {
         </p>
       </header>
       <PageBanner kind="lettuce-leaves" />
-      <div className="mt-10">
-        <PrintProductGrid products={printProducts} />
-      </div>
-            <section className="mt-14 border-t border-border pt-10" aria-labelledby="coming-soon-heading">
-        <div className="max-w-3xl">
-          <p className="text-sm font-semibold text-robin">Next in the studio</p>
-          <h2 id="coming-soon-heading" className="mt-1 font-heading text-3xl">
-            Coming soon from Robin &amp; Radish
-          </h2>
-          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-            We are preparing three more UK gardening and kitchen prints for our Etsy shop. Prices and buy buttons will only go live once each print proof has been checked.
-          </p>
+
+      <section className="mt-10" aria-labelledby="shop-calendars-heading">
+        <h2 id="shop-calendars-heading" className="font-heading text-3xl">
+          Wall calendars and wall chart
+        </h2>
+        <div className="mt-6">
+          <PrintProductGrid products={printProducts} />
         </div>
-        <div className="mt-6 grid gap-5 md:grid-cols-3">
-          {comingSoonPrints.map((item) => (
-            <div
-              key={item.id}
-              className="flex flex-col justify-between rounded-xl border border-border bg-card p-5"
-            >
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-robin">
-                  {item.format}
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
+          {calendars.map((item) => (
+            <article key={item.id} id={item.id} className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card">
+              <Image
+                src={publicAsset(item.image.file)}
+                alt={item.image.alt}
+                width={item.image.width}
+                height={item.image.height}
+                unoptimized
+                className="h-auto w-full"
+              />
+              <div className="flex flex-1 flex-col p-5">
+                <p className="text-xs font-semibold uppercase tracking-wide text-robin">{item.kind}</p>
+                <h3 className="mt-2 font-heading text-2xl">{item.name}</h3>
+                <p className="mt-2 text-lg font-semibold text-foreground">
+                  {item.priceLabel}
+                  <span className="ml-2 text-sm font-normal text-muted-foreground">{item.postage}</span>
                 </p>
-                <h3 className="mt-2 font-heading text-xl leading-snug">{item.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {item.summary}
-                </p>
-                <ul className="mt-4 space-y-1.5 text-sm text-muted-foreground">
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
+                <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground">
                   {item.highlights.map((point) => (
                     <li key={point} className="flex gap-2">
                       <span aria-hidden="true" className="text-robin">·</span>
@@ -111,50 +116,108 @@ export default function ShopPage() {
                     </li>
                   ))}
                 </ul>
+                {item.videoId ? (
+                  <ProductVideo id={item.videoId} headingLevel="h3" showHeading={false} className="mt-5" />
+                ) : null}
+                <div className="mt-5">
+                  <a
+                    href={withEtsyUtm(item.etsyUrl, "shop-" + item.id)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={buttonVariants({ size: "lg" }) + " h-11 px-5 text-base"}
+                  >
+                    Buy on Etsy · {item.priceLabel}
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </div>
               </div>
-              {comingSoonVideos[item.id] ? (
-                <ProductVideo
-                  id={comingSoonVideos[item.id]}
-                  headingLevel="h3"
-                  showHeading={false}
-                  className="mt-5"
-                />
-              ) : null}
-              <p className="mt-5 inline-flex w-fit items-center rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground">
-                Coming soon — not yet listed
-              </p>
-            </div>
+            </article>
           ))}
         </div>
-        <div className="mt-8 rounded-xl border border-border bg-muted/40 p-6">
-          <h3 className="font-heading text-xl">Get launch updates &amp; free printable sowing sheets</h3>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-            We do not run a separate mailing list yet. The quickest way to hear when the cut-flower calendar, dateless seasonal kitchen calendar and growing planner pack go live is to follow our Etsy shop directly — Etsy notifies followers when new prints are listed. In the meantime, you can download the free printable A3 PDFs from our{" "}
-            <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
-              2027 sowing calendar
-            </Link>{" "}
-            and{" "}
-            <Link href="/sowing-chart" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
-              evergreen wall chart
-            </Link>{" "}
-            pages.
+      </section>
+
+      <section className="mt-14 border-t border-border pt-10" aria-labelledby="printables-heading">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold text-robin">Printable add-ons</p>
+          <h2 id="printables-heading" className="mt-1 font-heading text-3xl">
+            Printable planners and guides
+          </h2>
+          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+            Instant PDF downloads to print at home and use alongside your calendar, sold on our Etsy shop.
           </p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <a
-              href={withEtsyUtm(ETSY_SHOP_URL, "shop-coming-soon-follow")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={buttonVariants({ size: "lg" })}
-            >
-              Follow RobinRadishPrints on Etsy
-              <span className="sr-only"> (opens in a new tab)</span>
-            </a>
-            <Link
-              href="/sowing-calendar-2027"
-              className={buttonVariants({ size: "lg", variant: "outline" })}
-            >
-              See the 2027 calendar &amp; free PDF
-            </Link>
+        </div>
+        <div className="mt-6 grid gap-6 md:grid-cols-[1.1fr_0.9fr]">
+          <article id={planner.id} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
+            <Image
+              src={publicAsset(planner.image.file)}
+              alt={planner.image.alt}
+              width={planner.image.width}
+              height={planner.image.height}
+              unoptimized
+              className="h-auto w-full"
+            />
+            <div className="flex flex-1 flex-col p-5">
+              <p className="text-xs font-semibold uppercase tracking-wide text-robin">{planner.kind}</p>
+              <h3 className="mt-2 font-heading text-2xl">{planner.name}</h3>
+              <p className="mt-2 text-lg font-semibold text-foreground">{planner.priceLabel}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{planner.summary}</p>
+              <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground">
+                {planner.highlights.map((point) => (
+                  <li key={point} className="flex gap-2">
+                    <span aria-hidden="true" className="text-robin">·</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              {planner.videoId ? (
+                <ProductVideo id={planner.videoId} headingLevel="h3" showHeading={false} className="mt-5" />
+              ) : null}
+              <div className="mt-5">
+                <a
+                  href={withEtsyUtm(planner.etsyUrl, "shop-growing-planner")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonVariants({ size: "lg" }) + " h-11 px-5 text-base"}
+                >
+                  Buy on Etsy · {planner.priceLabel}
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <div>
+            <ul className="grid gap-3">
+              {digitalProducts
+                .filter((item) => item.id !== "growing-planner")
+                .map((item) => (
+                  <li key={item.id}>
+                    <a
+                      href={withEtsyUtm(item.etsyUrl, "shop-printables")}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start justify-between gap-4 rounded-xl border border-border bg-card p-4 transition-shadow hover:shadow-md"
+                    >
+                      <span>
+                        <span className="block font-medium leading-snug text-foreground">{item.name}</span>
+                        {item.note ? <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">{item.note}</span> : null}
+                        <span className="sr-only"> (opens the Etsy listing in a new tab)</span>
+                      </span>
+                      <span className="shrink-0 font-semibold text-foreground">{item.priceLabel}</span>
+                    </a>
+                  </li>
+                ))}
+            </ul>
+            <p className="mt-4 text-sm">
+              <a
+                href={withEtsyUtm(ETSY_SHOP_URL, "shop-printables-all")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium underline decoration-soil/60 underline-offset-2"
+              >
+                See all printable planners and guides on Etsy
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </p>
           </div>
         </div>
       </section>
