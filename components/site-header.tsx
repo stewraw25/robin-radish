@@ -47,9 +47,13 @@ export function SiteHeader() {
         Skip to content
       </a>
       <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <Link href="/" className="rounded-md text-foreground">
+        {/* Plain anchor, not next/link: on the homepage itself the client router treats
+            a link to the current page as a no-op, so a scrolled-down visitor clicking the
+            logo stayed where they were. A normal link reloads / and lands at the top. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- deliberate full navigation, see above */}
+        <a href="/" className="rounded-md text-foreground">
           <LogoLockup />
-        </Link>
+        </a>
         <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
           {LINKS.map((link) => (
             <Link
