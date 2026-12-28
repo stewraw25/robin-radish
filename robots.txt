@@ -2,6 +2,7 @@ User-Agent: *
 Allow: /
 Disallow: /brand
 
+User-Agent: Googlebot
 User-Agent: Bingbot
 User-Agent: OAI-SearchBot
 User-Agent: ChatGPT-User
@@ -11,6 +12,7 @@ User-Agent: Perplexity-User
 User-Agent: Google-Extended
 User-Agent: ClaudeBot
 User-Agent: Claude-SearchBot
+User-Agent: Applebot
 User-Agent: Applebot-Extended
 User-Agent: DuckAssistBot
 User-Agent: CCBot
