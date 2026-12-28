@@ -26,7 +26,7 @@ const BIRD_GROUPS: { title: string; intro: string; slugs: BirdSlug[] }[] = [
   },
   {
     title: "Thrushes and chats",
-    intro: "Lawn and berry birds, including the robin. Redwings and fieldfares are mainly winter visitors.",
+    intro: "Lawn and berry birds, including the robin. Blackbirds are ground feeders that take mealworms and windfall apples in winter. Redwings and fieldfares are mainly winter visitors.",
     slugs: ["robin", "blackbird", "song-thrush", "mistle-thrush", "redwing", "fieldfare"],
   },
   {

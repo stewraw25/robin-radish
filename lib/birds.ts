@@ -289,11 +289,28 @@ export const birds: Bird[] = [
       { label: "BTO: Blackbird", href: "https://www.bto.org/understanding-birds/birdfacts/blackbird" },
       { label: "RSPB: Feed Seasonally, Feed Safely", href: "https://www.rspb.org.uk/whats-happening/news/how-to-help-garden-birds" },
     ],
-    related: ["robin", "dunnock", "mistle-thrush"],
-    lastReviewed: "2026-11-30",
+    related: ["robin", "dunnock", "mistle-thrush", "song-thrush"],
+    lastReviewed: "2026-12-28",
     quickAnswer:
       "Blackbirds feed on the ground, on worms, insects, berries and fruit. In a garden they take soaked mealworms in a hanging feeder, or a small amount on the ground cleared by dusk, and windfall apples left under a tree. They usually nest from March to August in a hedge, shrub or climber, often low down, and can raise several broods. Most UK blackbirds stay all year; more arrive from northern Europe in autumn.",
     sections: [
+      {
+        heading: "What do blackbirds eat?",
+        paragraphs: [
+          "Blackbirds are almost exclusively ground feeders. The RSPB says they eat earthworms, insects, berries and fruit. Through the year, the diet changes with what is available: earthworms and soil insects dominate in spring and summer, while berries such as hawthorn, elder, holly and ivy become important in autumn. In winter, windfall apples and pears under a fruit tree are a natural food, and blackbirds may visit repeatedly to feed on the same fallen fruit.",
+          "They turn leaf litter and probe the lawn for worms, often running a few paces and then stopping to listen. The characteristic tilt of the head is not curiosity: they are listening and watching for movement in the soil.",
+        ],
+      },
+      {
+        heading: "How to feed blackbirds in your garden",
+        paragraphs: [
+          "Because blackbirds are ground feeders, a hanging tube feeder of mixed seed is not what they use. The RSPB's current 'Feed Seasonally, Feed Safely' guidance, dated 30 October 2026, advises against bird tables and flat trays, because disease spreads more easily on a flat surface. The advice is to use hanging feeders, or, as a limited exception for ground-feeding birds such as blackbirds, to scatter a small amount of soaked mealworms on the ground and clear anything left by dusk.",
+          "Good foods to offer: soaked dried mealworms, sultanas or raisins that have been soaked in water for a few hours, halved apples or pears, suet pellets, and plain porridge oats (uncooked). Windfalls left where they fall under a tree are a natural winter food. Clear any fruit that rots.",
+          "Foods to avoid: bread as a main food (it fills birds up without much nutrition), desiccated coconut (it can swell inside a bird), anything salted or cooked, and milk. Do not put out more food than will be eaten in a day, and clean any feeding area regularly.",
+          "Note for dog owners: sultanas and raisins can be toxic to dogs. If dogs have access to the garden, use mealworms or apples instead, or place food where dogs cannot reach it.",
+          "Fresh water in a shallow dish is as important as food, especially when natural water is frozen. Break ice in the morning if needed, and change the water daily.",
+        ],
+      },
       {
         heading: "Song, and winter visitors",
         paragraphs: [
@@ -304,24 +321,36 @@ export const birds: Bird[] = [
     ],
     faqs: [
       {
-        q: "A brown bird is following the black one. Is that a different species?",
-        a: "Usually it is a female blackbird. The RSPB says females are mainly dark brown, with some streaking and mottling on the breast. Young blackbirds are brown too. A song thrush is smaller, with a neatly spotted breast.",
+        q: "Are blackbirds ground feeders?",
+        a: "Yes. The RSPB says blackbirds are almost exclusively ground feeders. They hop and run on the lawn, turning leaf litter and probing the soil for earthworms and insects. A hanging tube feeder of mixed seed is not what they use. The RSPB's current advice allows a small amount of mealworms on the ground, cleared by dusk, as the exception for ground-feeding birds.",
       },
       {
-        q: "What do blackbirds eat?",
-        a: "The RSPB says they are almost exclusively ground feeders, eating worms, insects, berries and fruit. In a garden, soaked mealworms and windfall apples are the usual offers. Follow current feeder advice: a hanging feeder, or a small amount of mealworms on the ground cleared by dusk, not a bird table.",
+        q: "What can I feed blackbirds in winter?",
+        a: "Soaked mealworms, soaked sultanas or raisins, halved apples or pears, suet pellets, and plain porridge oats. Windfall apples left under a tree are a natural winter food. The RSPB's current advice is not to use a bird table: use a hanging feeder, or scatter a small amount of food on the ground and clear it by dusk. Fresh water is also important when natural water is frozen. Note that raisins and sultanas can be toxic to dogs.",
+      },
+      {
+        q: "Do blackbirds use bird feeders?",
+        a: "Not in the usual sense. Blackbirds are ground feeders and rarely cling to a hanging seed tube. They do take mealworms from a hanging mealworm feeder, and they feed on the ground or from low dishes. The RSPB's current 'Feed Seasonally, Feed Safely' advice is not to use bird tables or flat trays, because disease spreads more easily there.",
+      },
+      {
+        q: "Will blackbirds eat mealworms?",
+        a: "Yes. Soaked dried mealworms are one of the foods blackbirds take most readily in a garden. The RSPB lists mealworms as a suitable food. Offer them in a hanging mealworm feeder, or scatter a small amount on the ground and clear anything left by dusk, following current RSPB guidance.",
+      },
+      {
+        q: "What is the difference between a male and female blackbird?",
+        a: "The male is jet black with a bright orange-yellow beak and a yellow eye-ring. The female is mainly dark brown, often with some spots and streaks on the breast, and a duller beak that varies from brown to yellow. Young blackbirds are also brown and mottled. A brown bird following a black one in the garden is usually a female, not a different species.",
       },
       {
         q: "Will blackbirds eat apples?",
-        a: "Yes. Windfalls left where they fall under a tree are a natural winter food. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground, so leave windfalls rather than adding a pile of fruit, and clear any that rot. Do not put out cooked or salted food.",
+        a: "Yes. Windfalls left where they fall under a tree are a natural winter food. You can also put out halved apples. The RSPB's current guidance advises against scattering foods other than small amounts of mealworms on the ground, so leave windfalls rather than adding a pile of fruit, and clear any that rot. Do not put out cooked or salted food.",
       },
       {
         q: "When do blackbirds nest?",
-        a: "The RSPB says they usually nest from March to August and can raise several broods each year, often in a bush, hedge, tree or climber close to the ground. The female builds the cup nest and lays roughly three or four eggs.",
+        a: "The RSPB says they usually nest from March to August and can raise several broods each year, often in a bush, hedge, tree or climber close to the ground. The female builds the cup nest of twigs and grass, bound with mud, and lays roughly three or four eggs.",
       },
       {
         q: "Do UK blackbirds migrate?",
-        a: "Most stay all year. The RSPB says some northern birds move south in winter, and that large numbers from northern Europe arrive in autumn to spend winter here.",
+        a: "Most stay all year. The RSPB says some northern birds move south in winter, and that large numbers from northern Europe arrive in autumn to spend the milder UK winter here.",
       },
     ],
   },
@@ -1520,6 +1549,8 @@ export function birdSearchTitle(bird: Bird): string {
       return "What do dunnocks eat in the UK";
     case "song-thrush":
       return "What do song thrushes eat";
+    case "blackbird":
+      return "What do blackbirds eat in the UK";
     case "siskin":
       return "What do siskins eat in the UK";
     case "house-sparrow":
@@ -1541,6 +1572,8 @@ export function birdSearchDescription(bird: Bird): string {
       return "Dunnocks, also called hedge sparrows, take insects, small seeds and a few soaked mealworms on the ground. How to tell one from a wren or a house sparrow.";
     case "house-sparrow":
       return "House sparrows in a UK garden take sunflower hearts and mixed seed, in hanging feeders. How to recognise one and where it nests.";
+    case "blackbird":
+      return "Blackbirds are ground feeders that eat worms, insects, berries and fruit. How to feed them in a UK garden in winter: mealworms, apples and what to avoid.";
     default:
       return `What to feed a ${bird.name.toLowerCase()} in a UK garden, plus how to recognise one and where it nests.`;
   }
