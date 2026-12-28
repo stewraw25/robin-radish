@@ -53,6 +53,10 @@ export default function HomePage() {
     "last-frost-planting-out",
     "winter-vegetable-jobs-december-february",
     "growing-vegetables-small-uk-garden",
+    "april-gardening-jobs",
+    "may-gardening-jobs",
+    "preparing-uk-vegetable-soil",
+    "mulching-uk-vegetable-garden",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));
   const monthNumber = Number(londonToday().slice(5, 7));

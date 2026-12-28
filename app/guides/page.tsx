@@ -39,6 +39,14 @@ export default function GuidesPage() {
           <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             shop
           </Link>
+          {" · "}
+          <Link href="/guides/april-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            April jobs
+          </Link>
+          {" · "}
+          <Link href="/guides/may-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            May jobs
+          </Link>
           .
         </p>
       </header>
