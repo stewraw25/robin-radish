@@ -24,7 +24,7 @@ import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
 export const metadata = pageMeta({
   title: "Robin & Radish | Grow food and feed garden birds",
   description:
-    "A UK garden guide for growing vegetables and herbs at home and feeding garden birds. Weekly jobs, a sowing planner, 2027 printed calendar and starter guides.",
+    "A UK garden guide for growing vegetables and herbs at home and feeding garden birds. Weekly jobs, a sowing planner and 2027 printed calendars.",
   path: "/",
   absoluteTitle: true,
 });

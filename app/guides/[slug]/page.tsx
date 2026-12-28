@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const guide = getGuide(slug);
   if (!guide) return {};
   return pageMeta({
-    title: guide.title,
+    title: guide.seoTitle || guide.title,
     description: guide.description,
     path: `/guides/${guide.slug}`,
     type: "article",
@@ -82,7 +82,21 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             print shop
           </Link>
-          .
+          . Our other two £24 A3 wall calendars are the{" "}
+          <Link
+            href="/shop#cut-flower-calendar-2027"
+            className="font-medium text-foreground underline decoration-soil/60 underline-offset-2"
+          >
+            2027 UK Cut Flower &amp; Flower Garden Sowing Calendar
+          </Link>{" "}
+          and the{" "}
+          <Link
+            href="/shop#seasonal-fruit-veg-kitchen-calendar"
+            className="font-medium text-foreground underline decoration-soil/60 underline-offset-2"
+          >
+            dateless UK Seasonal Fruit &amp; Veg Kitchen Calendar
+          </Link>
+          , both with free UK postage.
         </p>
         <div className="mt-4 flex flex-wrap gap-3 text-sm">
           <a
