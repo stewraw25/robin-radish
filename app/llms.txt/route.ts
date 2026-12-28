@@ -83,7 +83,7 @@ export function GET() {
   lines.push(`- [About](${absoluteUrl("/about")})`);
   lines.push(`- [Editorial policy](${absoluteUrl("/editorial-policy")}): how guides are researched and which official sources are used`);
   lines.push(`- [Affiliate disclosure](${absoluteUrl("/disclosure")})`);
-  lines.push(`- [Contact](${absoluteUrl("/contact")})`);
+  lines.push(`- [Contact](${absoluteUrl("/contact")}): enquiries go through Stewart's existing Jobber request form`);
   lines.push("");
 
   return new Response(lines.join("\n"), {

@@ -48,7 +48,13 @@ export default function HomePage() {
   const weeks = getWeeks();
   const week = pickCurrentWeek(weeks);
   const upcoming = weeks.filter((item) => week && item.weekOf > week.weekOf).sort((a, b) => a.weekOf.localeCompare(b.weekOf)).slice(0, 2);
-  const guides = getGuides();
+  const homepageGuideSlugsToSkip = new Set([
+    "companion-planting-uk-vegetables",
+    "last-frost-planting-out",
+    "winter-vegetable-jobs-december-february",
+    "growing-vegetables-small-uk-garden",
+  ]);
+  const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));
   const monthNumber = Number(londonToday().slice(5, 7));
   const featuredBirds = ["robin", "blue-tit", "goldfinch", "blackbird"]
     .map((slug) => birds.find((bird) => bird.slug === slug))

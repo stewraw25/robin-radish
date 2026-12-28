@@ -96,6 +96,14 @@ export default function ShopPage() {
           <Link href="/guides/best-gifts-uk-allotment-gardeners" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             gifts for allotment gardeners
           </Link>
+          ,{" "}
+          <Link href="/guides/growing-vegetables-small-uk-garden" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            small UK garden
+          </Link>
+          {" "}and{" "}
+          <Link href="/guides/last-frost-planting-out" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            last frost and planting out
+          </Link>
           .
         </p>
       </header>
