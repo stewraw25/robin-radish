@@ -16,6 +16,8 @@
 - [2027 cut flower calendar](https://robinandradish.co.uk/shop/#cut-flower-calendar-2027): printed A3 wall calendar of UK flower sowing, hardening off, pinching and cutting notes, £24
 - [Seasonal fruit and veg kitchen calendar](https://robinandradish.co.uk/shop/#seasonal-fruit-veg-kitchen-calendar): dateless, reusable printed A3 perpetual wall calendar of UK seasonal fruit and vegetables, £24
 - [Sowing planner](https://robinandradish.co.uk/planner/): pick crops and region to get sowing windows
+- [Crop rotation planner](https://robinandradish.co.uk/rotation-planner/): pick last year's crop family for each bed and see a suggested family for this year
+- [UK Growing Planner Pack](https://robinandradish.co.uk/shop/): printable undated bed-layout, seed inventory and sowing-log sheets, £6
 - [Bird food quiz](https://robinandradish.co.uk/quiz/): which food suits which garden birds
 - [What bird is in my garden](https://robinandradish.co.uk/birds/identify/): a size, colour and behaviour chooser that links to species pages
 - [Ireland sowing dates](https://robinandradish.co.uk/ie/sowing/): sowing ranges for Ireland
@@ -38,6 +40,9 @@
 - [A UK seed-starting calendar](https://robinandradish.co.uk/guides/seed-starting-calendar/): When to start vegetable and herb seeds in a UK garden, month by month, for the south and the north. The same ranges as the sowing planner, not a forecast.
 - [A wildlife-friendly garden at Christmas](https://robinandradish.co.uk/guides/christmas-wildlife-friendly-garden/): A short UK Christmas garden guide: usual winter bird feeding, no roast fat, and leave hedgehog nests alone. No product list.
 - [Aphids without a spray](https://robinandradish.co.uk/guides/aphids-without-sprays/): What to do about aphids on UK beans, chillies and soft growth, using your fingers, water and the insects that eat them.
+- [April jobs in a UK garden](https://robinandradish.co.uk/guides/april-gardening-jobs/): April jobs in a UK garden: sow hardy crops outdoors if the soil is fit, plant potatoes, thin seedlings, and keep tender plants under cover.
+- [Beginner's UK vegetable garden planning guide](https://robinandradish.co.uk/guides/beginners-vegetable-garden-planning/): How to plan a UK vegetable garden from scratch, covering crop rotation, bed layout, what to grow and how to track your plot through the year.
+- [Best gifts for UK allotment and vegetable gardeners](https://robinandradish.co.uk/guides/best-gifts-uk-allotment-gardeners/): Practical gift ideas for someone with an allotment or vegetable patch in the UK, from sowing calendars and planners to tools and seed subscriptions.
 - [Big Garden Birdwatch 2027](https://robinandradish.co.uk/guides/big-garden-birdwatch/): The RSPB Big Garden Birdwatch 2027 is on 29 to 31 January. How to count for one hour, and how to prepare a UK garden, from official RSPB guidance.
 - [Bird feeder buying guide](https://robinandradish.co.uk/guides/bird-feeder-buying-guide/): How to choose a hanging feeder, a nyjer feeder or a suet cage for a UK garden, following the RSPB's current advice against bird tables. No prices or rankings.
 - [Bird food for winter](https://robinandradish.co.uk/guides/bird-food-for-winter/): From 1 November to 30 April the RSPB says you can offer seeds and peanuts as well as mealworms and suet, in hanging feeders that stay clean and dry. Bread is not on that list.
@@ -45,6 +50,7 @@
 - [Carrot fly on the vegetable row](https://robinandradish.co.uk/guides/carrot-fly/): How carrot fly shows up in a UK garden, and the covers, timing and thinning that limit the damage.
 - [Christmas gifts for UK gardeners](https://robinandradish.co.uk/guides/christmas-gifts-for-gardeners/): Plain gift ideas for a UK gardener or someone who feeds garden birds, with example Amazon listings. Not a ranking, and no prices or reviews.
 - [Cleaning bird feeders](https://robinandradish.co.uk/guides/feeder-hygiene/): Clean bird feeders every week, following RSPB advice, and what to do if finches look ill, including Garden Wildlife Health guidance on trichomonosis.
+- [Companion planting for UK vegetables](https://robinandradish.co.uk/guides/companion-planting-uk-vegetables/): A cautious UK note on companion planting: useful neighbours, what not to treat as a pest cure, and why spacing and rotation still matter more.
 - [Compost for a small plot](https://robinandradish.co.uk/guides/compost-small-plot/): How to make compost in a small UK garden, what to leave out of the heap, and how to use it on a vegetable bed.
 - [Composting in a UK winter](https://robinandradish.co.uk/guides/composting-in-winter/): How to keep a compost heap going in a UK winter, when to spread finished compost, and why wet soil should be left undug. The heap slows down, which is normal.
 - [Crop rotation for a small plot](https://robinandradish.co.uk/guides/crop-rotation/): A practical crop rotation for a UK bed that is too small for a textbook four-year plan, using the plant families on this site.
@@ -56,15 +62,21 @@
 - [Garden birds in a UK winter](https://robinandradish.co.uk/guides/garden-birds-in-winter/): How to help robins and other garden birds through a UK winter: hanging feeders, seasonal food, water, and cover. Follows the RSPB's current seasonal advice.
 - [Garlic and broad beans over winter](https://robinandradish.co.uk/guides/garlic-and-broad-beans-over-winter/): How to plant garlic and hardy broad beans for a UK winter, by region, and when to leave the bed alone.
 - [Growing Chillies from Seed in Winter](https://robinandradish.co.uk/guides/growing-chillies-from-seed/): How to sow chillies from seed in a UK January or February, including warmth for germination, potting on, and when plants can go into a greenhouse.
+- [Growing vegetables in a small UK garden](https://robinandradish.co.uk/guides/growing-vegetables-small-uk-garden/): How to grow useful vegetables in a small UK garden: one reachable bed, a short crop list, paths you can stand on, and when pots are the better choice.
 - [Growing vegetables in containers](https://robinandradish.co.uk/guides/growing-in-containers/): Which vegetables and herbs are worth growing in pots in the UK, how deep the pot needs to be, and why watering matters more than the compost brand.
 - [Hardening off seedlings](https://robinandradish.co.uk/guides/hardening-off/): How to move UK seedlings from a windowsill or greenhouse outside without losing them to wind or a cold night.
 - [Hedgehogs in a UK winter garden](https://robinandradish.co.uk/guides/hedgehog-hibernation/): How to help hedgehogs hibernate in a UK garden, from official BHPS and People's Trust for Endangered Species advice.
 - [Herbs for a small space](https://robinandradish.co.uk/guides/herbs-small-space/): A short list of herbs that earn a UK windowsill or a metre of bed, and which ones need a pot of their own.
 - [How long do vegetable seeds last? Checking old packets and testing germination](https://robinandradish.co.uk/guides/checking-old-vegetable-seeds/): A practical UK guide to vegetable seed lifespan, how to test old packets on damp kitchen paper, how to store leftover seed, and what to replace first for 2027.
+- [How many vegetable plants for a UK household](https://robinandradish.co.uk/guides/how-many-vegetable-plants-uk/): A cautious starting list of how many UK vegetable plants or how long a row to grow, so a first plot is not filled with more than you will pick.
 - [How to attract robins to a UK garden](https://robinandradish.co.uk/guides/attracting-robins/): Attract robins with mealworms in a hanging feeder, some cover, and an open-fronted nest box. They hold a winter territory and keep singing then.
 - [How to chit seed potatoes](https://robinandradish.co.uk/guides/chitting-potatoes/): When to buy seed potatoes in the UK, how to chit them in a frost-free place, and when to plant early and maincrop types.
 - [January jobs in a UK garden](https://robinandradish.co.uk/guides/january-gardening-jobs/): January jobs in a UK garden and allotment: harvest winter crops, plant garlic if the soil allows, start leeks and onions under cover, and plan ahead.
+- [Last frost and planting out tender crops](https://robinandradish.co.uk/guides/last-frost-planting-out/): How to judge the last frost in a UK garden and when to plant out tomatoes, courgettes, beans and other tender crops, without treating a book date as a promise.
 - [March jobs in a UK garden](https://robinandradish.co.uk/guides/march-gardening-jobs/): March jobs in a UK garden: sow hardy crops if the soil is fit, plant onion sets, and keep tender seed under cover.
+- [May jobs in a UK garden](https://robinandradish.co.uk/guides/may-gardening-jobs/): May jobs in a UK garden: plant out tender crops in the south after frost risk eases, sow beans, earth up potatoes, and keep fleece for a cold night.
+- [Month-by-month UK allotment sowing calendar](https://robinandradish.co.uk/guides/month-by-month-sowing-calendar/): A complete month-by-month UK allotment sowing guide, covering what to sow indoors, outdoors and under cover from January through December.
+- [Mulching a UK vegetable garden](https://robinandradish.co.uk/guides/mulching-uk-vegetable-garden/): How to mulch a UK vegetable bed with compost or well-rotted manure, when to spread it, and which crops should not sit on fresh manure.
 - [National Nest Box Week: 14–21 Feb 2027](https://robinandradish.co.uk/guides/national-nest-box-week/): National Nest Box Week runs 14 to 21 February 2027. When and where to put up a nest box, the right hole sizes and siting tips for UK garden birds.
 - [Nest boxes for garden birds](https://robinandradish.co.uk/guides/nest-boxes/): Which UK garden birds use a hole box, which need an open front, and where to put a box so it has a chance of being used.
 - [Netting fruit without trapping birds](https://robinandradish.co.uk/guides/netting-soft-fruit/): How to net fruit and brassicas in a UK garden so pigeons and bullfinches stay off the crop and birds are not caught in the mesh.
@@ -72,6 +84,7 @@
 - [Plan Your UK Vegetable Plot for 2027](https://robinandradish.co.uk/guides/planning-a-veg-plot-2027/): Plan your UK veg plot for 2027 this winter: sketch the beds, plan crop rotation and order seed early. A simple, practical step-by-step guide.
 - [Planting bare-root fruit bushes](https://robinandradish.co.uk/guides/bare-root-fruit-bushes/): How to plant bare-root fruit bushes in the UK between autumn and early spring, including hole size, soaking, and when to wait. RHS timing.
 - [Prepare a UK Allotment for Spring](https://robinandradish.co.uk/guides/getting-allotment-ready-for-spring/): Late-winter jobs to prepare a UK allotment or vegetable bed for spring: clearing old crops, compost, wet soil, seedbeds, soil tests, rotation and supports.
+- [Preparing soil for a UK vegetable bed](https://robinandradish.co.uk/guides/preparing-uk-vegetable-soil/): How to prepare UK vegetable soil: leave wet clay alone, check drainage, add compost on the surface, and keep paths off the growing bed.
 - [Raised beds for vegetables](https://robinandradish.co.uk/guides/raised-beds/): Size, materials and filling for a raised vegetable bed in a UK garden, including timber to avoid on a food bed.
 - [Saving vegetable seed](https://robinandradish.co.uk/guides/saving-seed/): Which UK garden vegetables are worth saving seed from, which ones will not come true, and how to dry and store a small packet.
 - [Slugs without pellets](https://robinandradish.co.uk/guides/slugs-without-pellets/): How to protect UK seedlings from slugs without pellets: where they hide, what to pick off, and which barriers are worth trying.
@@ -86,12 +99,17 @@
 - [UK patio, balcony and container veg guide](https://robinandradish.co.uk/guides/patio-balcony-and-container-veg-uk/): Pot sizes by crop for UK patios and balconies, peat-free compost mixes, a watering and feeding table, crop picks for sunny and shaded balconies, succession crops, compact varieties and common questions.
 - [UK seed starting, propagation and cuttings guide](https://robinandradish.co.uk/guides/seed-starting-propagation-and-cuttings-uk/): Where and when to start seed in the UK on a windowsill, in a heated propagator or in a cold frame, how to avoid damping off and prick out seedlings, a softwood, semi-ripe and hardwood cuttings calendar, and common questions.
 - [UK unheated greenhouse and polytunnel sowing guide](https://robinandradish.co.uk/guides/unheated-greenhouse-and-polytunnel-sowing/): Month-by-month sowing in a UK unheated greenhouse or polytunnel: venting, shading and watering, crops that stretch the season, and organic pest fixes.
+- [UK vegetable harvest calendar](https://robinandradish.co.uk/guides/uk-vegetable-harvest-calendar/): When to harvest common UK vegetables and herbs, month by month, using the same south and north ranges as the sowing planner.
+- [UK vegetable spacing and planting distances](https://robinandradish.co.uk/guides/uk-vegetable-spacing-guide/): Typical UK spacing for common vegetables and herbs, taken from the crop pages on this site. General garden practice, not a rule for every variety.
 - [Water for garden birds](https://robinandradish.co.uk/guides/water-for-garden-birds/): How to offer drinking and bathing water to UK garden birds in a freeze and in a dry spell, and what not to add to it.
+- [Watering a UK vegetable garden](https://robinandradish.co.uk/guides/watering-uk-vegetable-garden/): How to water UK vegetables without a fixed timetable: feel the soil, soak the roots, and give extra care to pots, beans and salads in dry weather.
 - [What to do with a real Christmas tree in the garden](https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/): Practical UK ways to reuse a real Christmas tree after Christmas: wildlife shelter, pine-needle mulch, composting, pea sticks, and caring for a pot-grown tree.
+- [What to sow in January, February and March in the UK](https://robinandradish.co.uk/guides/what-to-sow-january-february-march/): A complete guide to what you can sow in the UK in January, February and March, covering greenhouse, windowsill, polytunnel and outdoor sowings.
 - [What to sow in winter](https://robinandradish.co.uk/guides/what-to-sow-in-winter/): What to sow or plant in a UK winter: garlic and hardy beans when the soil allows, a few windowsill trays, and what to leave until spring.
 - [What to sow when in a UK garden](https://robinandradish.co.uk/guides/what-to-sow-when/): A month-by-month hub for what to sow when in a UK garden, linking the crop guides already on this site.
 - [Winter pruning of fruit bushes](https://robinandradish.co.uk/guides/winter-pruning-fruit-bushes/): How to prune currants, gooseberries, raspberries, apples and pears in a UK winter, and which fruit to leave until summer.
 - [Winter sowing in a UK garden](https://robinandradish.co.uk/guides/winter-sowing/): How to sow and plant in a UK winter: garlic and hardy beans when the soil allows, a few trays under cover, and hardy seed in pots left outdoors. Tender crops can wait.
+- [Winter vegetable jobs from December to February](https://robinandradish.co.uk/guides/winter-vegetable-jobs-december-february/): A short UK vegetable-plot checklist for December, January and February: harvest, stores, wet soil, garlic, and the few sowings that still make sense.
 
 ## Crops
 - [How to grow broad beans](https://robinandradish.co.uk/grow/broad-beans/)
@@ -193,4 +211,4 @@
 - [About](https://robinandradish.co.uk/about/)
 - [Editorial policy](https://robinandradish.co.uk/editorial-policy/): how guides are researched and which official sources are used
 - [Affiliate disclosure](https://robinandradish.co.uk/disclosure/)
-- [Contact](https://robinandradish.co.uk/contact/)
+- [Contact](https://robinandradish.co.uk/contact/): enquiries go through Stewart's existing Jobber request form

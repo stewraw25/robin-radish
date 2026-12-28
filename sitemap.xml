@@ -87,6 +87,13 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/rotation-planner/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/rotation-planner/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/rotation-planner/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/quiz/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/quiz/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/quiz/" />
@@ -939,6 +946,30 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/april-gardening-jobs/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/april-gardening-jobs/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/april-gardening-jobs/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/beginners-vegetable-garden-planning/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/beginners-vegetable-garden-planning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/beginners-vegetable-garden-planning/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/best-gifts-uk-allotment-gardeners/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/best-gifts-uk-allotment-gardeners/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/best-gifts-uk-allotment-gardeners/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/big-garden-birdwatch/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/big-garden-birdwatch/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/big-garden-birdwatch/" />
@@ -991,6 +1022,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/feeder-hygiene/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/feeder-hygiene/" />
 <lastmod>2026-12-01</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/companion-planting-uk-vegetables/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/companion-planting-uk-vegetables/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/companion-planting-uk-vegetables/" />
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1083,6 +1122,14 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/growing-vegetables-small-uk-garden/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/growing-vegetables-small-uk-garden/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/growing-vegetables-small-uk-garden/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/growing-in-containers/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/growing-in-containers/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/growing-in-containers/" />
@@ -1123,6 +1170,14 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/how-many-vegetable-plants-uk/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/how-many-vegetable-plants-uk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/how-many-vegetable-plants-uk/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/attracting-robins/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/attracting-robins/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/attracting-robins/" />
@@ -1147,10 +1202,42 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/last-frost-planting-out/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/last-frost-planting-out/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/last-frost-planting-out/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/march-gardening-jobs/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/march-gardening-jobs/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/march-gardening-jobs/" />
 <lastmod>2026-11-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/may-gardening-jobs/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/may-gardening-jobs/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/may-gardening-jobs/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/month-by-month-sowing-calendar/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/month-by-month-sowing-calendar/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/month-by-month-sowing-calendar/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/mulching-uk-vegetable-garden/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/mulching-uk-vegetable-garden/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/mulching-uk-vegetable-garden/" />
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1207,6 +1294,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/getting-allotment-ready-for-spring/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/getting-allotment-ready-for-spring/" />
 <lastmod>2026-12-21</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/preparing-uk-vegetable-soil/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/preparing-uk-vegetable-soil/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/preparing-uk-vegetable-soil/" />
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1323,6 +1418,22 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/uk-vegetable-harvest-calendar/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/uk-vegetable-harvest-calendar/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/uk-vegetable-harvest-calendar/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/uk-vegetable-spacing-guide/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/uk-vegetable-spacing-guide/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/uk-vegetable-spacing-guide/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/water-for-garden-birds/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/water-for-garden-birds/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/water-for-garden-birds/" />
@@ -1331,10 +1442,26 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://robinandradish.co.uk/guides/watering-uk-vegetable-garden/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/watering-uk-vegetable-garden/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/watering-uk-vegetable-garden/" />
+<lastmod>2026-12-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/</loc>
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/christmas-tree-in-the-garden/" />
 <lastmod>2026-12-19</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/what-to-sow-january-february-march/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/what-to-sow-january-february-march/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/what-to-sow-january-february-march/" />
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1367,6 +1494,14 @@
 <xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/winter-sowing/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/winter-sowing/" />
 <lastmod>2026-11-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://robinandradish.co.uk/guides/winter-vegetable-jobs-december-february/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://robinandradish.co.uk/guides/winter-vegetable-jobs-december-february/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://robinandradish.co.uk/guides/winter-vegetable-jobs-december-february/" />
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
