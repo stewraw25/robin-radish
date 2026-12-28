@@ -237,6 +237,18 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
           Sowing calendar
         </Link>
+        {bird.slug === "blackbird" ? (
+          <>
+            <span className="text-muted-foreground"> · </span>
+            <Link href="/guides/big-garden-birdwatch" className="underline decoration-soil/60 underline-offset-2">
+              Big Garden Birdwatch 2027
+            </Link>
+            <span className="text-muted-foreground"> · </span>
+            <Link href="/birds/song-thrush" className="underline decoration-soil/60 underline-offset-2">
+              Song thrush
+            </Link>
+          </>
+        ) : null}
         {bird.slug === "bullfinch" ? (
           <>
             <span className="text-muted-foreground"> · </span>
