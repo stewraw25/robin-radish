@@ -42,6 +42,8 @@ export function GET() {
   lines.push(`- [2027 cut flower calendar](${absoluteUrl("/shop")}#cut-flower-calendar-2027): printed A3 wall calendar of UK flower sowing, hardening off, pinching and cutting notes, £24`);
   lines.push(`- [Seasonal fruit and veg kitchen calendar](${absoluteUrl("/shop")}#seasonal-fruit-veg-kitchen-calendar): dateless, reusable printed A3 perpetual wall calendar of UK seasonal fruit and vegetables, £24`);
   lines.push(`- [Sowing planner](${absoluteUrl("/planner")}): pick crops and region to get sowing windows`);
+  lines.push(`- [Crop rotation planner](${absoluteUrl("/rotation-planner")}): pick last year's crop family for each bed and see a suggested family for this year`);
+  lines.push(`- [UK Growing Planner Pack](${absoluteUrl("/shop")}): printable undated bed-layout, seed inventory and sowing-log sheets, £6`);
   lines.push(`- [Bird food quiz](${absoluteUrl("/quiz")}): which food suits which garden birds`);
   lines.push(`- [What bird is in my garden](${absoluteUrl("/birds/identify")}): a size, colour and behaviour chooser that links to species pages`);
   lines.push(`- [Ireland sowing dates](${absoluteUrl("/ie/sowing")}): sowing ranges for Ireland`);
@@ -81,7 +83,7 @@ export function GET() {
   lines.push(`- [About](${absoluteUrl("/about")})`);
   lines.push(`- [Editorial policy](${absoluteUrl("/editorial-policy")}): how guides are researched and which official sources are used`);
   lines.push(`- [Affiliate disclosure](${absoluteUrl("/disclosure")})`);
-  lines.push(`- [Contact](${absoluteUrl("/contact")})`);
+  lines.push(`- [Contact](${absoluteUrl("/contact")}): enquiries go through Stewart's existing Jobber request form`);
   lines.push("");
 
   return new Response(lines.join("\n"), {

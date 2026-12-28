@@ -84,7 +84,7 @@ export function SowingPlanner({ initialMonth }: { initialMonth: number }) {
         </fieldset>
       </div>
 
-      <p className="text-sm text-muted-foreground">
+      <p className="text-sm text-muted-foreground" aria-live="polite">
         {total} {total === 1 ? "crop" : "crops"} to sow, plant or pick in {monthLabel(month)} in {regionName}. These are general ranges, not a forecast for your garden.
       </p>
 

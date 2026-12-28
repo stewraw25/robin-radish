@@ -74,7 +74,7 @@ export function GuideBody({ blocks }: { blocks: Block[] }) {
               className="overflow-x-auto rounded-xl border border-border focus-visible:outline-2 focus-visible:outline-offset-2"
               tabIndex={0}
               role="region"
-              aria-label="Table"
+              aria-label="Scrollable table"
             >
               <table className="w-full min-w-[36rem] border-collapse text-left text-sm leading-relaxed">
                 <thead className="bg-muted/60">

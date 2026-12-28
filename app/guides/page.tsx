@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Starter guides",
-  description: "UK guides on sowing, hardening off, blight, slugs, compost, and feeding garden birds.",
+  description: "UK guides on sowing, harvest, spacing, frost, compost, small gardens and feeding garden birds.",
   path: "/guides",
 });
 
@@ -21,6 +21,33 @@ export default function GuidesPage() {
         <h1 className="font-heading text-4xl">Starter guides</h1>
         <p className="mt-3 text-lg text-muted-foreground">
           Short, evergreen notes for a UK garden. They stay put while the weekly jobs change. Written by Robin & Radish. No product scores.
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Planning tools:{" "}
+          <Link href="/planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            sowing planner
+          </Link>
+          {" · "}
+          <Link href="/rotation-planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            crop rotation planner
+          </Link>
+          {" · "}
+          <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            2027 sowing calendar
+          </Link>
+          {" · "}
+          <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            shop
+          </Link>
+          {" · "}
+          <Link href="/guides/april-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            April jobs
+          </Link>
+          {" · "}
+          <Link href="/guides/may-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            May jobs
+          </Link>
+          .
         </p>
       </header>
       <PageBanner kind="kale" />

@@ -36,6 +36,14 @@ export default function GrowIndex() {
         <Link href="/planner" className="font-medium underline decoration-soil/60 underline-offset-2">
           Sowing planner
         </Link>
+        <span className="text-muted-foreground"> · </span>
+        <Link href="/guides/uk-vegetable-spacing-guide" className="font-medium underline decoration-soil/60 underline-offset-2">
+          Spacing guide
+        </Link>
+        <span className="text-muted-foreground"> · </span>
+        <Link href="/guides/watering-uk-vegetable-garden" className="font-medium underline decoration-soil/60 underline-offset-2">
+          Watering
+        </Link>
       </p>
     </div>
   );

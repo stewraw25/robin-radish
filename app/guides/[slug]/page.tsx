@@ -37,7 +37,12 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
   const guide = getGuide(slug);
   if (!guide) notFound();
   const path = `/guides/${guide.slug}`;
-  const others = getGuides().filter((item) => item.slug !== guide.slug).slice(0, 3);
+  const sameCategory = getGuides().filter((item) => item.category === guide.category && item.slug !== guide.slug);
+  const start = Math.max(
+    0,
+    sameCategory.findIndex((item) => item.slug > guide.slug),
+  );
+  const others = [...sameCategory.slice(start), ...sameCategory.slice(0, start)].slice(0, 4);
 
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
@@ -122,7 +127,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           <ul className="mt-3 space-y-2">
             {others.map((item) => (
               <li key={item.slug}>
-                <Link href={`/guides/${item.slug}`} className="underline decoration-soil/60 underline-offset-2">
+                <Link href={`/guides/${item.slug}`} className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                   {item.title}
                 </Link>
               </li>
