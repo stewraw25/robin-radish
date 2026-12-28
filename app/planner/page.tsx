@@ -41,6 +41,10 @@ export default function PlannerPage() {
           <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             shop
           </Link>
+          . Where a crop family sits next year is a separate job: use the{" "}
+          <Link href="/rotation-planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            crop rotation planner
+          </Link>
           .
         </p>
       </header>

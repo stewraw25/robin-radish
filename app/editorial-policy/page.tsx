@@ -1,6 +1,7 @@
 import Link from "@/components/app-link";
 import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { JOBBER_REQUEST_FORM_URL } from "@/lib/jobber";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE, getContactEmail, SITE_NAME } from "@/lib/site";
 
@@ -60,7 +61,11 @@ export default function EditorialPolicyPage() {
           <Link href="/contact" className="underline decoration-soil/60 underline-offset-2">
             contact
           </Link>{" "}
-          page
+          page, which links to Stewart&apos;s{" "}
+          <a className="underline underline-offset-2" href={JOBBER_REQUEST_FORM_URL} target="_blank" rel="noopener noreferrer">
+            Jobber request form
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
           {email ? (
             <>
               {" "}

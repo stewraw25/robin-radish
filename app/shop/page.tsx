@@ -79,6 +79,25 @@ export default function ShopPage() {
           </Link>{" "}
           pages, for a screen or a home printer.
         </p>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          Planning notes that sit with these prints:{" "}
+          <Link href="/guides/uk-vegetable-harvest-calendar" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            harvest calendar
+          </Link>
+          ,{" "}
+          <Link href="/guides/uk-vegetable-spacing-guide" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            spacing guide
+          </Link>
+          ,{" "}
+          <Link href="/rotation-planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            crop rotation planner
+          </Link>
+          {" "}and{" "}
+          <Link href="/guides/best-gifts-uk-allotment-gardeners" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            gifts for allotment gardeners
+          </Link>
+          .
+        </p>
       </header>
       <PageBanner kind="lettuce-leaves" />
 
