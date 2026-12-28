@@ -29,6 +29,10 @@ export function GET() {
   lines.push("");
 
   lines.push("## Start here");
+  lines.push(`- [Home](${absoluteUrl("/")}): the starting page for UK vegetable growing and garden bird feeding`);
+  lines.push(`- [All guides](${absoluteUrl("/guides")}): the index of every UK growing and garden bird guide`);
+  lines.push(`- [Grow vegetables and herbs](${absoluteUrl("/grow")}): sowing, planting, spacing and basic care for common UK vegetables and herbs`);
+  lines.push(`- [Garden birds](${absoluteUrl("/birds")}): UK garden bird pages, what each bird eats, and the similar-species comparisons`);
   lines.push(`- [Start here](${absoluteUrl("/start-here")}): a short path through the sowing planner, bird food quiz, this month, and the first guides`);
   lines.push(`- [This week](${absoluteUrl("/this-week")}): the weekly note on what to sow, harvest, and put in the feeder`);
   lines.push(`- [What to sow by month](${absoluteUrl("/what-to-sow")}): month-by-month sowing and planting lists for the UK`);
