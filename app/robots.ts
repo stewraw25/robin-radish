@@ -14,6 +14,7 @@ export const dynamic = "force-static";
  *   AI Overviews, which use Googlebot. Allowed so Gemini can cite the site; remove it to opt out.
  */
 const AI_CRAWLERS = [
+  "Googlebot",
   "Bingbot",
   "OAI-SearchBot",
   "ChatGPT-User",
@@ -23,6 +24,7 @@ const AI_CRAWLERS = [
   "Google-Extended",
   "ClaudeBot",
   "Claude-SearchBot",
+  "Applebot",
   "Applebot-Extended",
   "DuckAssistBot",
   "CCBot",
