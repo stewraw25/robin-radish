@@ -43,9 +43,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!month) return {};
   const note = monthNotes[month.value];
   if (!note) return {};
+  const isJanuary = month.value === 1;
   return pageMeta({
-    title: `What to sow in ${month.label}`,
-    description: `What to sow, plant and harvest in ${month.label} in the UK. North and south ranges. ${note.hook}`,
+    title: isJanuary ? "Seeds to sow in January UK" : `What to sow in ${month.label}`,
+    description: isJanuary
+      ? "Seeds to sow in January in the UK: leeks and onions under cover, garlic and shallots if the soil is workable, and north and south ranges."
+      : `What to sow, plant and harvest in ${month.label} in the UK. North and south ranges. ${note.hook}`,
     path: `/what-to-sow/${month.slug}`,
     type: "article",
   });
@@ -171,6 +174,42 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
         </p>
         <MonthReading month={month.value} />
       </section>
+
+      {[1, 2].includes(month.value) ? (
+        <aside
+          className="mt-12 max-w-3xl rounded-xl border border-border bg-muted/40 p-6 print:hidden"
+          aria-label="Robin & Radish printed wall calendars"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wide text-robin">Robin &amp; Radish prints</p>
+          <h2 className="mt-1 font-heading text-2xl">Plan the year on the wall</h2>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            January and February are planning months. Our three printed A3 wall calendars are £24 each, with free UK
+            postage: the{" "}
+            <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+              2027 UK Vegetable Sowing Calendar
+            </Link>
+            , the{" "}
+            <Link
+              href="/shop#cut-flower-calendar-2027"
+              className="font-medium text-foreground underline decoration-soil/60 underline-offset-2"
+            >
+              2027 UK Cut Flower &amp; Flower Garden Sowing Calendar
+            </Link>{" "}
+            and the{" "}
+            <Link
+              href="/shop#seasonal-fruit-veg-kitchen-calendar"
+              className="font-medium text-foreground underline decoration-soil/60 underline-offset-2"
+            >
+              dateless UK Seasonal Fruit &amp; Veg Kitchen Calendar
+            </Link>
+            . See all three in the{" "}
+            <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+              print shop
+            </Link>
+            .
+          </p>
+        </aside>
+      ) : null}
 
       <section className="mt-12 max-w-3xl space-y-4 print:hidden">
         <h2 className="font-heading text-2xl">Seed and plants</h2>

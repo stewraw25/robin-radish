@@ -24,9 +24,14 @@ const DESCRIPTION_LIMIT = 155;
 export function fitDescription(description: string): string {
   const clean = description.replace(/\s+/g, " ").trim();
   if (clean.length <= DESCRIPTION_LIMIT) return clean;
-  const cut = clean.slice(0, DESCRIPTION_LIMIT - 1);
-  const space = cut.lastIndexOf(" ");
-  return `${(space > 80 ? cut.slice(0, space) : cut).replace(/[,:;.\s]+$/, "")}.`;
+  const cut = clean.slice(0, DESCRIPTION_LIMIT);
+  // Prefer ending on a complete sentence, so the snippet never stops mid-phrase.
+  const sentenceEnd = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "));
+  if (sentenceEnd >= 80) return cut.slice(0, sentenceEnd + 1);
+  if (/[.?!]$/.test(cut) && clean[DESCRIPTION_LIMIT] === " ") return cut;
+  const wordCut = clean.slice(0, DESCRIPTION_LIMIT - 1);
+  const space = wordCut.lastIndexOf(" ");
+  return `${(space > 80 ? wordCut.slice(0, space) : wordCut).replace(/[,:;.\s]+$/, "")}.`;
 }
 
 /** Keep the rendered title, including the layout suffix, within a sensible length. */

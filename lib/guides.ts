@@ -8,6 +8,8 @@ export type GuideCategory = "grow" | "birds";
 export type Guide = {
   slug: string;
   title: string;
+  /** Optional shorter title for the <title> tag and search snippet; the H1 keeps `title`. */
+  seoTitle?: string;
   description: string;
   date: string;
   /** Optional YYYY-MM-DD of the last substantive revision. */
@@ -31,6 +33,7 @@ function parseGuide(file: string): Guide {
     throw new Error(`${file} needs title, description and date in frontmatter`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`${file} date must be YYYY-MM-DD`);
+  const seoTitle = data.seoTitle || undefined;
   const updated = data.updated || undefined;
   if (updated && (!/^\d{4}-\d{2}-\d{2}$/.test(updated) || updated < date)) {
     throw new Error(`${file} updated must be YYYY-MM-DD and not before date`);
@@ -43,6 +46,7 @@ function parseGuide(file: string): Guide {
   return {
     slug,
     title,
+    seoTitle,
     description,
     date,
     updated,
