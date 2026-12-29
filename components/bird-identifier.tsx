@@ -50,7 +50,7 @@ export function BirdIdentifier() {
           {SIZE_OPTIONS.map((option) => (
             <label
               key={option.id}
-              className="flex cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
+              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
             >
               <input
                 type="radio"
@@ -75,7 +75,7 @@ export function BirdIdentifier() {
           {COLOUR_OPTIONS.map((option) => (
             <label
               key={option.id}
-              className="flex cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
+              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
             >
               <input
                 type="radio"
@@ -100,7 +100,7 @@ export function BirdIdentifier() {
           {BEHAVIOUR_OPTIONS.map((option) => (
             <label
               key={option.id}
-              className="flex cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
+              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
             >
               <input
                 type="radio"

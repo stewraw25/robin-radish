@@ -97,6 +97,7 @@ export function productJsonLd({
   priceGbp,
   sku,
   offerUrl,
+  digital = false,
 }: {
   name: string;
   description: string;
@@ -105,6 +106,8 @@ export function productJsonLd({
   priceGbp: string;
   sku: string;
   offerUrl?: string;
+  /** Instant PDF downloads are not posted, so they omit UK shipping details. */
+  digital?: boolean;
 }) {
   const site = getSiteUrl();
   const pageUrl = absoluteUrl(path);
@@ -126,33 +129,37 @@ export function productJsonLd({
       price: priceGbp,
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
-      shippingDetails: {
-        "@type": "OfferShippingDetails",
-        shippingRate: {
-          "@type": "MonetaryAmount",
-          value: "0",
-          currency: "GBP",
-        },
-        shippingDestination: {
-          "@type": "DefinedRegion",
-          addressCountry: "GB",
-        },
-        deliveryTime: {
-          "@type": "ShippingDeliveryTime",
-          handlingTime: {
-            "@type": "QuantitativeValue",
-            minValue: 1,
-            maxValue: 3,
-            unitCode: "DAY",
-          },
-          transitTime: {
-            "@type": "QuantitativeValue",
-            minValue: 2,
-            maxValue: 4,
-            unitCode: "DAY",
-          },
-        },
-      },
+      ...(digital
+        ? {}
+        : {
+            shippingDetails: {
+              "@type": "OfferShippingDetails",
+              shippingRate: {
+                "@type": "MonetaryAmount",
+                value: "0",
+                currency: "GBP",
+              },
+              shippingDestination: {
+                "@type": "DefinedRegion",
+                addressCountry: "GB",
+              },
+              deliveryTime: {
+                "@type": "ShippingDeliveryTime",
+                handlingTime: {
+                  "@type": "QuantitativeValue",
+                  minValue: 1,
+                  maxValue: 3,
+                  unitCode: "DAY",
+                },
+                transitTime: {
+                  "@type": "QuantitativeValue",
+                  minValue: 2,
+                  maxValue: 4,
+                  unitCode: "DAY",
+                },
+              },
+            },
+          }),
       hasMerchantReturnPolicy: {
         "@type": "MerchantReturnPolicy",
         applicableCountry: "GB",

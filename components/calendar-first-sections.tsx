@@ -24,6 +24,11 @@ type CalendarCard = {
   etsyUrl: string;
 };
 
+const HOME_CARD_IMAGES: Record<string, string> = {
+  "shop/cut-flower-calendar-cover.webp": "shop/cut-flower-calendar-cover-480.webp",
+  "shop/perpetual-calendar-cover.webp": "shop/perpetual-calendar-cover-480.webp",
+};
+
 function fromListing(item: ShopListing, kind: string): CalendarCard {
   return {
     id: item.id,
@@ -32,7 +37,12 @@ function fromListing(item: ShopListing, kind: string): CalendarCard {
     summary: item.summary,
     priceLabel: item.priceLabel,
     postage: item.postage,
-    image: item.image,
+    image: {
+      ...item.image,
+      file: HOME_CARD_IMAGES[item.image.file] ?? item.image.file,
+      width: 480,
+      height: 360,
+    },
     etsyUrl: item.etsyUrl,
   };
 }
@@ -49,10 +59,10 @@ export function WallCalendarsSection() {
       priceLabel: veg.priceLabel,
       postage: veg.postage,
       image: {
-        file: "shop/preview-v2/veg2027-01-hero-kitchen.webp",
+        file: "shop/preview-v2/veg2027-01-hero-kitchen-480.webp",
         alt: "Mockup of the Robin & Radish 2027 UK Vegetable Sowing Calendar hanging on a kitchen wall. A mockup, not a photograph.",
-        width: 1400,
-        height: 1050,
+        width: 480,
+        height: 360,
       },
       detailsHref: veg.path,
       etsyUrl: veg.etsyUrl,

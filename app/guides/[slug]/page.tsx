@@ -8,9 +8,11 @@ import { PrintGuideButton } from "@/components/print-guide-button";
 import { GuideBody } from "@/components/guide-body";
 import { JsonLd } from "@/components/json-ld";
 import { formatLongDate } from "@/lib/dates";
+import { cropsForGrowGuide, UK_REGION_NOTE, whenToSowMonths } from "@/lib/crop-care";
 import { getGuide, getGuides } from "@/lib/guides";
 import { ETSY_CALENDAR_URL, withEtsyUtm } from "@/lib/prints";
 import { articleJsonLd, faqJsonLd } from "@/lib/schema";
+import { QuickAnswer } from "@/components/quick-answer";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE } from "@/lib/site";
 
@@ -43,6 +45,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
     sameCategory.findIndex((item) => item.slug > guide.slug),
   );
   const others = [...sameCategory.slice(start), ...sameCategory.slice(0, start)].slice(0, 4);
+  const monthCrops = cropsForGrowGuide(guide.slug);
 
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
@@ -64,6 +67,22 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </p>
         <p className="mt-4 text-lg text-muted-foreground">{guide.description}</p>
       </header>
+      {monthCrops.length > 0 ? (
+        <QuickAnswer title="UK sowing, planting and harvest">
+          {monthCrops.map((crop) => (
+            <p key={crop.slug}>
+              {whenToSowMonths(crop)} {crop.note}
+            </p>
+          ))}
+          <p>{UK_REGION_NOTE}</p>
+        </QuickAnswer>
+      ) : guide.slug === "growing-in-containers" || guide.slug === "growing-vegetables-small-uk-garden" ? (
+        <QuickAnswer title="UK sowing, planting and harvest">
+          <p>
+            Sowing months stay the same in a pot or a small bed. Use the sowing planner and each crop page for the south and north ranges. {UK_REGION_NOTE}
+          </p>
+        </QuickAnswer>
+      ) : null}
       <PageBanner kind="kale" />
       {guide.hasShopLinks ? (
         <div className="mb-6">
@@ -71,7 +90,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </div>
       ) : null}
       <GuideBody blocks={guide.blocks} />
-            <aside className="mt-10 rounded-xl border border-border bg-muted/40 p-6" aria-label="Robin & Radish sowing prints">
+      <aside className="mt-10 rounded-xl border border-border bg-muted/40 p-6" aria-label="Robin & Radish sowing prints">
         <p className="text-xs font-semibold uppercase tracking-wide text-robin">Robin &amp; Radish prints</p>
         <h2 className="mt-1 font-heading text-2xl">Keep UK sowing months on your wall</h2>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
@@ -87,7 +106,11 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           <Link href="/shop" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             print shop
           </Link>
-          . Our other two £24 A3 wall calendars are the{" "}
+          . The undated{" "}
+          <Link href="/shop#uk-growing-planner-pack" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            UK Growing Planner Pack
+          </Link>{" "}
+          is £6. Our other two £24 A3 wall calendars are the{" "}
           <Link
             href="/shop#cut-flower-calendar-2027"
             className="font-medium text-foreground underline decoration-soil/60 underline-offset-2"
@@ -108,14 +131,14 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
             href={withEtsyUtm(ETSY_CALENDAR_URL, "guide-" + guide.slug)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-md bg-primary px-4 py-2 font-medium text-primary-foreground hover:opacity-90"
+            className="inline-flex min-h-11 items-center rounded-md bg-primary px-4 py-2 font-medium text-primary-foreground hover:opacity-90"
           >
             Buy the 2027 calendar on Etsy · £24
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
           <Link
             href="/shop"
-            className="inline-flex items-center rounded-md border border-border bg-background px-4 py-2 font-medium text-foreground hover:bg-muted"
+            className="inline-flex min-h-11 items-center rounded-md border border-border bg-background px-4 py-2 font-medium text-foreground hover:bg-muted"
           >
             View all prints
           </Link>

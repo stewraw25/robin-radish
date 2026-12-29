@@ -59,6 +59,7 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
+              prefetch={false}
               aria-current={active(pathname, link.href) ? "page" : undefined}
               className={cn(
                 "rounded-md px-1.5 py-2 text-sm font-medium text-foreground/80 hover:bg-secondary hover:text-foreground",
@@ -88,6 +89,7 @@ export function SiteHeader() {
             <li key={link.href}>
               <Link
                 href={link.href}
+                prefetch={false}
                 aria-current={active(pathname, link.href) ? "page" : undefined}
                 className="block rounded-md px-2 py-3 text-base font-medium hover:bg-secondary"
               >

@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/json-ld";
 import { AmazonSearchList } from "@/components/amazon-search-list";
 import { ShopList } from "@/components/shop-list";
 import { WeekPanel } from "@/components/week-panel";
-import { isWithinWeek, londonToday, weekRangeLabel } from "@/lib/dates";
+import { isWithinWeek, londonToday, weekRangeLabel, weekRangeShortLabel } from "@/lib/dates";
 import { articleJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { getWeek, getWeeks } from "@/lib/weeks";
@@ -20,14 +20,31 @@ export function generateStaticParams() {
   return getWeeks().map((week) => ({ week: week.weekOf }));
 }
 
+/** Keep a complete week description within the meta length, without cutting mid-sentence. */
+function weekMetaDescription(weekOf: string, intro: string): string {
+  if (intro.length <= 155) return intro;
+  const sentences = intro.match(/[^.!?]+[.!?]+/g) ?? [];
+  let packed = "";
+  for (const sentence of sentences) {
+    const next = `${packed} ${sentence.trim()}`.trim();
+    if (next.length > 155) break;
+    packed = next;
+  }
+  if (packed.length >= 40) return packed;
+  if (weekOf === "2026-12-28") {
+    return "Sort old seed packets, order what you want to grow in 2027, and keep winter birds fed through frosty mornings.";
+  }
+  return packed || intro;
+}
+
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { week: weekOf } = await params;
   const week = getWeek(weekOf);
   if (!week) return {};
-  const range = weekRangeLabel(week.weekOf);
+  const description = weekMetaDescription(week.weekOf, week.intro);
   return pageMeta({
-    title: `Garden jobs, ${range}`,
-    description: week.intro,
+    title: `Garden jobs, ${weekRangeShortLabel(week.weekOf)}`,
+    description,
     path: `/this-week/${week.weekOf}`,
     type: "article",
   });

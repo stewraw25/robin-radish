@@ -10,7 +10,7 @@ export function QuickAnswer({
 }) {
   return (
     <aside className="mt-6 rounded-xl border border-border bg-secondary/70 px-4 py-4 sm:px-5">
-      <p className="text-sm font-semibold text-robin">{title}</p>
+      <h2 className="text-sm font-semibold text-robin">{title}</h2>
       <div className="mt-2 space-y-2 leading-relaxed">{children}</div>
     </aside>
   );

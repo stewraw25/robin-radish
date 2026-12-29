@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: "Do you post outside the United Kingdom?",
-    a: "At launch this print is sold for UK delivery, with free UK postage.",
+    a: "This print is sold for UK delivery, with free UK postage.",
   },
   {
     q: "Is the free PDF the same as the printed chart?",

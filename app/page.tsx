@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
@@ -14,10 +13,8 @@ import { birds } from "@/lib/birds";
 import { MONTHS } from "@/lib/crops";
 import { londonToday, weekRangeLabel } from "@/lib/dates";
 import { CATEGORY_LABELS, getGuides } from "@/lib/guides";
-import { monthNotes } from "@/lib/month-notes";
 import { faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
-import { publicAsset } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
 
@@ -55,8 +52,32 @@ export default function HomePage() {
     "growing-vegetables-small-uk-garden",
     "april-gardening-jobs",
     "may-gardening-jobs",
+    "june-gardening-jobs",
+    "july-gardening-jobs",
+    "august-gardening-jobs",
+    "september-gardening-jobs",
+    "october-gardening-jobs",
+    "november-gardening-jobs",
     "preparing-uk-vegetable-soil",
     "mulching-uk-vegetable-garden",
+    "growing-tomatoes-uk",
+    "growing-courgettes-uk",
+    "growing-runner-beans-uk",
+    "growing-carrots-uk",
+    "growing-lettuce-uk",
+    "growing-radishes-uk",
+    "growing-potatoes-uk",
+    "growing-peas-uk",
+    "growing-beetroot-uk",
+    "growing-kale-uk",
+    "growing-onion-sets-uk",
+    "growing-garlic-uk",
+    "growing-french-beans-uk",
+    "growing-basil-uk",
+    "growing-spinach-uk",
+    "growing-broad-beans-uk",
+    "ordering-vegetable-seeds-uk",
+    "first-year-uk-vegetables",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));
   const monthNumber = Number(londonToday().slice(5, 7));

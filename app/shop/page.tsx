@@ -3,6 +3,7 @@ import Link from "@/components/app-link";
 import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
+import { JsonLd } from "@/components/json-ld";
 import { PrintProductGrid } from "@/components/print-product-card";
 import { ProductVideo } from "@/components/product-video";
 import { buttonVariants } from "@/components/ui/button";
@@ -10,15 +11,17 @@ import {
   digitalProducts,
   ETSY_SHOP_URL,
   growingPlannerListing,
+  isLiveEtsyUrl,
   moreWallCalendars,
   printProducts,
   withEtsyUtm,
 } from "@/lib/prints";
+import { productJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { publicAsset } from "@/lib/site";
 
 const description =
-  "Buy our printed A3 wall calendars: the 2027 UK vegetable sowing calendar, the 2027 cut flower calendar and the dateless seasonal fruit and veg calendar, each £24, plus the A3 sowing wall chart at £18.99. Free UK postage.";
+  "Printed A3 wall calendars at £24, a sowing wall chart at £18.99, and the £6 Growing Planner. Printed calendars and the chart include free UK postage.";
 
 export const metadata = pageMeta({
   title: "Print calendars and wall chart",
@@ -50,9 +53,63 @@ const faqs = [
 export default function ShopPage() {
   const calendars = moreWallCalendars;
   const planner = growingPlannerListing;
+  const calendar = printProducts.find((product) => product.id === "calendar");
+  const chart = printProducts.find((product) => product.id === "chart");
 
   return (
     <article className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
+      {calendar ? (
+        <JsonLd
+          data={productJsonLd({
+            name: calendar.name,
+            description: calendar.description,
+            path: calendar.path,
+            imageFiles: calendar.images.map((image) => image.file),
+            priceGbp: calendar.priceGbp,
+            sku: calendar.sku,
+            offerUrl: isLiveEtsyUrl(calendar.etsyUrl) ? calendar.etsyUrl : undefined,
+          })}
+        />
+      ) : null}
+      {chart ? (
+        <JsonLd
+          data={productJsonLd({
+            name: chart.name,
+            description: chart.description,
+            path: chart.path,
+            imageFiles: chart.images.map((image) => image.file),
+            priceGbp: chart.priceGbp,
+            sku: chart.sku,
+            offerUrl: isLiveEtsyUrl(chart.etsyUrl) ? chart.etsyUrl : undefined,
+          })}
+        />
+      ) : null}
+      {calendars.map((item) => (
+        <JsonLd
+          key={item.id}
+          data={productJsonLd({
+            name: item.name,
+            description: item.summary,
+            path: "/shop",
+            imageFiles: [item.image.file],
+            priceGbp: item.priceGbp,
+            sku: item.id,
+            offerUrl: isLiveEtsyUrl(item.etsyUrl) ? item.etsyUrl : undefined,
+          })}
+        />
+      ))}
+      <JsonLd
+        data={productJsonLd({
+          name: planner.name,
+          description: planner.summary,
+          path: "/shop",
+          imageFiles: [planner.image.file],
+          priceGbp: planner.priceGbp,
+          sku: planner.id,
+          offerUrl: isLiveEtsyUrl(planner.etsyUrl) ? planner.etsyUrl : undefined,
+          digital: true,
+        })}
+      />
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Shop", path: "/shop" }]} />
       <header className="max-w-3xl">
         <p className="text-sm font-semibold text-robin">Prints</p>
@@ -174,7 +231,7 @@ export default function ShopPage() {
           </p>
         </div>
         <div className="mt-6 grid gap-6 md:grid-cols-[1.1fr_0.9fr]">
-          <article id={planner.id} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
+          <article id={planner.id} className="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-border bg-card">
             <Image
               src={publicAsset(planner.image.file)}
               alt={planner.image.alt}

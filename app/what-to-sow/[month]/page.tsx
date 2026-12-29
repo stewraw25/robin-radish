@@ -12,6 +12,7 @@ import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { getBird } from "@/lib/birds";
 import {
+  crops,
   cropsInJob,
   JOB_LABELS,
   MONTHS,
@@ -23,6 +24,9 @@ import {
   type Region,
 } from "@/lib/crops";
 import { monthNotes } from "@/lib/month-notes";
+import { cropGrowGuideSlug } from "@/lib/crop-care";
+import { getGuide } from "@/lib/guides";
+import { monthJobGuide } from "@/lib/month-jobs";
 import { articleJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { EVERGREEN_DATE, publicAsset } from "@/lib/site";
@@ -248,6 +252,30 @@ export default async function MonthPage({ params }: { params: Promise<Params> })
 
 function MonthReading({ month }: { month: number }) {
   const links: { href: string; label: string }[] = [];
+  links.push({ href: "/seasonal-checklist", label: "Seasonal garden checklist" });
+  const jobGuide = monthJobGuide(month);
+  if (jobGuide && ![12, 1].includes(month)) {
+    links.push({ href: `/guides/${jobGuide.slug}`, label: jobGuide.label });
+  }
+  if ([11, 12, 1].includes(month)) {
+    links.push({ href: "/guides/ordering-vegetable-seeds-uk", label: "Ordering vegetable seeds for a UK garden" });
+  }
+  const growGuides = new Map<string, string>();
+  for (const crop of crops) {
+    const guideSlug = cropGrowGuideSlug(crop.slug);
+    if (!guideSlug) continue;
+    const inMonth = JOBS.some(
+      (job) =>
+        cropsInJob(month, "south", job).some((item) => item.slug === crop.slug) ||
+        cropsInJob(month, "north", job).some((item) => item.slug === crop.slug),
+    );
+    if (!inMonth) continue;
+    const guide = getGuide(guideSlug);
+    if (guide) growGuides.set(guide.slug, guide.title);
+  }
+  for (const [slug, title] of growGuides) {
+    links.push({ href: `/guides/${slug}`, label: title });
+  }
   if ([10, 11, 12, 1, 2].includes(month)) {
     links.push({ href: "/guides/garlic-and-broad-beans-over-winter", label: "Garlic and broad beans over winter" });
     links.push({ href: "/guides/first-frost-dates", label: "First frost dates and protecting plants" });
@@ -260,6 +288,9 @@ function MonthReading({ month }: { month: number }) {
   }
   if ([1, 2, 3].includes(month)) {
     links.push({ href: "/guides/chitting-potatoes", label: "How to chit seed potatoes" });
+  }
+  if ([1, 2].includes(month)) {
+    links.push({ href: "/guides/getting-allotment-ready-for-spring", label: "Prepare a UK allotment for spring" });
   }
   if (month === 12) {
     links.push({ href: "/guides/december-gardening-jobs", label: "December jobs in a UK garden" });

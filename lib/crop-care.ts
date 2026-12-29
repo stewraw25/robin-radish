@@ -897,8 +897,18 @@ export function whenToSowLead(crop: Crop): string {
       ? `${clauses.join(", and ").replace(/^./, (letter) => letter.toUpperCase())}.`
       : `${crop.name} is not given a sowing or planting window in this list.`;
   const harvestLine = harvest ? ` The harvest window is ${harvest}.` : "";
-  return `${opener}${harvestLine} ${crop.note} South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.`;
+  return `${opener}${harvestLine} ${crop.note} ${UK_REGION_NOTE}`;
 }
+
+/** Month answer for a grow guide, without repeating the south and north note. */
+export function whenToSowMonths(crop: Crop): string {
+  const lead = whenToSowLead(crop);
+  const suffix = ` ${crop.note} ${UK_REGION_NOTE}`;
+  return lead.endsWith(suffix) ? lead.slice(0, -suffix.length) : lead;
+}
+
+export const UK_REGION_NOTE =
+  "South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.";
 
 export function cropSearchTitle(crop: Crop): string {
   switch (crop.slug) {
@@ -979,6 +989,40 @@ const SEED_CROPS = new Set([
   "lettuce",
 ]);
 
+const CROP_GROW_GUIDES: Record<string, string> = {
+  tomatoes: "growing-tomatoes-uk",
+  courgettes: "growing-courgettes-uk",
+  "runner-beans": "growing-runner-beans-uk",
+  carrots: "growing-carrots-uk",
+  lettuce: "growing-lettuce-uk",
+  radishes: "growing-radishes-uk",
+  "early-potatoes": "growing-potatoes-uk",
+  "maincrop-potatoes": "growing-potatoes-uk",
+  peas: "growing-peas-uk",
+  beetroot: "growing-beetroot-uk",
+  kale: "growing-kale-uk",
+  "onion-sets": "growing-onion-sets-uk",
+  garlic: "growing-garlic-uk",
+  "french-beans": "growing-french-beans-uk",
+  basil: "growing-basil-uk",
+  spinach: "growing-spinach-uk",
+  "broad-beans": "growing-broad-beans-uk",
+};
+
+export function cropGrowGuideSlug(cropSlug: string): string | undefined {
+  return CROP_GROW_GUIDES[cropSlug];
+}
+
+/** Crops whose UK months belong at the top of a grow guide. */
+export function cropsForGrowGuide(guideSlug: string): Crop[] {
+  const cropsForGuide = crops.filter((crop) => CROP_GROW_GUIDES[crop.slug] === guideSlug);
+  if (guideSlug === "growing-chillies-from-seed") {
+    const chillies = getCrop("chillies");
+    return chillies ? [chillies] : [];
+  }
+  return cropsForGuide;
+}
+
 export function guidesForCrop(crop: Crop): string[] {
   const slugs: string[] = [];
   if (crop.sowIndoors.south.length > 0 || crop.sowIndoors.north.length > 0) {
@@ -1021,7 +1065,11 @@ export function guidesForCrop(crop: Crop): string[] {
   }
   if (crop.kind === "vegetable") slugs.push("no-dig-beds");
   slugs.push("starting-a-veg-patch");
-  return [...new Set(slugs)].slice(0, 4);
+  const cropGuide = cropGrowGuideSlug(crop.slug);
+  if (cropGuide) slugs.unshift(cropGuide);
+  if (crop.kind === "vegetable") slugs.unshift("first-year-uk-vegetables");
+  if (cropGuide) slugs.unshift(cropGuide);
+  return [...new Set(slugs)].slice(0, 5);
 }
 
 function jobSentence(label: string, window: SeasonWindow): string {

@@ -10,7 +10,7 @@ const HERO_CALENDARS = [
     href: "/sowing-calendar-2027",
     external: false,
     label: "2027 Veg Sowing",
-    image: "shop/preview-v2/veg2027-01-hero-kitchen.webp",
+    imageSmall: "shop/preview-v2/veg2027-01-hero-kitchen-480.webp",
     width: 1400,
     height: 1050,
     alt: "Mockup of the Robin & Radish 2027 UK Vegetable Sowing Calendar hanging on a kitchen wall. A mockup, not a photograph.",
@@ -19,7 +19,7 @@ const HERO_CALENDARS = [
     href: withEtsyUtm(ETSY_CUT_FLOWER_URL, "home-hero"),
     external: true,
     label: "2027 Cut Flower",
-    image: "shop/cut-flower-calendar-cover.webp",
+    imageSmall: "shop/cut-flower-calendar-cover-480.webp",
     width: 1200,
     height: 900,
     alt: "Mockup of the Robin & Radish 2027 UK Cut Flower Calendar hanging on a kitchen wall. A mockup, not a photograph.",
@@ -28,7 +28,7 @@ const HERO_CALENDARS = [
     href: withEtsyUtm(ETSY_PERPETUAL_URL, "home-hero"),
     external: true,
     label: "Seasonal Fruit & Veg",
-    image: "shop/perpetual-calendar-cover.webp",
+    imageSmall: "shop/perpetual-calendar-cover-480.webp",
     width: 1200,
     height: 900,
     alt: "Mockup of the Robin & Radish dateless UK Seasonal Fruit & Veg kitchen calendar hanging on a wall. A mockup, not a photograph.",
@@ -130,11 +130,12 @@ export function HeroSection() {
                       className="group block overflow-hidden rounded-xl border border-white/70 bg-card shadow-lg ring-1 ring-black/5 transition-shadow hover:shadow-xl"
                     >
                       <Image
-                        src={publicAsset(calendar.image)}
+                        src={publicAsset(calendar.imageSmall)}
                         alt={calendar.alt}
-                        width={calendar.width}
-                        height={calendar.height}
+                        width={480}
+                        height={Math.round((480 * calendar.height) / calendar.width)}
                         unoptimized
+                        loading="lazy"
                         className="aspect-[4/3] h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                       <span className="block bg-[#fffaf0]/95 px-1.5 py-1.5 text-center text-[0.7rem] font-semibold leading-tight text-[#23301f] sm:px-2 sm:text-sm">
@@ -149,10 +150,10 @@ export function HeroSection() {
                       className="group block overflow-hidden rounded-xl border border-white/70 bg-card shadow-lg ring-1 ring-black/5 transition-shadow hover:shadow-xl"
                     >
                       <Image
-                        src={publicAsset(calendar.image)}
+                        src={publicAsset(calendar.imageSmall)}
                         alt={calendar.alt}
-                        width={calendar.width}
-                        height={calendar.height}
+                        width={480}
+                        height={Math.round((480 * calendar.height) / calendar.width)}
                         unoptimized
                         priority
                         className="aspect-[4/3] h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"

@@ -3,11 +3,15 @@ import Image from "next/image";
 import Link from "@/components/app-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { buttonVariants } from "@/components/ui/button";
+import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Calendar Mockups Preview",
-  description:
-    "Internal side-by-side comparison of current plain-background mockups versus proposed Wave 4 lifestyle mockups for the 2027 UK Vegetable Sowing Calendar.",
+  ...pageMeta({
+    title: "Calendar Mockups Preview",
+    description:
+      "Internal side-by-side comparison of current plain-background mockups versus proposed Wave 4 lifestyle mockups for the 2027 UK Vegetable Sowing Calendar.",
+    path: "/shop-preview",
+  }),
   robots: {
     index: false,
     follow: false,

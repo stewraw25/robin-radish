@@ -32,6 +32,10 @@ export default function GuidesPage() {
             crop rotation planner
           </Link>
           {" · "}
+          <Link href="/seasonal-checklist" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            seasonal garden checklist
+          </Link>
+          {" · "}
           <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>
@@ -46,6 +50,18 @@ export default function GuidesPage() {
           {" · "}
           <Link href="/guides/may-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             May jobs
+          </Link>
+          {" · "}
+          <Link href="/guides/june-gardening-jobs" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            June jobs
+          </Link>
+          {" · "}
+          <Link href="/guides/first-year-uk-vegetables" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            first-year vegetables
+          </Link>
+          {" · "}
+          <Link href="/shop#uk-growing-planner-pack" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            Growing Planner
           </Link>
           .
         </p>
