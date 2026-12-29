@@ -32,6 +32,10 @@ export default function GuidesPage() {
             crop rotation planner
           </Link>
           {" · "}
+          <Link href="/seasonal-checklist" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            seasonal garden checklist
+          </Link>
+          {" · "}
           <Link href="/sowing-calendar-2027" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             2027 sowing calendar
           </Link>

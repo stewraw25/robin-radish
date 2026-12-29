@@ -23,6 +23,7 @@ import {
   type Job,
 } from "@/lib/crops";
 import { getGuide } from "@/lib/guides";
+import { monthJobGuide } from "@/lib/month-jobs";
 import { articleJsonLd } from "@/lib/schema";
 import { QuickAnswer, LastReviewed } from "@/components/quick-answer";
 import { pageMeta } from "@/lib/seo";
@@ -224,6 +225,26 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
             </li>
           ))}
         </ul>
+        <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+          The jobs for those months are on the monthly guides:{" "}
+          {months.map((month, index) => {
+            const guide = monthJobGuide(month);
+            if (!guide) return null;
+            return (
+              <span key={guide.slug}>
+                {index > 0 ? " · " : null}
+                <Link href={`/guides/${guide.slug}`} className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+                  {monthLabel(month)} jobs
+                </Link>
+              </span>
+            );
+          })}
+          . A tick list for the year is the{" "}
+          <Link href="/seasonal-checklist" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            seasonal garden checklist
+          </Link>
+          .
+        </p>
       </section>
 
       {related.length > 0 ? (

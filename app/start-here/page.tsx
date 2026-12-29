@@ -33,6 +33,8 @@ const groups = [
       { href: "/guides/growing-broad-beans-uk", label: "Growing broad beans in a UK garden" },
       { href: "/planner", label: "Sowing planner" },
       { href: "/rotation-planner", label: "Crop rotation planner" },
+      { href: "/seasonal-checklist", label: "Seasonal garden checklist" },
+      { href: "/guides/ordering-vegetable-seeds-uk", label: "Ordering vegetable seeds for a UK garden" },
       { href: "/what-to-sow", label: "What to sow, month by month" },
       { href: "/shop", label: "Shop: print calendar and wall chart" },
       { href: "/sowing-calendar-2027", label: "Sowing calendar 2027" },

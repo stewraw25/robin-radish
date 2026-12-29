@@ -43,6 +43,7 @@ export function GET() {
   lines.push(`- [Seasonal fruit and veg kitchen calendar](${absoluteUrl("/shop")}#seasonal-fruit-veg-kitchen-calendar): dateless, reusable printed A3 perpetual wall calendar of UK seasonal fruit and vegetables, £24`);
   lines.push(`- [Sowing planner](${absoluteUrl("/planner")}): pick crops and region to get sowing windows`);
   lines.push(`- [Crop rotation planner](${absoluteUrl("/rotation-planner")}): pick last year's crop family for each bed and see a suggested family for this year`);
+  lines.push(`- [Seasonal garden checklist](${absoluteUrl("/seasonal-checklist")}): tick UK vegetable jobs from January to December, by south or north, with links to the month guides and crop pages`);
   lines.push(`- [UK Growing Planner Pack](${absoluteUrl("/shop")}): printable undated bed-layout, seed inventory and sowing-log sheets, £6`);
   lines.push(`- [Bird food quiz](${absoluteUrl("/quiz")}): which food suits which garden birds`);
   lines.push(`- [What bird is in my garden](${absoluteUrl("/birds/identify")}): a size, colour and behaviour chooser that links to species pages`);

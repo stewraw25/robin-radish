@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/birds/identify", priority: 0.8, changeFrequency: "monthly" },
     { path: "/planner", priority: 0.8, changeFrequency: "monthly" },
     { path: "/rotation-planner", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/seasonal-checklist", priority: 0.8, changeFrequency: "monthly" },
     { path: "/quiz", priority: 0.8, changeFrequency: "monthly" },
     { path: "/guides", priority: 0.7, changeFrequency: "monthly" },
     { path: "/about", priority: 0.4, changeFrequency: "yearly" },

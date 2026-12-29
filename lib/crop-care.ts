@@ -979,6 +979,30 @@ const SEED_CROPS = new Set([
   "lettuce",
 ]);
 
+const CROP_GROW_GUIDES: Record<string, string> = {
+  tomatoes: "growing-tomatoes-uk",
+  courgettes: "growing-courgettes-uk",
+  "runner-beans": "growing-runner-beans-uk",
+  carrots: "growing-carrots-uk",
+  lettuce: "growing-lettuce-uk",
+  radishes: "growing-radishes-uk",
+  "early-potatoes": "growing-potatoes-uk",
+  "maincrop-potatoes": "growing-potatoes-uk",
+  peas: "growing-peas-uk",
+  beetroot: "growing-beetroot-uk",
+  kale: "growing-kale-uk",
+  "onion-sets": "growing-onion-sets-uk",
+  garlic: "growing-garlic-uk",
+  "french-beans": "growing-french-beans-uk",
+  basil: "growing-basil-uk",
+  spinach: "growing-spinach-uk",
+  "broad-beans": "growing-broad-beans-uk",
+};
+
+export function cropGrowGuideSlug(cropSlug: string): string | undefined {
+  return CROP_GROW_GUIDES[cropSlug];
+}
+
 export function guidesForCrop(crop: Crop): string[] {
   const slugs: string[] = [];
   if (crop.sowIndoors.south.length > 0 || crop.sowIndoors.north.length > 0) {
@@ -1021,26 +1045,7 @@ export function guidesForCrop(crop: Crop): string[] {
   }
   if (crop.kind === "vegetable") slugs.push("no-dig-beds");
   slugs.push("starting-a-veg-patch");
-  const cropGuides: Record<string, string> = {
-    tomatoes: "growing-tomatoes-uk",
-    courgettes: "growing-courgettes-uk",
-    "runner-beans": "growing-runner-beans-uk",
-    carrots: "growing-carrots-uk",
-    lettuce: "growing-lettuce-uk",
-    radishes: "growing-radishes-uk",
-    "early-potatoes": "growing-potatoes-uk",
-    "maincrop-potatoes": "growing-potatoes-uk",
-    peas: "growing-peas-uk",
-    beetroot: "growing-beetroot-uk",
-    kale: "growing-kale-uk",
-    "onion-sets": "growing-onion-sets-uk",
-    garlic: "growing-garlic-uk",
-    "french-beans": "growing-french-beans-uk",
-    basil: "growing-basil-uk",
-    spinach: "growing-spinach-uk",
-    "broad-beans": "growing-broad-beans-uk",
-  };
-  const cropGuide = cropGuides[crop.slug];
+  const cropGuide = cropGrowGuideSlug(crop.slug);
   if (cropGuide) slugs.unshift(cropGuide);
   if (crop.kind === "vegetable") slugs.unshift("first-year-uk-vegetables");
   if (cropGuide) slugs.unshift(cropGuide);

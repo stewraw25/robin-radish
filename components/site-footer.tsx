@@ -16,6 +16,7 @@ const columns = [
       { href: "/grow", label: "Vegetables and herbs" },
       { href: "/planner", label: "Sowing planner" },
       { href: "/rotation-planner", label: "Crop rotation planner" },
+      { href: "/seasonal-checklist", label: "Seasonal garden checklist" },
       { href: "/guides/planning-a-veg-plot-2027", label: "Plan a plot for 2027" },
       { href: "/guides/uk-vegetable-harvest-calendar", label: "UK vegetable harvest calendar" },
       { href: "/guides/companion-planting-uk-vegetables", label: "Companion planting" },

@@ -79,6 +79,7 @@ export default function HomePage() {
     "growing-basil-uk",
     "growing-spinach-uk",
     "growing-broad-beans-uk",
+    "ordering-vegetable-seeds-uk",
     "first-year-uk-vegetables",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));
