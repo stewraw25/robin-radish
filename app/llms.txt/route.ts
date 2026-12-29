@@ -3,6 +3,7 @@ import { birds } from "@/lib/birds";
 import { crops, MONTHS } from "@/lib/crops";
 import { getGuides } from "@/lib/guides";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
+import { getWeeks } from "@/lib/weeks";
 
 /**
  * /llms.txt — a plain Markdown map of the site for AI assistants (llmstxt.org format).
@@ -35,10 +36,14 @@ export function GET() {
   lines.push(`- [Garden birds](${absoluteUrl("/birds")}): UK garden bird pages, what each bird eats, and the similar-species comparisons`);
   lines.push(`- [Start here](${absoluteUrl("/start-here")}): a short path through the sowing planner, bird food quiz, this month, and the first guides`);
   lines.push(`- [This week](${absoluteUrl("/this-week")}): the weekly note on what to sow, harvest, and put in the feeder`);
+  for (const week of getWeeks()) {
+    lines.push(`- [${week.title}](${absoluteUrl(`/this-week/${week.weekOf}`)}): ${oneLine(week.intro)}`);
+  }
   lines.push(`- [What to sow by month](${absoluteUrl("/what-to-sow")}): month-by-month sowing and planting lists for the UK`);
   lines.push(`- [Shop](${absoluteUrl("/shop")}): three printed A3 wall calendars at £24 each (2027 UK vegetable sowing calendar, 2027 UK cut flower and flower garden sowing calendar, and the dateless UK seasonal fruit and veg kitchen calendar), the evergreen A3 wall chart (£18.99) and printable planners, free UK postage`);
   lines.push(`- [2027 sowing calendar](${absoluteUrl("/sowing-calendar-2027")}): the printed 2027 wire-bound calendar, plus a free digital A3 PDF of the same artwork`);
   lines.push(`- [Sowing wall chart](${absoluteUrl("/sowing-chart")}): evergreen A3 UK vegetable sowing and growing chart, plus a free digital A3 PDF of the same artwork`);
+  lines.push(`- [Free UK monthly sowing checklist](${absoluteUrl("/free-sowing-checklist")}): a free 1-page A4 PDF of what to sow indoors and outdoors from January to December`);
   lines.push(`- [2027 cut flower calendar](${absoluteUrl("/shop")}#cut-flower-calendar-2027): printed A3 wall calendar of UK flower sowing, hardening off, pinching and cutting notes, £24`);
   lines.push(`- [Seasonal fruit and veg kitchen calendar](${absoluteUrl("/shop")}#seasonal-fruit-veg-kitchen-calendar): dateless, reusable printed A3 perpetual wall calendar of UK seasonal fruit and vegetables, £24`);
   lines.push(`- [Sowing planner](${absoluteUrl("/planner")}): pick crops and region to get sowing windows`);
@@ -84,6 +89,7 @@ export function GET() {
   lines.push(`- [About](${absoluteUrl("/about")})`);
   lines.push(`- [Editorial policy](${absoluteUrl("/editorial-policy")}): how guides are researched and which official sources are used`);
   lines.push(`- [Affiliate disclosure](${absoluteUrl("/disclosure")})`);
+  lines.push(`- [Privacy](${absoluteUrl("/privacy")}): what the site collects`);
   lines.push(`- [Contact](${absoluteUrl("/contact")}): enquiries go through Stewart's existing Jobber request form`);
   lines.push("");
 

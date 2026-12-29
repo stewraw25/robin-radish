@@ -8,9 +8,11 @@ import { PrintGuideButton } from "@/components/print-guide-button";
 import { GuideBody } from "@/components/guide-body";
 import { JsonLd } from "@/components/json-ld";
 import { formatLongDate } from "@/lib/dates";
+import { cropsForGrowGuide, UK_REGION_NOTE, whenToSowMonths } from "@/lib/crop-care";
 import { getGuide, getGuides } from "@/lib/guides";
 import { ETSY_CALENDAR_URL, withEtsyUtm } from "@/lib/prints";
 import { articleJsonLd, faqJsonLd } from "@/lib/schema";
+import { QuickAnswer } from "@/components/quick-answer";
 import { pageMeta } from "@/lib/seo";
 import { BYLINE } from "@/lib/site";
 
@@ -43,6 +45,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
     sameCategory.findIndex((item) => item.slug > guide.slug),
   );
   const others = [...sameCategory.slice(start), ...sameCategory.slice(0, start)].slice(0, 4);
+  const monthCrops = cropsForGrowGuide(guide.slug);
 
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
@@ -64,6 +67,22 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
         </p>
         <p className="mt-4 text-lg text-muted-foreground">{guide.description}</p>
       </header>
+      {monthCrops.length > 0 ? (
+        <QuickAnswer title="UK sowing, planting and harvest">
+          {monthCrops.map((crop) => (
+            <p key={crop.slug}>
+              {whenToSowMonths(crop)} {crop.note}
+            </p>
+          ))}
+          <p>{UK_REGION_NOTE}</p>
+        </QuickAnswer>
+      ) : guide.slug === "growing-in-containers" || guide.slug === "growing-vegetables-small-uk-garden" ? (
+        <QuickAnswer title="UK sowing, planting and harvest">
+          <p>
+            Sowing months stay the same in a pot or a small bed. Use the sowing planner and each crop page for the south and north ranges. {UK_REGION_NOTE}
+          </p>
+        </QuickAnswer>
+      ) : null}
       <PageBanner kind="kale" />
       {guide.hasShopLinks ? (
         <div className="mb-6">

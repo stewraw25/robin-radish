@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "UK garden birds and what they eat",
   description:
-    "UK garden birds, including robins, wrens and dunnocks, and what they eat. Start with the identifier if you have seen a brown garden bird, then use the species notes. No scores or product claims.",
+    "UK garden birds, including robins, wrens and dunnocks, and what they eat. Start with the identifier if you have seen a brown garden bird.",
   path: "/birds",
 });
 

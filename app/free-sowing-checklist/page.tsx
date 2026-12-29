@@ -23,7 +23,7 @@ function checklistSizeLabel(): string {
 export const metadata: Metadata = pageMeta({
   title: "Free UK monthly sowing checklist (A4 PDF)",
   description:
-    "Download our free 1-page A4 UK Year-Round Sowing Quick-Check PDF. Covers what to sow indoors and outdoors from January to December, aligned to British frost dates.",
+    "Download our free 1-page A4 UK sowing checklist PDF. It covers what to sow indoors and outdoors from January to December.",
   path: "/free-sowing-checklist",
   imageFile: "/shop/free-sowing-checklist-preview.webp",
   imageAlt: "Preview of the Robin & Radish 1-page A4 UK Year-Round Sowing Quick-Check printable PDF",

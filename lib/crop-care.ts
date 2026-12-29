@@ -897,8 +897,18 @@ export function whenToSowLead(crop: Crop): string {
       ? `${clauses.join(", and ").replace(/^./, (letter) => letter.toUpperCase())}.`
       : `${crop.name} is not given a sowing or planting window in this list.`;
   const harvestLine = harvest ? ` The harvest window is ${harvest}.` : "";
-  return `${opener}${harvestLine} ${crop.note} South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.`;
+  return `${opener}${harvestLine} ${crop.note} ${UK_REGION_NOTE}`;
 }
+
+/** Month answer for a grow guide, without repeating the south and north note. */
+export function whenToSowMonths(crop: Crop): string {
+  const lead = whenToSowLead(crop);
+  const suffix = ` ${crop.note} ${UK_REGION_NOTE}`;
+  return lead.endsWith(suffix) ? lead.slice(0, -suffix.length) : lead;
+}
+
+export const UK_REGION_NOTE =
+  "South means southern England, the Midlands and much of Wales. North means northern England and Scotland. Frost and a cold spring can move a garden later than these ranges.";
 
 export function cropSearchTitle(crop: Crop): string {
   switch (crop.slug) {
@@ -1001,6 +1011,16 @@ const CROP_GROW_GUIDES: Record<string, string> = {
 
 export function cropGrowGuideSlug(cropSlug: string): string | undefined {
   return CROP_GROW_GUIDES[cropSlug];
+}
+
+/** Crops whose UK months belong at the top of a grow guide. */
+export function cropsForGrowGuide(guideSlug: string): Crop[] {
+  const cropsForGuide = crops.filter((crop) => CROP_GROW_GUIDES[crop.slug] === guideSlug);
+  if (guideSlug === "growing-chillies-from-seed") {
+    const chillies = getCrop("chillies");
+    return chillies ? [chillies] : [];
+  }
+  return cropsForGuide;
 }
 
 export function guidesForCrop(crop: Crop): string[] {
