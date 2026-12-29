@@ -135,6 +135,7 @@ export function HeroSection() {
                         width={calendar.width}
                         height={calendar.height}
                         unoptimized
+                        loading="lazy"
                         className="aspect-[4/3] h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                       <span className="block bg-[#fffaf0]/95 px-1.5 py-1.5 text-center text-[0.7rem] font-semibold leading-tight text-[#23301f] sm:px-2 sm:text-sm">

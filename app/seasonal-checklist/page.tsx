@@ -2,6 +2,7 @@ import Link from "@/components/app-link";
 import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
+import { PrintGuideButton } from "@/components/print-guide-button";
 import { SeasonalChecklist } from "@/components/seasonal-checklist";
 import { pageMeta } from "@/lib/seo";
 
@@ -38,8 +39,11 @@ export default function SeasonalChecklistPage() {
       />
       <header className="mb-8 max-w-3xl">
         <p className="text-sm font-semibold text-robin">Growing food</p>
-        <h1 className="mt-2 font-heading text-4xl">UK seasonal garden checklist</h1>
-        <p className="mt-3 text-lg text-muted-foreground">
+        <div className="mt-2 flex flex-wrap items-start justify-between gap-3">
+          <h1 className="font-heading text-4xl">UK seasonal garden checklist</h1>
+          <PrintGuideButton className="mt-1 shrink-0" label="Print this checklist" />
+        </div>
+        <p className="mt-3 text-lg text-muted-foreground print:hidden">
           Start the year in January. Pick south or north, then tick the crop jobs for that month. Each row links the crop page, and the grow guide where this site has one. The months are the same ones on the{" "}
           <Link href="/planner" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             sowing planner
@@ -47,9 +51,11 @@ export default function SeasonalChecklistPage() {
           .
         </p>
       </header>
-      <PageBanner kind="lettuce-leaves" />
+      <div className="print:hidden">
+        <PageBanner kind="lettuce-leaves" />
+      </div>
       <SeasonalChecklist />
-      <section className="mt-10 rounded-xl border border-border bg-muted/40 p-5 sm:p-6">
+      <section className="mt-10 rounded-xl border border-border bg-muted/40 p-5 sm:p-6 print:hidden">
         <h2 className="font-heading text-2xl">Keep the months on the wall</h2>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
           The printed{" "}
@@ -67,7 +73,9 @@ export default function SeasonalChecklistPage() {
           .
         </p>
       </section>
-      <FaqList faqs={faqs} />
+      <div className="print:hidden">
+        <FaqList faqs={faqs} />
+      </div>
     </div>
   );
 }

@@ -60,7 +60,11 @@ export function SeasonalChecklist() {
 
   return (
     <div className="space-y-8">
-      <fieldset className="space-y-3 rounded-xl border border-border bg-card p-4 sm:p-6">
+      <p className="hidden print:block text-sm">
+        {monthMeta.label}, {region === "south" ? "south" : "north"}. South means southern England, the Midlands and much of Wales. North means northern England and Scotland.
+      </p>
+
+      <fieldset className="space-y-3 rounded-xl border border-border bg-card p-4 sm:p-6 print:hidden">
         <legend className="px-1 text-sm font-medium">Region</legend>
         <div className="grid gap-2 sm:grid-cols-2">
           {(
@@ -88,7 +92,7 @@ export function SeasonalChecklist() {
         <p className="text-sm text-muted-foreground">{REGION_NOTE}</p>
       </fieldset>
 
-      <fieldset className="space-y-3 rounded-xl border border-border bg-card p-4 sm:p-6">
+      <fieldset className="space-y-3 rounded-xl border border-border bg-card p-4 sm:p-6 print:hidden">
         <legend className="px-1 text-sm font-medium">Month</legend>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
           {MONTHS.map((item) => (
@@ -126,12 +130,12 @@ export function SeasonalChecklist() {
           <button
             type="button"
             onClick={clearMonth}
-            className="inline-flex min-h-11 items-center rounded-lg border border-border px-3 py-2 text-sm font-medium"
+            className="inline-flex min-h-11 items-center rounded-lg border border-border px-3 py-2 text-sm font-medium print:hidden"
           >
             Clear this month
           </button>
         </div>
-        <p className="mt-4 text-sm leading-relaxed">
+        <p className="mt-4 text-sm leading-relaxed print:hidden">
           Open the month jobs, then tick a crop when that job is done.{" "}
           {jobGuide ? (
             <Link href={`/guides/${jobGuide.slug}`} className="font-medium underline decoration-soil/60 underline-offset-2">
@@ -157,30 +161,33 @@ export function SeasonalChecklist() {
                 const guide = cropGrowGuideSlug(crop.slug);
                 return (
                   <li key={crop.slug} className="rounded-lg border border-border px-3 py-2">
-                    <label className="flex min-h-11 cursor-pointer items-start gap-3">
+                    <div className="flex min-h-11 items-start gap-3">
                       <input
+                        id={id}
                         type="checkbox"
                         checked={Boolean(ticks[id])}
                         onChange={() => toggle(id)}
                         className="mt-3 size-4 accent-primary"
                       />
-                      <span className="py-2">
-                        <span className="font-medium">{crop.name}</span>
-                        <span className="mt-1 block text-sm text-muted-foreground">
-                          <Link href={`/grow/${crop.slug}`} className="underline decoration-soil/60 underline-offset-2">
+                      <div className="py-2">
+                        <label htmlFor={id} className="cursor-pointer font-medium">
+                          {crop.name}
+                        </label>
+                        <p className="mt-1 text-sm text-muted-foreground print:hidden">
+                          <Link href={`/grow/${crop.slug}`} prefetch={false} className="underline decoration-soil/60 underline-offset-2">
                             Crop page
                           </Link>
                           {guide ? (
                             <>
                               {" · "}
-                              <Link href={`/guides/${guide}`} className="underline decoration-soil/60 underline-offset-2">
+                              <Link href={`/guides/${guide}`} prefetch={false} className="underline decoration-soil/60 underline-offset-2">
                                 Grow guide
                               </Link>
                             </>
                           ) : null}
-                        </span>
-                      </span>
-                    </label>
+                        </p>
+                      </div>
+                    </div>
                   </li>
                 );
               })}

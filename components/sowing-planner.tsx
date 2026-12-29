@@ -64,7 +64,7 @@ export function SowingPlanner({ initialMonth }: { initialMonth: number }) {
             ).map(([value, label, hint]) => (
               <label
                 key={value}
-                className="flex cursor-pointer items-start gap-3 rounded-lg border border-border px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
+                className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-border px-3 py-3 has-[:checked]:border-primary has-[:checked]:bg-secondary"
               >
                 <input
                   type="radio"

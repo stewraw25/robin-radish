@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "@/components/app-link";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { BirdPhoto, BirdPhotoCredit } from "@/components/bird-photo";
@@ -14,10 +13,8 @@ import { birds } from "@/lib/birds";
 import { MONTHS } from "@/lib/crops";
 import { londonToday, weekRangeLabel } from "@/lib/dates";
 import { CATEGORY_LABELS, getGuides } from "@/lib/guides";
-import { monthNotes } from "@/lib/month-notes";
 import { faqJsonLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
-import { publicAsset } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { getWeeks, pickCurrentWeek, weekIsLive } from "@/lib/weeks";
 
