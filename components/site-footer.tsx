@@ -6,6 +6,7 @@ const columns = [
     title: "Garden",
     links: [
       { href: "/start-here", label: "Start here" },
+      { href: "/guides/first-year-uk-vegetables", label: "A first year of vegetables" },
       { href: "/shop", label: "Shop: print calendar and wall chart" },
       { href: "/sowing-calendar-2027", label: "Sowing calendar 2027" },
       { href: "/sowing-chart", label: "Sowing wall chart" },

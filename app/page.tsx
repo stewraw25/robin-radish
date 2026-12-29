@@ -63,6 +63,13 @@ export default function HomePage() {
     "november-gardening-jobs",
     "preparing-uk-vegetable-soil",
     "mulching-uk-vegetable-garden",
+    "growing-tomatoes-uk",
+    "growing-courgettes-uk",
+    "growing-runner-beans-uk",
+    "growing-carrots-uk",
+    "growing-lettuce-uk",
+    "growing-potatoes-uk",
+    "first-year-uk-vegetables",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));
   const monthNumber = Number(londonToday().slice(5, 7));

@@ -52,6 +52,10 @@ export default function GuidesPage() {
             June jobs
           </Link>
           {" · "}
+          <Link href="/guides/first-year-uk-vegetables" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
+            first-year vegetables
+          </Link>
+          {" · "}
           <Link href="/shop#uk-growing-planner-pack" className="font-medium text-foreground underline decoration-soil/60 underline-offset-2">
             Growing Planner
           </Link>

@@ -119,7 +119,11 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           <Link href="/shop" className="font-medium underline decoration-soil/60 underline-offset-2">
             shop
           </Link>
-          <span className="text-muted-foreground">. The month pages below list the other crops in those weeks.</span>
+          <span className="text-muted-foreground">. The undated </span>
+          <Link href="/shop#uk-growing-planner-pack" className="font-medium underline decoration-soil/60 underline-offset-2">
+            UK Growing Planner Pack
+          </Link>
+          <span className="text-muted-foreground"> is £6. The month pages below list the other crops in those weeks.</span>
         </p>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{REGION_NOTE}</p>
         <ul className="mt-4 grid gap-3 md:hidden" aria-label={`Months for ${crop.name} in the south and the north of the UK`}>
@@ -213,7 +217,7 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
             <li key={month}>
               <Link
                 href={`/what-to-sow/${monthSlug(month)}`}
-                className="inline-block rounded-full border border-border bg-card px-3 py-1 text-sm underline-offset-2 hover:border-primary"
+                className="inline-flex min-h-11 items-center rounded-full border border-border bg-card px-3 py-2 text-sm underline-offset-2 hover:border-primary"
               >
                 {monthLabel(month)}
               </Link>
@@ -243,29 +247,34 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           <ul className="mt-3 space-y-2">
             {guides.map((guide) => (
               <li key={guide.slug}>
-                <Link href={`/guides/${guide.slug}`} className="underline decoration-soil/60 underline-offset-2">
+                <Link href={`/guides/${guide.slug}`} className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                   {guide.title}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/planner" className="underline decoration-soil/60 underline-offset-2">
+              <Link href="/planner" className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                 Sowing planner
               </Link>
             </li>
             <li>
-              <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
+              <Link href="/sowing-calendar-2027" className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                 UK sowing calendar 2027
               </Link>
             </li>
             <li>
-              <Link href="/sowing-chart" className="underline decoration-soil/60 underline-offset-2">
+              <Link href="/sowing-chart" className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                 UK sowing wall chart
               </Link>
             </li>
             <li>
-              <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">
+              <Link href="/shop" className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                 Shop: print calendar and wall chart
+              </Link>
+            </li>
+            <li>
+              <Link href="/shop#uk-growing-planner-pack" className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
+                UK Growing Planner Pack · £6
               </Link>
             </li>
           </ul>

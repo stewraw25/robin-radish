@@ -13,7 +13,14 @@ const groups = [
   {
     title: "Grow something",
     links: [
+      { href: "/guides/first-year-uk-vegetables", label: "A first year of UK vegetables" },
       { href: "/guides/starting-a-veg-patch", label: "Starting a vegetable patch" },
+      { href: "/guides/growing-lettuce-uk", label: "Growing lettuce in a UK garden" },
+      { href: "/guides/growing-potatoes-uk", label: "Growing potatoes in a UK garden" },
+      { href: "/guides/growing-courgettes-uk", label: "Growing courgettes in a UK garden" },
+      { href: "/guides/growing-runner-beans-uk", label: "Growing runner beans in a UK garden" },
+      { href: "/guides/growing-carrots-uk", label: "Growing carrots in a UK garden" },
+      { href: "/guides/growing-tomatoes-uk", label: "Growing tomatoes in a UK garden" },
       { href: "/planner", label: "Sowing planner" },
       { href: "/rotation-planner", label: "Crop rotation planner" },
       { href: "/what-to-sow", label: "What to sow, month by month" },

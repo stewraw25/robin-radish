@@ -1021,7 +1021,20 @@ export function guidesForCrop(crop: Crop): string[] {
   }
   if (crop.kind === "vegetable") slugs.push("no-dig-beds");
   slugs.push("starting-a-veg-patch");
-  return [...new Set(slugs)].slice(0, 4);
+  const cropGuides: Record<string, string> = {
+    tomatoes: "growing-tomatoes-uk",
+    courgettes: "growing-courgettes-uk",
+    "runner-beans": "growing-runner-beans-uk",
+    carrots: "growing-carrots-uk",
+    lettuce: "growing-lettuce-uk",
+    "early-potatoes": "growing-potatoes-uk",
+    "maincrop-potatoes": "growing-potatoes-uk",
+  };
+  const cropGuide = cropGuides[crop.slug];
+  if (cropGuide) slugs.unshift(cropGuide);
+  if (crop.kind === "vegetable") slugs.unshift("first-year-uk-vegetables");
+  if (cropGuide) slugs.unshift(cropGuide);
+  return [...new Set(slugs)].slice(0, 5);
 }
 
 function jobSentence(label: string, window: SeasonWindow): string {
