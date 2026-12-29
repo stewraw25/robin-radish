@@ -1027,6 +1027,7 @@ export function guidesForCrop(crop: Crop): string[] {
     "runner-beans": "growing-runner-beans-uk",
     carrots: "growing-carrots-uk",
     lettuce: "growing-lettuce-uk",
+    radishes: "growing-radishes-uk",
     "early-potatoes": "growing-potatoes-uk",
     "maincrop-potatoes": "growing-potatoes-uk",
     peas: "growing-peas-uk",

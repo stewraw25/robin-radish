@@ -68,6 +68,7 @@ export default function HomePage() {
     "growing-runner-beans-uk",
     "growing-carrots-uk",
     "growing-lettuce-uk",
+    "growing-radishes-uk",
     "growing-potatoes-uk",
     "growing-peas-uk",
     "growing-beetroot-uk",

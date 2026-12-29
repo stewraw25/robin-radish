@@ -16,6 +16,7 @@ const groups = [
       { href: "/guides/first-year-uk-vegetables", label: "A first year of UK vegetables" },
       { href: "/guides/starting-a-veg-patch", label: "Starting a vegetable patch" },
       { href: "/guides/growing-lettuce-uk", label: "Growing lettuce in a UK garden" },
+      { href: "/guides/growing-radishes-uk", label: "Growing radishes in a UK garden" },
       { href: "/guides/growing-potatoes-uk", label: "Growing potatoes in a UK garden" },
       { href: "/guides/growing-courgettes-uk", label: "Growing courgettes in a UK garden" },
       { href: "/guides/growing-runner-beans-uk", label: "Growing runner beans in a UK garden" },
