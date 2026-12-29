@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: "Do you post outside the United Kingdom?",
-    a: "At launch the printed calendar is sold for UK delivery, with free UK postage.",
+    a: "The printed calendar is sold for UK delivery, with free UK postage.",
   },
   {
     q: "Are the listing pictures photographs of a printed copy?",
@@ -81,6 +81,10 @@ const faqs = [
   {
     q: "Is there a printable seed sowing calendar for the UK?",
     a: "Yes. The full A3 calendar PDF and the A4 March sample further down this page are free to download and print at home. They use the same artwork and sowing information as the printed A3 wire-bound calendar.",
+  },
+  {
+    q: "Can I start using the 2027 calendar in January?",
+    a: "Yes. January is the first month page. Most outdoor sowing still waits, but the January jobs, the south and north lists, and the planning notes are there for the start of the 2027 growing year.",
   },
 ];
 
@@ -112,6 +116,13 @@ export default function SowingCalendarPage() {
             sowing times in Ireland
           </Link>{" "}
           before treating these months as local.
+        </p>
+        <p className="mt-4 leading-relaxed text-muted-foreground">
+          This is the 2027 edition, for the growing year that starts in January 2027. The wall chart is undated, so it can stay up after that year. Late-winter bed work is in{" "}
+          <Link href="/guides/getting-allotment-ready-for-spring" className="underline decoration-soil/60 underline-offset-2">
+            preparing a UK allotment for spring
+          </Link>
+          .
         </p>
       </header>
       <PageBanner kind="lettuce-leaves" />
@@ -154,6 +165,10 @@ export default function SowingCalendarPage() {
             What to sow by month
           </Link>
           <span className="text-muted-foreground">, </span>
+          <Link href="/guides/january-gardening-jobs" className="underline decoration-soil/60 underline-offset-2">
+            January jobs
+          </Link>
+          <span className="text-muted-foreground">, </span>
           <Link href="/guides/hardening-off" className="underline decoration-soil/60 underline-offset-2">
             hardening off
           </Link>
@@ -161,7 +176,11 @@ export default function SowingCalendarPage() {
           <Link href="/guides/successional-sowing" className="underline decoration-soil/60 underline-offset-2">
             sowing little and often
           </Link>
-          <span className="text-muted-foreground"> use the same months. For sowing under glass, see the </span>
+          <span className="text-muted-foreground"> use the same months. For the 2027 bed plan, see </span>
+          <Link href="/guides/planning-a-veg-plot-2027" className="underline decoration-soil/60 underline-offset-2">
+            planning a vegetable plot for 2027
+          </Link>
+          <span className="text-muted-foreground">. For sowing under glass, see the </span>
           <Link href="/guides/unheated-greenhouse-and-polytunnel-sowing" className="underline decoration-soil/60 underline-offset-2">
             unheated greenhouse and polytunnel sowing guide
           </Link>

@@ -289,6 +289,9 @@ function MonthReading({ month }: { month: number }) {
   if ([1, 2, 3].includes(month)) {
     links.push({ href: "/guides/chitting-potatoes", label: "How to chit seed potatoes" });
   }
+  if ([1, 2].includes(month)) {
+    links.push({ href: "/guides/getting-allotment-ready-for-spring", label: "Prepare a UK allotment for spring" });
+  }
   if (month === 12) {
     links.push({ href: "/guides/december-gardening-jobs", label: "December jobs in a UK garden" });
   }

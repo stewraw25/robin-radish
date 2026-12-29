@@ -276,7 +276,7 @@ export const printProducts: PrintProduct[] = [
       "Sowing dates, moon phases, solstices, clock-change days, typical frost notes, garden jobs, selected 2027 show dates and England and Wales bank holidays are written in the date squares.",
       "Month notes follow a south list and a north list. Dates are typical for a UK year, not a forecast for one garden.",
       "The plates are drawings made for this calendar. They are not photographs.",
-      "Made to order by a print partner after you place the order, then posted to you. Allow a few working days to print and post. Sold for UK delivery at launch.",
+      "Made to order by a print partner after you place the order, then posted to you. Allow a few working days to print and post. Sold for UK delivery.",
     ],
   },
   {
@@ -330,7 +330,7 @@ export const printProducts: PrintProduct[] = [
       "Filled bars follow the south list (southern England, the Midlands and much of Wales). An outline marks a month on the north list only (northern England and Scotland).",
       "A frost strip shows typical last frost (early to mid May) and first frost (mid to late October) for inland North Wales and the Midlands. Typical dates, not a guarantee.",
       "The sheet has no year, so it can be used in any season. The plates are drawings, not photographs.",
-      "Made to order by a print partner after you place the order, then posted to you. Allow a few working days to print and post. Sold for UK delivery at launch. No frame is included.",
+      "Made to order by a print partner after you place the order, then posted to you. Allow a few working days to print and post. Sold for UK delivery. No frame is included.",
     ],
   },
 ];

@@ -88,7 +88,7 @@ export default function IrelandSowingPage() {
           <Link href="/shop" className="underline decoration-soil/60 underline-offset-2">
             shop
           </Link>
-          , sold for UK delivery at launch.
+          , sold for UK delivery.
         </p>
         <p>
           <Link href="/what-to-sow" className="underline decoration-soil/60 underline-offset-2">
