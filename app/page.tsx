@@ -69,6 +69,13 @@ export default function HomePage() {
     "growing-carrots-uk",
     "growing-lettuce-uk",
     "growing-potatoes-uk",
+    "growing-peas-uk",
+    "growing-beetroot-uk",
+    "growing-kale-uk",
+    "growing-onion-sets-uk",
+    "growing-garlic-uk",
+    "growing-french-beans-uk",
+    "growing-basil-uk",
     "first-year-uk-vegetables",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));

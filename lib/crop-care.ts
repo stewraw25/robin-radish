@@ -1029,6 +1029,13 @@ export function guidesForCrop(crop: Crop): string[] {
     lettuce: "growing-lettuce-uk",
     "early-potatoes": "growing-potatoes-uk",
     "maincrop-potatoes": "growing-potatoes-uk",
+    peas: "growing-peas-uk",
+    beetroot: "growing-beetroot-uk",
+    kale: "growing-kale-uk",
+    "onion-sets": "growing-onion-sets-uk",
+    garlic: "growing-garlic-uk",
+    "french-beans": "growing-french-beans-uk",
+    basil: "growing-basil-uk",
   };
   const cropGuide = cropGuides[crop.slug];
   if (cropGuide) slugs.unshift(cropGuide);

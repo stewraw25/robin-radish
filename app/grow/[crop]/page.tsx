@@ -232,7 +232,7 @@ export default async function CropPage({ params }: { params: Promise<Params> }) 
           <ul className="mt-3 space-y-2">
             {related.map((item) => (
               <li key={item.slug}>
-                <Link href={`/grow/${item.slug}`} className="underline decoration-soil/60 underline-offset-2">
+                <Link href={`/grow/${item.slug}`} className="inline-flex min-h-11 items-center underline decoration-soil/60 underline-offset-2">
                   {item.name}
                 </Link>
               </li>
