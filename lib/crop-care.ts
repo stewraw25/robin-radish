@@ -1037,6 +1037,8 @@ export function guidesForCrop(crop: Crop): string[] {
     garlic: "growing-garlic-uk",
     "french-beans": "growing-french-beans-uk",
     basil: "growing-basil-uk",
+    spinach: "growing-spinach-uk",
+    "broad-beans": "growing-broad-beans-uk",
   };
   const cropGuide = cropGuides[crop.slug];
   if (cropGuide) slugs.unshift(cropGuide);

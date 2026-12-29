@@ -77,6 +77,8 @@ export default function HomePage() {
     "growing-garlic-uk",
     "growing-french-beans-uk",
     "growing-basil-uk",
+    "growing-spinach-uk",
+    "growing-broad-beans-uk",
     "first-year-uk-vegetables",
   ]);
   const guides = getGuides().filter((guide) => !homepageGuideSlugsToSkip.has(guide.slug));

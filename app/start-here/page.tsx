@@ -29,6 +29,8 @@ const groups = [
       { href: "/guides/growing-garlic-uk", label: "Growing garlic in a UK garden" },
       { href: "/guides/growing-french-beans-uk", label: "Growing French beans in a UK garden" },
       { href: "/guides/growing-basil-uk", label: "Growing basil in a UK garden" },
+      { href: "/guides/growing-spinach-uk", label: "Growing spinach in a UK garden" },
+      { href: "/guides/growing-broad-beans-uk", label: "Growing broad beans in a UK garden" },
       { href: "/planner", label: "Sowing planner" },
       { href: "/rotation-planner", label: "Crop rotation planner" },
       { href: "/what-to-sow", label: "What to sow, month by month" },
