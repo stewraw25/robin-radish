@@ -21,8 +21,18 @@ const columns = [
       { href: "/guides/last-frost-planting-out", label: "Last frost and planting out" },
       { href: "/guides/winter-vegetable-jobs-december-february", label: "Winter vegetable jobs" },
       { href: "/guides/growing-vegetables-small-uk-garden", label: "Vegetables in a small garden" },
+      { href: "/guides/january-gardening-jobs", label: "January jobs" },
+      { href: "/guides/february-gardening-jobs", label: "February jobs" },
+      { href: "/guides/march-gardening-jobs", label: "March jobs" },
       { href: "/guides/april-gardening-jobs", label: "April jobs" },
       { href: "/guides/may-gardening-jobs", label: "May jobs" },
+      { href: "/guides/june-gardening-jobs", label: "June jobs" },
+      { href: "/guides/july-gardening-jobs", label: "July jobs" },
+      { href: "/guides/august-gardening-jobs", label: "August jobs" },
+      { href: "/guides/september-gardening-jobs", label: "September jobs" },
+      { href: "/guides/october-gardening-jobs", label: "October jobs" },
+      { href: "/guides/november-gardening-jobs", label: "November jobs" },
+      { href: "/guides/december-gardening-jobs", label: "December jobs" },
       { href: "/guides/preparing-uk-vegetable-soil", label: "Preparing vegetable soil" },
       { href: "/guides/mulching-uk-vegetable-garden", label: "Mulching a vegetable garden" },
       { href: "/guides/slugs-without-pellets", label: "Slugs without pellets" },
@@ -65,7 +75,7 @@ export function SiteFooter() {
             <ul className="mt-3 space-y-2 text-sm">
               {column.links.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-foreground/80 underline-offset-2 hover:text-foreground hover:underline">
+                  <Link href={link.href} className="inline-flex min-h-11 items-center text-foreground/80 underline-offset-2 hover:text-foreground hover:underline">
                     {link.label}
                   </Link>
                 </li>

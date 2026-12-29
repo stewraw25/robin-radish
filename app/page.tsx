@@ -55,6 +55,12 @@ export default function HomePage() {
     "growing-vegetables-small-uk-garden",
     "april-gardening-jobs",
     "may-gardening-jobs",
+    "june-gardening-jobs",
+    "july-gardening-jobs",
+    "august-gardening-jobs",
+    "september-gardening-jobs",
+    "october-gardening-jobs",
+    "november-gardening-jobs",
     "preparing-uk-vegetable-soil",
     "mulching-uk-vegetable-garden",
   ]);

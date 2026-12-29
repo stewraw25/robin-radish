@@ -174,7 +174,7 @@ export default function ShopPage() {
           </p>
         </div>
         <div className="mt-6 grid gap-6 md:grid-cols-[1.1fr_0.9fr]">
-          <article id={planner.id} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
+          <article id={planner.id} className="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-border bg-card">
             <Image
               src={publicAsset(planner.image.file)}
               alt={planner.image.alt}

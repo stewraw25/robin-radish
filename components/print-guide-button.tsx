@@ -8,7 +8,7 @@ export function PrintGuideButton({ className }: { className?: string }) {
     <button
       type="button"
       onClick={() => window.print()}
-      className={cn(buttonVariants({ variant: "outline", size: "sm" }), "print:hidden", className)}
+      className={cn(buttonVariants({ variant: "outline", size: "sm" }), "min-h-11 px-3 print:hidden", className)}
     >
       Print this guide
     </button>
