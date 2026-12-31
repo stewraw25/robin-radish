@@ -1028,27 +1028,78 @@ export const birds: Bird[] = [
     summary: "A bold black-and-white crow with a long tail, common in UK gardens and often seen on lawns and roofs.",
     recognise:
       "Black head, breast and back, with a white belly and white patches on the wings. The tail is long and often shows a green or purple sheen in good light. It walks or hops on the ground, and the flight is a mix of flaps and glides. It is larger than a jackdaw and more pied than a carrion crow.",
-    food: "Magpies are opportunistic. The RSPB describes a diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds. In gardens they may visit a feeder for fat. They are not a reason to stop feeding other birds. A hanging feeder, kept clean, still suits tits and finches.",
-    nesting:
-      "They build a large, domed nest of sticks, often high in a tree or a tall hedge, from March to June. They do not use a tit box. Leave a tall tree or a thick hedge if you have one. A magpie on the lawn in winter is feeding, not nesting.",
+    food: "Offer a small amount of ordinary bird food, such as a few mealworms or some suet in a hanging feeder, rather than kitchen scraps. Magpies are opportunistic and mostly feed themselves. Put out only what will be eaten, clear leftovers, and do not use a bird table. If you do not want to feed them, that is fine too: there is no need to stop feeding the other garden birds.",
+    nesting: "They build a large, domed nest of sticks, often high in a tree or a tall hedge. The RSPB gives March to June as the nesting season and notes that some magpies may start building in midwinter. They nest at woodland edges, in scrub, orchards and tall hedgerows. They do not use a tit box.",
     feeder: true,
     attract: "A mixed garden with lawn, shrubs and a tree already suits them; they find a lot of their own food. They may take scraps or fat at a feeder. Cover such as a hedge gives smaller birds a way out if a magpie is hunting nearby.",
     sources: [
-      { label: "RSPB", href: "https://www.rspb.org.uk/birds-and-wildlife/magpie" },
+      { label: "RSPB: Magpie", href: "https://www.rspb.org.uk/birds-and-wildlife/magpie" },
       { label: "BTO BirdFacts", href: "https://www.bto.org/understanding-birds/birdfacts/magpie" },
+      { label: "RSPB: Ask an RSPB Expert, all about bird feeding", href: "https://www.rspb.org.uk/birds-and-wildlife/ask-an-rspb-expert/all-about-bird-feeding" },
     ],
     related: ["jackdaw", "rook", "carrion-crow"],
-    lastReviewed: "2026-11-30",
+    lastReviewed: "2026-12-31",
     quickAnswer:
-      "Magpies have a broad diet of invertebrates, carrion, scraps, fruit, and, in the breeding season, eggs and nestlings of other birds, according to the RSPB. They build a large, domed nest of sticks, often high in a tree or a tall hedge, from March to June.",
+      "If you want to feed a magpie in a UK garden, offer a small amount of ordinary bird food, such as a few mealworms cleared away by dusk or suet in a hanging feeder. Avoid bread as a staple, and leave out salted or cooked leftovers. Magpies mostly feed themselves on insects, earthworms, seeds, berries and carrion.",
+    sections: [
+      {
+        heading: "What do magpies eat in the wild?",
+        paragraphs: [
+          "The RSPB describes magpies as opportunistic feeders. Their natural diet includes insects and earthworms, small vertebrates such as mice, seeds and berries, as well as waste and carrion. They also eat eggs and young birds.",
+          "UK magpies are resident: the RSPB says they do not migrate, so they are here through the winter. Outside the nesting season, non-breeding birds can gather in flocks.",
+        ],
+      },
+      {
+        heading: "What to feed magpies in winter and summer",
+        paragraphs: [
+          "You do not need to feed magpies to keep them in the garden, because they find a wide range of food for themselves. If you want to put something out, use a small amount of ordinary bird food rather than kitchen leftovers. The RSPB allows a small amount of mealworms scattered on the ground, provided they are eaten or cleared away by dusk the same day. This helps stop hedgehogs eating leftover mealworms.",
+          "From 1 November to 30 April, the RSPB allows seeds and peanuts, as well as mealworms and suet. Suet products belong in a hanging feeder. From 1 May to 31 October, pause seeds and peanuts; small amounts of mealworms, fat balls or suet can still be offered. Give only what will be eaten: seeds and peanuts should be gone within one to two days.",
+          "A magpie is a large bird, similar in size to a woodpigeon according to the RSPB. Watch what it actually takes before buying more food. If it ignores a small hanging feeder, adding a table or a pile of scraps is not the answer.",
+        ],
+      },
+      {
+        heading: "What not to feed magpies",
+        paragraphs: [
+          "Do not leave out cooked, salted or seasoned food, milk, salted or dry-roasted nuts, or anything mouldy. Bread should not be a staple when the garden can offer insects, berries and fresh water.",
+          "The RSPB does not recommend scattering foods other than a small amount of mealworms on the ground, because leftovers can attract rodents. Do not use a bird table or another flat feeder, where disease spreads more easily. Clear up debris beneath hanging feeders, and clean and move the feeders every week.",
+        ],
+      },
+      {
+        heading: "How to help smaller birds when magpies visit",
+        paragraphs: [
+          "There is no need to stop feeding the other birds because a magpie arrives. Keep offering smaller amounts, and clear leftovers away so food does not build up. Dense shrubs and hedges give smaller birds somewhere to shelter.",
+          "Fresh water that is changed daily helps all visiting birds. A leaf-litter pile and berry-bearing plants such as holly and ivy also provide natural food without adding more scraps to the garden.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "What do magpies eat in winter in the UK?",
+        a: "Magpies stay in the UK all winter and continue to take a mixed diet. The RSPB lists insects, earthworms, seeds, berries, waste and carrion among their foods. If you add anything, put out a small amount that will be eaten quickly and provide fresh water.",
+      },
+      {
+        q: "Can magpies eat bread?",
+        a: "Bread should not be a regular food for magpies or other garden birds. It is not one of the foods on the RSPB's current feeding guidance. A small amount of ordinary bird food is a better choice if you want to feed them.",
+      },
+      {
+        q: "Can magpies have mealworms?",
+        a: "Magpies eat insects and earthworms naturally, and mealworms are one of the bird foods the RSPB allows all year in small amounts. Put out only a few, and clear any leftovers on the ground by dusk so that hedgehogs do not eat them.",
+      },
+      {
+        q: "Can I put food out for magpies on the lawn?",
+        a: "Only a small amount of mealworms, cleared by dusk, fits the RSPB's current advice for feeding on the ground. The RSPB does not recommend scattering other foods there, and it advises against bird tables and flat feeders.",
+      },
+      {
+        q: "Will a magpie use a bird feeder?",
+        a: "A magpie may try a feeder or pick up what falls beneath it. Keep using a clean hanging feeder rather than switching to a bird table, and clear spilled food from underneath.",
+      },
       {
         q: "Do magpies kill all the songbirds in a garden?",
         a: "The RSPB notes that magpies take eggs and nestlings as part of a mixed diet. They are one of several nest predators, alongside cats and other birds. A garden with dense shrubs and hedges gives small birds more cover. Taking other food down does not stop a magpie using the garden.",
       },
       {
-        q: "Will a magpie use a bird feeder?",
-        a: "They may take fat from a hanging feeder or pick up what falls, and they often visit only briefly. The RSPB's current advice is not to use bird tables or put scraps on the ground. Tits and finches still use hanging feeders. Keep feeders clean, as you would for any visitor.",
+        q: "Do magpies stay in the UK in winter?",
+        a: "Yes. The RSPB says magpies do not migrate. Outside the nesting season they can gather in flocks, while during the breeding season they can be very territorial.",
       },
     ],
   },
@@ -1551,6 +1602,8 @@ export function birdSearchTitle(bird: Bird): string {
       return "What do song thrushes eat";
     case "blackbird":
       return "What do blackbirds eat in the UK";
+    case "magpie":
+      return "What to feed magpies in the UK";
     case "siskin":
       return "What do siskins eat in the UK";
     case "house-sparrow":
@@ -1574,6 +1627,8 @@ export function birdSearchDescription(bird: Bird): string {
       return "House sparrows in a UK garden take sunflower hearts and mixed seed, in hanging feeders. How to recognise one and where it nests.";
     case "blackbird":
       return "Blackbirds are ground feeders that eat worms, insects, berries and fruit. How to feed them in a UK garden in winter: mealworms, apples and what to avoid.";
+    case "magpie":
+      return "What to feed magpies in a UK garden: small amounts of mealworms or suet, foods to avoid such as bread, and what magpies eat in winter.";
     default:
       return `What to feed a ${bird.name.toLowerCase()} in a UK garden, plus how to recognise one and where it nests.`;
   }
