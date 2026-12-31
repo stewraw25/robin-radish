@@ -65,7 +65,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-sm font-semibold text-robin">UK garden bird</p>
-              <h1 className="mt-1 font-heading text-4xl sm:text-5xl">{bird.name}</h1>
+              <h1 className="mt-1 font-heading text-4xl sm:text-5xl">{bird.slug === "magpie" ? "What to feed magpies in the UK" : bird.name}</h1>
             </div>
             <PrintGuideButton className="mt-0.5 shrink-0" />
           </div>
@@ -81,7 +81,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
       ) : null}
 
       <section className="mt-8 space-y-3">
-        <h2 className="font-heading text-2xl">How to recognise one</h2>
+        <h2 className="font-heading text-2xl">{bird.slug === "magpie" ? "How to recognise a magpie" : "How to recognise one"}</h2>
         <p className="leading-relaxed">{bird.recognise}</p>
       </section>
       {compares.length > 0 ? (
@@ -99,7 +99,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         </p>
       ) : null}
       <section className="mt-8 space-y-3">
-        <h2 className="font-heading text-2xl">What to feed a {bird.name.toLowerCase()}</h2>
+        <h2 className="font-heading text-2xl">{bird.slug === "magpie" ? "The best food to give magpies in your garden" : `What to feed a ${bird.name.toLowerCase()}`}</h2>
         <p className="leading-relaxed">{bird.food}</p>
         <p className="text-sm">
           <Link href="/quiz" className="font-medium underline decoration-soil/60 underline-offset-2">
@@ -129,7 +129,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         </p>
       </section>
       <section className="mt-8 space-y-3">
-        <h2 className="font-heading text-2xl">Nesting</h2>
+        <h2 className="font-heading text-2xl">{bird.slug === "magpie" ? "Where and when do magpies nest?" : "Nesting"}</h2>
         <p className="leading-relaxed">{bird.nesting}</p>
       </section>
       {bird.sections?.map((section) => (
@@ -143,7 +143,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         </section>
       ))}
       <section className="mt-8 space-y-3">
-        <h2 className="font-heading text-2xl">How to attract one</h2>
+        <h2 className="font-heading text-2xl">{bird.slug === "magpie" ? "How to make a garden suitable for magpies" : "How to attract one"}</h2>
         <p className="leading-relaxed">{bird.attract}</p>
         <p className="text-sm">
           <Link href="/guides/feeding-birds-spring-summer" className="font-medium underline decoration-soil/60 underline-offset-2">
@@ -237,6 +237,18 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
         <Link href="/sowing-calendar-2027" className="underline decoration-soil/60 underline-offset-2">
           Sowing calendar
         </Link>
+        {bird.slug === "magpie" ? (
+          <>
+            <span className="text-muted-foreground"> · </span>
+            <Link href="/birds/blackbird" className="underline decoration-soil/60 underline-offset-2">
+              What blackbirds eat
+            </Link>
+            <span className="text-muted-foreground"> · </span>
+            <Link href="/guides/big-garden-birdwatch" className="underline decoration-soil/60 underline-offset-2">
+              Big Garden Birdwatch 2027
+            </Link>
+          </>
+        ) : null}
         {bird.slug === "blackbird" ? (
           <>
             <span className="text-muted-foreground"> · </span>
@@ -291,7 +303,7 @@ export default async function BirdPage({ params }: { params: Promise<Params> }) 
       <FaqList faqs={faqs} />
       <JsonLd
         data={articleJsonLd({
-          title: `What to feed a ${bird.name.toLowerCase()}`,
+          title: bird.slug === "magpie" ? "What to feed magpies in the UK" : `What to feed a ${bird.name.toLowerCase()}`,
           description: bird.summary,
           path,
           datePublished: EVERGREEN_DATE,
